@@ -1,5 +1,3 @@
-<div style="break-before: page; page-break-before: always;"></div>
-
 <a id="conclusiones"></a>
 
 # Conclusiones
@@ -18,16 +16,17 @@
 **Conclusiones al cierre del Sprint 2 (AV2).**
 
 1. El autoservicio del comprador ya funciona sobre los Web Services desplegados: en la aplicación Flutter, para Android y Web, el comprador crea y verifica su cuenta, explora los proyectos publicados y simula el financiamiento de un lote disponible con su cronograma de cuotas (US-14, US-15 y US-17). El back-office registra y publica proyectos y lotes desde una interfaz gráfica (US-51, US-52 y US-53), lo que completa las interfaces que quedaron en To Do en el Sprint 1. Las 196 pruebas de la aplicación (182 unitarias y de widgets y 14 casos de aceptación BDD) y las 454 del backend terminaron sin fallos.
-2. Las entrevistas con compradores e inversionistas respaldan de forma cualitativa el Hypothesis Statement de cotización autónoma: los tres participantes comprendieron los precios, la disponibilidad y las condiciones de financiamiento, y calificaron el simulador y el cronograma como claros sin ayuda de un agente. También muestran qué falta para convertir esa autonomía en compras: una acción directa de reserva o contacto y la descarga del cronograma (Problema #2, severidad 3). La tasa de conversión de prospectos, criterio de éxito del Problem Statement, todavía no puede medirse.
-3. Los agentes comerciales valoraron el mapa con estados por color y la agilidad de los formularios de prospecto y de separación, en línea con el User Outcome Assumption de una aplicación de campo ágil. Esa validación se hizo sobre una aplicación que el Sprint 3 integrará y validará en el dispositivo, por lo que el tiempo de registro en campo aún no se ha medido. Los agentes pidieron además geometrías reales en el plano (Problema #3, severidad 3), campos para negociaciones especiales y la captura del documento de identidad en la separación.
-4. Los Hypothesis Statements de reducción del papel, extracción OCR de vouchers y sincronización automática siguen sin validar, porque dependen del flujo de campo del Sprint 3 (US-07, US-09 y US-11).
+2. Las entrevistas con compradores e inversionistas muestran que las participantes comprendieron los precios, la disponibilidad y las condiciones de financiamiento, y que consideraron claros el simulador y el cronograma sin ayuda de un agente. Es evidencia de comprensión y facilidad de uso, no una validación del Hypothesis Statement H5: las tres participantes tienen 19 años, fuera del rango de 28 a 60 años del segmento, y la proporción de cotizaciones que terminan en separación todavía no puede medirse ([Tabla 1.7](Chapter-01.md#tabla-1-7)). Las entrevistas también muestran qué falta para convertir esa autonomía en compras: una acción directa de reserva o contacto y la descarga del cronograma (Problema #2, severidad 3).
+3. Los agentes comerciales valoraron el mapa con estados por color y la agilidad de los formularios de prospecto y de separación, lo que respalda la aceptación de la interfaz que plantea el User Outcome Assumption de una aplicación de campo ágil. Esa validación usó la versión 1.0 de la aplicación Android de InmoNode-Mobile (commit `efc7678`), porque en ese plazo el equipo construía la versión Flutter. La aplicación funcionó solo con datos locales y sin conexión con el backend desplegado ([Tabla 4.36](Chapter-04.md#tabla-4-36)); por eso, el tiempo de registro en campo aún no se ha medido. Los agentes pidieron además geometrías reales en el plano (Problema #3, severidad 3), campos para negociaciones especiales y la captura del documento de identidad en la separación.
+4. Los Hypothesis Statements de reducción del papel, extracción OCR de vouchers y sincronización automática (H1, H3 y H4) siguen sin validar, porque dependen del flujo de campo del Sprint 3 (US-07, US-09 y US-11) y de su operación en una agencia piloto.
+5. La entrega del Sprint 2 cumple solo en parte los requisitos de internacionalización, términos y condiciones y accesibilidad del enunciado. Los Web Services responden en inglés por defecto y en español según la cabecera `Accept-Language`, y la Landing Page incluye atributos ARIA. Sin embargo, la Landing Page y las aplicaciones Flutter y Android están solo en español, ningún producto presenta términos y condiciones, y la accesibilidad de las aplicaciones es parcial. El [Anexo B](#anexo-b-estado-de-internacionalizacion-terminos-y-condiciones-y-accesibilidad) registra el estado y la evidencia de cada producto.
 
 **Recomendaciones y roadmap.**
 
 1. En el Sprint 3, integrar con los Web Services y validar en el dispositivo el flujo de campo de la aplicación Android, cuyo código ya está en el repositorio: plano del proyecto (US-05), separación offline (US-06), captura del voucher (US-07), extracción OCR con ML Kit Text Recognition (US-09), corrección de los datos extraídos (US-10), sincronización automática (US-11) y resolución de conflictos de disponibilidad (US-12), validando la precisión del OCR con el spike US-47.
 2. Atender los problemas de severidad 3 de la evaluación según heurísticas: ofrecer desde el simulador la descarga de la cotización (US-18) y la solicitud de separación (US-19), y dibujar en el plano de campo (US-05) los polígonos catastrales reales que el backend ya almacena desde US-52. Registrar en el Product Backlog los problemas de severidad 2: fotografías del proyecto, campos de negociación especial y captura del documento de identidad.
-3. Validar la Landing Page con representantes de ambos segmentos y medir en la próxima ronda de entrevistas el tiempo de registro en campo y la intención de reserva tras la simulación.
-4. Incorporar en la aplicación Flutter la internacionalización en en_US y es_419, los términos y condiciones al registrar la cuenta y la accesibilidad de sus vistas, como exige el enunciado para los productos digitales.
+3. Validar la Landing Page con representantes de ambos segmentos. En la validación del Sprint 3, entrevistar a compradores e inversionistas de 28 a 60 años con intención de compra o inversión, registrar la versión, el dispositivo y el origen de los datos de cada sesión, y medir el tiempo de registro en campo y la intención de reserva tras la simulación.
+4. Cerrar los requisitos de internacionalización, términos y condiciones y accesibilidad que el [Anexo B](#anexo-b-estado-de-internacionalizacion-terminos-y-condiciones-y-accesibilidad) registra como no cumplidos o cumplidos en parte, y acreditar cada uno con su commit y su captura. Esta recomendación no sustituye su implementación. Al cierre del Sprint Planning 3 estos requisitos no tienen tareas en el Sprint Backlog 3, por lo que deben incorporarse como tareas del Sprint para cumplir el enunciado.
 5. Distribuir la implementación de cada producto según la LACX, de modo que todos los integrantes contribuyan a la aplicación móvil, la Landing Page y los Web Services.
 
 <a id="video-app-validation"></a>
@@ -89,6 +88,14 @@ Los términos del dominio del negocio se definen en el Ubiquitous Language de la
 <a id="bibliografia"></a>
 
 # Bibliografía
+
+**Dominio del negocio**
+
+Chui, M., Manyika, J., Bughin, J., Dobbs, R., Roxburgh, C., Sarrazin, H., Sands, G., & Westergren, M. (2012). *The social economy: Unlocking value and productivity through social technologies*. McKinsey Global Institute. https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/the-social-economy
+
+Indecopi impone más de 260 sanciones en el sector inmobiliario por infringir derechos de los consumidores. (2026, 8 de junio). *El Peruano*. https://elperuano.pe/noticia/297548-indecopi-impone-mas-de-260-sanciones-en-el-sector-inmobiliario-por-infringir-derechos-de-los-consumidores
+
+Instituto Nacional de Estadística e Informática. (2026). *Estadísticas de las tecnologías de información y comunicación en los hogares: II trimestre 2026* (Informe Técnico N.° 03). https://www.inei.gob.pe/media/MenuRecursivo/boletines/boletin-tic-iit2026.pdf
 
 **Métodos y técnicas de ingeniería de software**
 
@@ -163,3 +170,26 @@ La [Tabla A.1](#tabla-A-1) registra el enlace privado del video de exposición d
 | Entrega | Contenido | Enlace |
 |:---|:---|:---|
 | TB1 | Exposición del Stage Review: capítulos III y IV y Sprint 1. | [Carpeta del video de exposición TB1](https://drive.google.com/drive/folders/1R6WQafmtbeu7hPq1Y36eYpJY4tSB80CM?usp=drive_link) |
+
+<div style="break-before: page; page-break-before: always;"></div>
+
+<a id="anexo-b-estado-de-internacionalizacion-terminos-y-condiciones-y-accesibilidad"></a>
+
+## Anexo B. Estado de Internacionalización, Términos y Condiciones y Accesibilidad
+
+El enunciado exige internacionalización (i18n) en inglés (en_US) y español latinoamericano (es_419), con el inglés como idioma por defecto, en la Landing Page, las aplicaciones y los Web Services. También exige términos y condiciones enlazados en el footer de la Landing Page y presentados al registrar la cuenta en la aplicación, y accesibilidad (a11y) con atributos ARIA en la Landing Page y en las aplicaciones. La [Tabla B.1](#tabla-B-1) registra el estado de cada producto según sus repositorios al 26 de noviembre de 2026.
+
+<a id="tabla-B-1"></a>
+
+**Tabla B.1**
+
+*Estado de internacionalización, términos y condiciones y accesibilidad por producto*
+
+| Producto y revisión | Internacionalización | Términos y condiciones | Accesibilidad |
+|:---|:---|:---|:---|
+| Landing Page: [InmoNode-Landing-Page](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Landing-Page), `main` en `8548058` | **No cumple.** El sitio está solo en español (`lang="es-PE"`), sin versión en inglés ni selector de idioma. | **No cumple.** El footer enlaza la política de privacidad (`privacidad.html`), pero no los términos y condiciones. | **Cumple en parte.** `index.html` declara 55 atributos ARIA, un enlace para saltar al contenido y texto alternativo en sus 5 imágenes; no se ha auditado según WCAG. |
+| Web Services: [InmoNode-Backend](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend), desde el commit `37a7f84` (2026-10-06) | **Cumple en parte.** `LocaleConfiguration` elige el idioma según la cabecera `Accept-Language`, usa el inglés por defecto y admite el español con `messages.properties` y `messages_es.properties`. El español se declara como `es` y no como `es-419`. | No aplica: el registro de la cuenta se presenta en las aplicaciones, aunque el backend aún no guarda la aceptación de los términos. | No aplica según el enunciado. |
+| Aplicación Flutter: [InmoNode-Flutter](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter), `develop` en `d7648a3` (0.2.0+2) | **No cumple.** Los textos de la interfaz están escritos en español dentro del código, sin `flutter_localizations` ni archivos de traducción, y la aplicación pide a los Web Services los mensajes en español (`Accept-Language: es`). | **No cumple.** El registro de cuenta (US-14) no presenta los términos y condiciones ni registra su aceptación. | **Cumple en parte.** Solo cuatro botones de ícono declaran un `tooltip`, que el lector de pantalla anuncia (actualizar y mostrar u ocultar la contraseña); no se han revisado el contraste, el escalado del texto ni el orden de lectura. |
+| Aplicación Android de campo: [InmoNode-Mobile](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile), `develop` en `81d990a` (1.2.0) | **No cumple.** Sus 218 textos están externalizados en `res/values/strings.xml`, pero solo en español: no hay recursos en inglés ni en `values-b+es+419`, y el idioma por defecto no es el inglés. | No aplica al registro: las cuentas de agente las crea la empresa, y la aplicación no tiene registro de cuenta. | **Cumple en parte.** Los botones de ícono de cámara, galería, linterna, centrado del mapa y retroceso declaran `contentDescription`; no se ha auditado con TalkBack. |
+
+La tabla muestra que mencionar estos requisitos en el roadmap no acredita su implementación. Para darlos por cumplidos, cada producto debe incorporar la traducción, los términos y condiciones y las mejoras de accesibilidad pendientes, y el informe debe registrar el commit y la captura que los evidencian.
