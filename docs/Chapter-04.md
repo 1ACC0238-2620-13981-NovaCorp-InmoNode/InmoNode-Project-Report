@@ -70,6 +70,8 @@ El equipo aplica GitFlow (Driessen, 2010). La [Tabla 4.3](#tabla-4-3) define las
 
 *Ramas de GitFlow y convenciones de nombre*
 
+<div style="font-size: 12px; line-height: 1.45;">
+
 | Rama | Propósito | Origen | Integración | Convención de nombre |
 |:---|:---|:---|:---|:---|
 | main | Versiones publicadas | Inicialización | Recibe release y hotfix | `main` |
@@ -77,6 +79,8 @@ El equipo aplica GitFlow (Driessen, 2010). La [Tabla 4.3](#tabla-4-3) define las
 | feature | Una funcionalidad por rama | develop | develop | `feature/<story-id>-<short-description>` |
 | release | Preparación de una versión | develop | main y develop | `release/<MAJOR.MINOR.PATCH>` |
 | hotfix | Corrección de una versión publicada | main | main y develop | `hotfix/<MAJOR.MINOR.PATCH>` |
+
+</div>
 
 Si existe una release activa, el hotfix se incorpora también a ella y se conserva en develop al cerrarla. Por ejemplo, la Landing Page publicó las versiones 1.0.0, 1.1.0 y 1.2.0 mediante las ramas `release/1.0.0`, `release/1.1.0` y `release/1.2.0`.
 
@@ -178,13 +182,17 @@ La Leadership-and-Collaboration Matrix (LACX) del Sprint 1 considera cinco aspec
 
 *Leadership-and-Collaboration Matrix del Sprint 1*
 
+<div style="font-size: 11px; line-height: 1.45;">
+
 | Team Member | GitHub Username | Landing Page | Backend Bounded Contexts | Mobile App UI | Testing | Deployment |
 |:---|:---|:---:|:---:|:---:|:---:|:---:|
-| Caisahuana Osores, Becker Junior | becker693 | C | L | C | C | C |
-| Capillo Lema, Mía Valentina | MiaCL-5 | C | C | C | L | C |
-| Nuñez Soto, Andy Arturo | arturo-ns | C | C | C | C | L |
-| Perez Encarnacion, Breithner Rodolfo | Breithner1 | L | C | C | C | C |
-| Rocca Mariaca, Angel Mathias | MRMpro13 | C | C | L | C | C |
+| Caisahuana Osores, Becker Junior | <span style="white-space: nowrap;">becker693</span> | C | L | C | C | C |
+| Capillo Lema, Mía Valentina | <span style="white-space: nowrap;">MiaCL-5</span> | C | C | C | L | C |
+| Nuñez Soto, Andy Arturo | <span style="white-space: nowrap;">arturo-ns</span> | C | C | C | C | L |
+| Perez Encarnacion, Breithner Rodolfo | <span style="white-space: nowrap;">Breithner1</span> | L | C | C | C | C |
+| Rocca Mariaca, Angel Mathias | <span style="white-space: nowrap;">MRMpro13</span> | C | C | L | C | C |
+
+</div>
 
 Las tareas del Sprint Backlog se asignan según esta matriz. US-01, US-02 y US-14 son dependencias de las historias del Sprint cuando corresponde; US-05, US-06 y el prototipo de US-47 no forman parte de las entregas del Sprint 1.
 
@@ -209,6 +217,8 @@ El tablero contiene el objetivo y la Definition of Done, las seis historias con 
 **Tabla 4.8**
 
 *Sprint Backlog 1*
+
+<div style="font-size: 11px; line-height: 1.45;">
 
 | User Story | Work-Item / Task | Description | Estimation (Hours) | Assigned To | Status |
 |:---|:---|:---|:---:|:---|:---|
@@ -237,6 +247,8 @@ El tablero contiene el objetivo y la Definition of Done, las seis historias con 
 | Transversal: Deployment | T22 Verificar entorno backend y automatización | Revisar Dockerfile, Compose y CI; ejecutar en el entorno disponible y registrar health y resultados. | 6 | Andy Nuñez (colabora Becker Caisahuana) | To Review |
 | Transversal: Deployment | T23 Instalar y demostrar registro offline Android | Registrar APK, versión y dispositivo; demostrar US-04 sin conexión y adjuntar capturas y video. | 4 | Andy Nuñez (colabora Angel Rocca) | To Do |
 
+</div>
+
 ##### 4.2.1.4. Development Evidence for Sprint Review
 
 Durante el Sprint se implementaron las operaciones del catálogo en el backend y el registro local de prospectos en la aplicación Android. Esta sección relaciona los commits de cada producto con las historias del Sprint.
@@ -251,14 +263,18 @@ La revisión del backend corresponde a la rama `develop` en el commit [207b208](
 
 *Commits de implementación del backend en el Sprint 1*
 
+<div style="font-size: 11px; line-height: 1.45;">
+
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
 |:---|:---|:---|:---|:---|:---|
-| InmoNode-Backend | feature/FINANCIAL → develop | [d4099d1](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/d4099d1c07b35f9a57f5c60d37b245c8ceabb468) | feat(financial): import project lots from a GeoJSON plan | — | 2026-10-07 |
-| InmoNode-Backend | feature/FINANCIAL → develop | [b3ce1f6](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/b3ce1f6da2e2567b40324ebc67507b928e96f8d5) | feat(financial): expose the published project catalog | — | 2026-10-07 |
-| InmoNode-Backend | feature/FIELD-SYNC → develop | [6d30f26](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/6d30f2699e6f7a4e98c121f5ea7254553ebf5a55) | feat(catalog): register field prospects | — | 2026-10-07 |
-| InmoNode-Backend | feature/FIELD-SYNC → develop | [167d5f6](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/167d5f6d2495640357f3bce18968d2ef3b17a065) | feat(financial): consolidate field reservations | — | 2026-10-07 |
-| InmoNode-Backend | feature/FIELD-SYNC → develop | [211bdb0](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/211bdb05868ec0685e9ef9e3e6f676f6127f9f81) | feat(catalog): sync offline records from the field app | — | 2026-10-07 |
-| InmoNode-Backend | feature/health-check-and-api-docs → develop | [2b213d2](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/2b213d2f77c90f2effdfc55846625cf0e1bd2ff4) | feat(initial):fixed | — | 2026-10-09 |
+| <span style="white-space: nowrap;">InmoNode-Backend</span> | feature/FINANCIAL → develop | <span style="white-space: nowrap;">[d4099d1](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/d4099d1c07b35f9a57f5c60d37b245c8ceabb468)</span> | feat(financial): import project lots from a GeoJSON plan | — | <span style="white-space: nowrap;">2026-10-07</span> |
+| <span style="white-space: nowrap;">InmoNode-Backend</span> | feature/FINANCIAL → develop | <span style="white-space: nowrap;">[b3ce1f6](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/b3ce1f6da2e2567b40324ebc67507b928e96f8d5)</span> | feat(financial): expose the published project catalog | — | <span style="white-space: nowrap;">2026-10-07</span> |
+| <span style="white-space: nowrap;">InmoNode-Backend</span> | feature/FIELD-SYNC → develop | <span style="white-space: nowrap;">[6d30f26](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/6d30f2699e6f7a4e98c121f5ea7254553ebf5a55)</span> | feat(catalog): register field prospects | — | <span style="white-space: nowrap;">2026-10-07</span> |
+| <span style="white-space: nowrap;">InmoNode-Backend</span> | feature/FIELD-SYNC → develop | <span style="white-space: nowrap;">[167d5f6](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/167d5f6d2495640357f3bce18968d2ef3b17a065)</span> | feat(financial): consolidate field reservations | — | <span style="white-space: nowrap;">2026-10-07</span> |
+| <span style="white-space: nowrap;">InmoNode-Backend</span> | feature/FIELD-SYNC → develop | <span style="white-space: nowrap;">[211bdb0](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/211bdb05868ec0685e9ef9e3e6f676f6127f9f81)</span> | feat(catalog): sync offline records from the field app | — | <span style="white-space: nowrap;">2026-10-07</span> |
+| <span style="white-space: nowrap;">InmoNode-Backend</span> | feature/health-check-and-api-docs → develop | <span style="white-space: nowrap;">[2b213d2](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/2b213d2f77c90f2effdfc55846625cf0e1bd2ff4)</span> | feat(initial):fixed | — | <span style="white-space: nowrap;">2026-10-09</span> |
+
+</div>
 
 Las ramas de procedencia se identifican por los merges de los pull requests [#3](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/pull/3), [#4](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/pull/4) y [#9](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/pull/9). Las fechas corresponden al autor del commit en la zona horaria GMT-5. Los commits del Sprint no registran cuerpo de mensaje (—).
 
@@ -276,19 +292,23 @@ Como soporte para la sincronización (US-11, Sprint 3), `FieldSyncRepositoryImpl
 
 *Commits de implementación de la aplicación Android en el Sprint 1*
 
+<div style="font-size: 11px; line-height: 1.45;">
+
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
 |:---|:---|:---|:---|:---|:---|
-| InmoNode-Mobile | feature/US-01-login → develop | [79af30f](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/79af30f5559f480473fde8f526674f42f511e065) | feat(fieldsales): update ProspectFormScreen.kt | — | 2026-10-09 |
-| InmoNode-Mobile | feature/US-01-login → develop | [c0bce40](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/c0bce4034a47f5a8ed0b509c7ce1205d364f12c5) | feat(fieldsales): update ProspectsViewModel.kt | — | 2026-10-09 |
-| InmoNode-Mobile | feature/US-01-login → develop | [848150d](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/848150d800cfff7b5f374d2ec68fa25bac6fa825) | feat(fieldsales): update ProspectRepositoryImpl.kt | — | 2026-10-09 |
-| InmoNode-Mobile | feature/US-01-login → develop | [ddd40a7](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/ddd40a7f11e21c92c714f290712b9a71e7c0b5ee) | feat(fieldsales): update ProspectEntity.kt | — | 2026-10-09 |
-| InmoNode-Mobile | feature/US-01-login → develop | [7c8b606](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/7c8b606e5bfe27332b68beb6bd5dbc076711da2a) | feat(fieldsales): update ProspectDao.kt | — | 2026-10-09 |
-| InmoNode-Mobile | feature/US-01-login → develop | [0dd7707](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/0dd7707932e5b62758f9c05ddb1f2e0634818f06) | feat(database): update InmoNodeDatabase.kt | — | 2026-10-09 |
-| InmoNode-Mobile | feature/US-01-login → develop | [c1b6e5c](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/c1b6e5c8f3a4485eaffc66a1b1dce097fd7d3cf6) | feat(fieldsales): update FieldSyncRepositoryImpl.kt | — | 2026-10-09 |
-| InmoNode-Mobile | feature/US-01-login → develop | [c752de2](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/c752de24b3ffc0a09d18404a7f96cd45c4ffb753) | feat(fieldsales): update PortfolioRepositoryImpl.kt | — | 2026-10-09 |
-| InmoNode-Mobile | feature/US-01-login → develop | [03d510e](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/03d510e545e5eee930979d66420f6f9a9074eaef) | fix(iam): update AuthRepositoryImpl.kt | — | 2026-10-09 |
-| InmoNode-Mobile | feature/US-01-login → develop | [7a6a32f](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/7a6a32f2d66cff8ec4bb8e07a9b6732d65c4c693) | feat(di): update NetworkModule.kt | — | 2026-10-09 |
-| InmoNode-Mobile | feature/US-01-login → develop | [8335b96](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/8335b964730bc15c768b158a862ff8daf3b7ec8d) | Merge pull request #4 from 1ACC0238-2620-13981-NovaCorp-InmoNode/feature/US-01-login | Feature/us 01 login | 2026-10-09 |
+| <span style="white-space: nowrap;">InmoNode-Mobile</span> | feature/US-01-login → develop | <span style="white-space: nowrap;">[79af30f](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/79af30f5559f480473fde8f526674f42f511e065)</span> | feat(fieldsales): update ProspectFormScreen.kt | — | <span style="white-space: nowrap;">2026-10-09</span> |
+| <span style="white-space: nowrap;">InmoNode-Mobile</span> | feature/US-01-login → develop | <span style="white-space: nowrap;">[c0bce40](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/c0bce4034a47f5a8ed0b509c7ce1205d364f12c5)</span> | feat(fieldsales): update ProspectsViewModel.kt | — | <span style="white-space: nowrap;">2026-10-09</span> |
+| <span style="white-space: nowrap;">InmoNode-Mobile</span> | feature/US-01-login → develop | <span style="white-space: nowrap;">[848150d](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/848150d800cfff7b5f374d2ec68fa25bac6fa825)</span> | feat(fieldsales): update ProspectRepositoryImpl.kt | — | <span style="white-space: nowrap;">2026-10-09</span> |
+| <span style="white-space: nowrap;">InmoNode-Mobile</span> | feature/US-01-login → develop | <span style="white-space: nowrap;">[ddd40a7](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/ddd40a7f11e21c92c714f290712b9a71e7c0b5ee)</span> | feat(fieldsales): update ProspectEntity.kt | — | <span style="white-space: nowrap;">2026-10-09</span> |
+| <span style="white-space: nowrap;">InmoNode-Mobile</span> | feature/US-01-login → develop | <span style="white-space: nowrap;">[7c8b606](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/7c8b606e5bfe27332b68beb6bd5dbc076711da2a)</span> | feat(fieldsales): update ProspectDao.kt | — | <span style="white-space: nowrap;">2026-10-09</span> |
+| <span style="white-space: nowrap;">InmoNode-Mobile</span> | feature/US-01-login → develop | <span style="white-space: nowrap;">[0dd7707](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/0dd7707932e5b62758f9c05ddb1f2e0634818f06)</span> | feat(database): update InmoNodeDatabase.kt | — | <span style="white-space: nowrap;">2026-10-09</span> |
+| <span style="white-space: nowrap;">InmoNode-Mobile</span> | feature/US-01-login → develop | <span style="white-space: nowrap;">[c1b6e5c](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/c1b6e5c8f3a4485eaffc66a1b1dce097fd7d3cf6)</span> | feat(fieldsales): update FieldSyncRepositoryImpl.kt | — | <span style="white-space: nowrap;">2026-10-09</span> |
+| <span style="white-space: nowrap;">InmoNode-Mobile</span> | feature/US-01-login → develop | <span style="white-space: nowrap;">[c752de2](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/c752de24b3ffc0a09d18404a7f96cd45c4ffb753)</span> | feat(fieldsales): update PortfolioRepositoryImpl.kt | — | <span style="white-space: nowrap;">2026-10-09</span> |
+| <span style="white-space: nowrap;">InmoNode-Mobile</span> | feature/US-01-login → develop | <span style="white-space: nowrap;">[03d510e](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/03d510e545e5eee930979d66420f6f9a9074eaef)</span> | fix(iam): update AuthRepositoryImpl.kt | — | <span style="white-space: nowrap;">2026-10-09</span> |
+| <span style="white-space: nowrap;">InmoNode-Mobile</span> | feature/US-01-login → develop | <span style="white-space: nowrap;">[7a6a32f](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/7a6a32f2d66cff8ec4bb8e07a9b6732d65c4c693)</span> | feat(di): update NetworkModule.kt | — | <span style="white-space: nowrap;">2026-10-09</span> |
+| <span style="white-space: nowrap;">InmoNode-Mobile</span> | feature/US-01-login → develop | <span style="white-space: nowrap;">[8335b96](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/8335b964730bc15c768b158a862ff8daf3b7ec8d)</span> | Merge pull request #4 from 1ACC0238-2620-13981-NovaCorp-InmoNode/feature/US-01-login | Feature/us 01 login | <span style="white-space: nowrap;">2026-10-09</span> |
+
+</div>
 
 Los commits forman parte del historial integrado mediante el [pull request #4](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/pull/4). Aunque la rama de origen se denomina `feature/US-01-login`, también contiene los cambios de `fieldsales`, persistencia y red. Las fechas se expresan en GMT-5. La ejecución de estos flujos en el dispositivo se presenta en la sección 4.2.1.6.
 
@@ -304,21 +324,25 @@ La [Tabla 4.11](#tabla-4-11) relaciona cada prueba con su historia, la clase y e
 
 *Pruebas automatizadas del backend en el Sprint 1*
 
+<div style="font-size: 11px; line-height: 1.45;">
+
 | Test Id | Type | User Story | Class and behavior | Test file | Result |
 |:---|:---|:---|:---|:---|:---|
-| TS01 | Unit | US-04 (reglas de soporte) | Prospect: normalización, documento obligatorio, teléfono y actualización de contacto. | Prospect<wbr>Test.<wbr>java | 4 casos aprobados. |
-| TS02 | Unit | US-52 | LotBoundary y GeoPoint: validez del polígono y de las coordenadas. | Lot<wbr>Boundary<wbr>Test.<wbr>java, Geo<wbr>Point<wbr>Test.<wbr>java | 5 + 2 casos aprobados. |
-| TS03 | Unit | US-52, US-53 | Lot: dimensiones, estado y bloqueo. | LotTest.java | 12 casos aprobados. |
-| TS04 | Unit | US-15 | Project y LotStatistics: publicación y cálculo de disponibilidad. | Project<wbr>Test.<wbr>java, Lot<wbr>Statistics<wbr>Test.<wbr>java | 4 + 2 casos aprobados. |
-| TS05 | Unit | Soporte de reservas (Sprint 3) | Reservation: identificadores de campo, estados y vigencia. | Reservation<wbr>Test.<wbr>java | 17 casos aprobados. |
-| TS06 | Unit / MVC slice | Soporte de consulta (filtros de US-16) | Validación de rangos y viewport con colaboradores simulados. | Project<wbr>Lots<wbr>Filters<wbr>Test.<wbr>java | 3 casos aprobados. |
-| TS07 | Unit / MVC slice | Transversal | Health<wbr>Controller: 200 con base disponible y 503 ante fallo de la base. | Health<wbr>Controller<wbr>Test.<wbr>java | 4 casos aprobados. |
-| TS08 | Integration | US-51, US-52, US-53; soporte de US-04 | Flujo persistente web, rechazo y sustitución de evidencia, y validación y rollback de la sincronización de campo. | Local<wbr>Postgres<wbr>Flow<wbr>Integration<wbr>Test.<wbr>java | 3 casos aprobados con PostgreSQL real y ObjectStorage simulado. |
-| TS09 | Integration | US-15 | Catálogo publicado, borradores ocultos, Sold Out y GeoJSON por código. | Project<wbr>Catalog<wbr>Integration<wbr>Test.<wbr>java | No ejecutada: requiere Docker para Testcontainers. |
-| TS10 | Integration | US-04 (recepción en servidor) | Alta y actualización de prospectos por UUID. | Prospect<wbr>Registration<wbr>Integration<wbr>Test.<wbr>java | No ejecutada: requiere Docker para Testcontainers. |
-| TS11 | Integration | Soporte de US-11 y US-12 (Sprint 3) | Consolidación, conflictos, duplicados y autorización del lote sincronizado. | Reservation<wbr>Consolidation<wbr>Integration<wbr>Test.<wbr>java, Field<wbr>Records<wbr>Controller<wbr>Integration<wbr>Test.<wbr>java | No ejecutada: requiere Docker para Testcontainers. |
-| TS12 | Unit | US-51, US-52, US-53 | Etapas normalizadas y únicas; alta de lote DRAFT; bloqueo de etapa ajena y de código duplicado; la publicación requiere proyecto publicado y no reinicia BLOCKED. | Individual<wbr>Lot<wbr>Publication<wbr>Test.<wbr>java | 4 casos aprobados con repositorios simulados. |
-| TS13 | Unit / MVC slice | US-51, US-52, US-53 | Rechazo 400 por etapas ausentes o duplicadas y polígono cruzado; BUYER recibe 403 en el inventario y la publicación administrativos. | Individual<wbr>Catalog<wbr>Authorization<wbr>Test.<wbr>java | 3 casos aprobados con servicios simulados. |
+| <span style="white-space: nowrap;">TS01</span> | Unit | US-04 (reglas de soporte) | Prospect: normalización, documento obligatorio, teléfono y actualización de contacto. | Prospect<wbr>Test.<wbr>java | 4 casos aprobados. |
+| <span style="white-space: nowrap;">TS02</span> | Unit | US-52 | LotBoundary y GeoPoint: validez del polígono y de las coordenadas. | Lot<wbr>Boundary<wbr>Test.<wbr>java, Geo<wbr>Point<wbr>Test.<wbr>java | 5 + 2 casos aprobados. |
+| <span style="white-space: nowrap;">TS03</span> | Unit | US-52, US-53 | Lot: dimensiones, estado y bloqueo. | LotTest.java | 12 casos aprobados. |
+| <span style="white-space: nowrap;">TS04</span> | Unit | US-15 | Project y LotStatistics: publicación y cálculo de disponibilidad. | Project<wbr>Test.<wbr>java, Lot<wbr>Statistics<wbr>Test.<wbr>java | 4 + 2 casos aprobados. |
+| <span style="white-space: nowrap;">TS05</span> | Unit | Soporte de reservas (Sprint 3) | Reservation: identificadores de campo, estados y vigencia. | Reservation<wbr>Test.<wbr>java | 17 casos aprobados. |
+| <span style="white-space: nowrap;">TS06</span> | Unit / MVC slice | Soporte de consulta (filtros de US-16) | Validación de rangos y viewport con colaboradores simulados. | Project<wbr>Lots<wbr>Filters<wbr>Test.<wbr>java | 3 casos aprobados. |
+| <span style="white-space: nowrap;">TS07</span> | Unit / MVC slice | Transversal | Health<wbr>Controller: 200 con base disponible y 503 ante fallo de la base. | Health<wbr>Controller<wbr>Test.<wbr>java | 4 casos aprobados. |
+| <span style="white-space: nowrap;">TS08</span> | Integration | US-51, US-52, US-53; soporte de US-04 | Flujo persistente web, rechazo y sustitución de evidencia, y validación y rollback de la sincronización de campo. | Local<wbr>Postgres<wbr>Flow<wbr>Integration<wbr>Test.<wbr>java | 3 casos aprobados con PostgreSQL real y ObjectStorage simulado. |
+| <span style="white-space: nowrap;">TS09</span> | Integration | US-15 | Catálogo publicado, borradores ocultos, Sold Out y GeoJSON por código. | Project<wbr>Catalog<wbr>Integration<wbr>Test.<wbr>java | No ejecutada: requiere Docker para Testcontainers. |
+| <span style="white-space: nowrap;">TS10</span> | Integration | US-04 (recepción en servidor) | Alta y actualización de prospectos por UUID. | Prospect<wbr>Registration<wbr>Integration<wbr>Test.<wbr>java | No ejecutada: requiere Docker para Testcontainers. |
+| <span style="white-space: nowrap;">TS11</span> | Integration | Soporte de US-11 y US-12 (Sprint 3) | Consolidación, conflictos, duplicados y autorización del lote sincronizado. | Reservation<wbr>Consolidation<wbr>Integration<wbr>Test.<wbr>java, Field<wbr>Records<wbr>Controller<wbr>Integration<wbr>Test.<wbr>java | No ejecutada: requiere Docker para Testcontainers. |
+| <span style="white-space: nowrap;">TS12</span> | Unit | US-51, US-52, US-53 | Etapas normalizadas y únicas; alta de lote DRAFT; bloqueo de etapa ajena y de código duplicado; la publicación requiere proyecto publicado y no reinicia BLOCKED. | Individual<wbr>Lot<wbr>Publication<wbr>Test.<wbr>java | 4 casos aprobados con repositorios simulados. |
+| <span style="white-space: nowrap;">TS13</span> | Unit / MVC slice | US-51, US-52, US-53 | Rechazo 400 por etapas ausentes o duplicadas y polígono cruzado; BUYER recibe 403 en el inventario y la publicación administrativos. | Individual<wbr>Catalog<wbr>Authorization<wbr>Test.<wbr>java | 3 casos aprobados con servicios simulados. |
+
+</div>
 
 Las pruebas se reproducen desde el backend con un JDK 21 o posterior:
 
@@ -429,13 +453,17 @@ La [Tabla 4.12](#tabla-4-12) lista los commits que incorporaron las pruebas.
 
 *Commits relacionados con pruebas en el Sprint 1*
 
+<div style="font-size: 11px; line-height: 1.45;">
+
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
 |:---|:---|:---|:---|:---|:---|
-| Inmo<wbr>Node-<wbr>Backend | feature/<wbr>FINANCIAL → develop | [b3ce1f6](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/b3ce1f6da2e2567b40324ebc67507b928e96f8d5) | feat(<wbr>financial): expose the published project catalog | — (incluye Project<wbr>Catalog<wbr>Integration<wbr>Test y Lot<wbr>Statistics<wbr>Test) | 2026-10-07 |
-| Inmo<wbr>Node-<wbr>Backend | feature/<wbr>FINANCIAL → develop | [d4099d1](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/d4099d1c07b35f9a57f5c60d37b245c8ceabb468) | feat(<wbr>financial): import project lots from a GeoJSON plan | — (incluye LotTest y Lot<wbr>Boundary<wbr>Test) | 2026-10-07 |
-| Inmo<wbr>Node-<wbr>Backend | feature/<wbr>FIELD-<wbr>SYNC → develop | [6d30f26](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/6d30f2699e6f7a4e98c121f5ea7254553ebf5a55) | feat(catalog): register field prospects | — (incluye ProspectTest y Prospect<wbr>Registration<wbr>Integration<wbr>Test) | 2026-10-07 |
-| Inmo<wbr>Node-<wbr>Backend | feature/<wbr>FIELD-<wbr>SYNC → develop | [167d5f6](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/167d5f6d2495640357f3bce18968d2ef3b17a065) | feat(<wbr>financial): consolidate field reservations | — (incluye Reservation<wbr>Consolidation<wbr>Integration<wbr>Test) | 2026-10-07 |
-| Inmo<wbr>Node-<wbr>Backend | feature/<wbr>health-<wbr>check-<wbr>and-<wbr>api-<wbr>docs → develop | [2b213d2](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/2b213d2f77c90f2effdfc55846625cf0e1bd2ff4) | feat(<wbr>initial):<wbr>fixed | — (agrega pruebas de catálogo individual, autorización, health, filtros y flujo PostgreSQL local) | 2026-10-09 |
+| <span style="white-space: nowrap;">InmoNode-Backend</span> | feature/<wbr>FINANCIAL → develop | <span style="white-space: nowrap;">[b3ce1f6](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/b3ce1f6da2e2567b40324ebc67507b928e96f8d5)</span> | feat(<wbr>financial): expose the published project catalog | — (incluye Project<wbr>Catalog<wbr>Integration<wbr>Test y Lot<wbr>Statistics<wbr>Test) | <span style="white-space: nowrap;">2026-10-07</span> |
+| <span style="white-space: nowrap;">InmoNode-Backend</span> | feature/<wbr>FINANCIAL → develop | <span style="white-space: nowrap;">[d4099d1](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/d4099d1c07b35f9a57f5c60d37b245c8ceabb468)</span> | feat(<wbr>financial): import project lots from a GeoJSON plan | — (incluye LotTest y Lot<wbr>Boundary<wbr>Test) | <span style="white-space: nowrap;">2026-10-07</span> |
+| <span style="white-space: nowrap;">InmoNode-Backend</span> | feature/<wbr>FIELD-<wbr>SYNC → develop | <span style="white-space: nowrap;">[6d30f26](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/6d30f2699e6f7a4e98c121f5ea7254553ebf5a55)</span> | feat(catalog): register field prospects | — (incluye ProspectTest y Prospect<wbr>Registration<wbr>Integration<wbr>Test) | <span style="white-space: nowrap;">2026-10-07</span> |
+| <span style="white-space: nowrap;">InmoNode-Backend</span> | feature/<wbr>FIELD-<wbr>SYNC → develop | <span style="white-space: nowrap;">[167d5f6](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/167d5f6d2495640357f3bce18968d2ef3b17a065)</span> | feat(<wbr>financial): consolidate field reservations | — (incluye Reservation<wbr>Consolidation<wbr>Integration<wbr>Test) | <span style="white-space: nowrap;">2026-10-07</span> |
+| <span style="white-space: nowrap;">InmoNode-Backend</span> | feature/<wbr>health-<wbr>check-<wbr>and-<wbr>api-<wbr>docs → develop | <span style="white-space: nowrap;">[2b213d2](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/2b213d2f77c90f2effdfc55846625cf0e1bd2ff4)</span> | feat(<wbr>initial):<wbr>fixed | — (agrega pruebas de catálogo individual, autorización, health, filtros y flujo PostgreSQL local) | <span style="white-space: nowrap;">2026-10-09</span> |
+
+</div>
 
 Los archivos incluidos en cada commit se anotan entre paréntesis porque los commits no registran cuerpo de mensaje. Los resultados de ejecución local no se versionan en el repositorio; su resumen se presenta en esta sección.
 
@@ -449,12 +477,16 @@ En el Sprint 1 se implementaron las operaciones del catálogo inmobiliario en lo
 
 *Evidencia de ejecución de los Web Services*
 
+<div style="font-size: 12px; line-height: 1.45;">
+
 | Producto | Historia | Flujo | Resultado | Evidencia |
 |:---|:---|:---|:---|:---|
 | Web Services | US-15 | Listado y detalle de proyectos | La consulta devuelve el proyecto de prueba con rango de PEN 45 000, un lote y 0 % de disponibilidad. El detalle del proyecto 1 devuelve PUBLISHED y las etapas Norte y Sur; el lote BLOCKED mantiene `soldOut=false`. | Ejemplo A de la sección 4.2.1.7. |
 | Web Services | US-52, US-15 | Consulta de lotes en GeoJSON | La consulta devuelve un FeatureCollection con el lote N-01, un Polygon cerrado, área de 120 m² y estado BLOCKED. | Ejemplo B de la sección 4.2.1.7. |
 | Web Services | US-51, US-52, US-53 | Alta y publicación | LocalPostgresFlowIntegrationTest comprueba la creación DRAFT, las etapas, los lotes y la publicación con PostgreSQL; las pruebas adicionales cubren validaciones y autorización. | Tabla 4.11. |
 | Web Services | Transversal | Disponibilidad pública | `GET /health` en Render devuelve HTTP 200 con status, API y base de datos UP. | Figura 4.31. |
+
+</div>
 
 Las figuras 4.3 a 4.10 muestran las vistas de la aplicación Android ejecutada en un dispositivo físico, en el orden del flujo de acceso, registro de prospectos y consulta de su estado. El formulario, la validación, el guardado sin conexión y la lista posterior corresponden a US-04; el mapa, la sincronización y el perfil son capacidades de soporte para los siguientes Sprints.
 
@@ -564,19 +596,23 @@ La documentación OpenAPI 3.1 de los Web Services se genera con springdoc-openap
 
 *Endpoints documentados con OpenAPI en el Sprint 1*
 
+<div style="font-size: 12px; line-height: 1.45;">
+
 | Verbo | Endpoint | Acción implementada | Parámetros | Response y explicación |
 |:---|:---|:---|:---|:---|
-| POST | /<wbr>api/<wbr>v1/<wbr>catalog/<wbr>projects | Crear proyecto en borrador (US-51) | Token con rol CATALOG_ADMIN; `name`, `location`, `stages` y `financingRules` obligatorios; coordenadas e imagen de portada opcionales (ejemplo E). | 201 con `id`, `status=DRAFT`, etapas y reglas. El proyecto no se publica; datos incompletos o etapas inválidas producen 400. |
-| POST | /<wbr>api/<wbr>v1/<wbr>catalog/<wbr>projects/<wbr>{project<wbr>Id}/<wbr>lots | Registrar lote no publicado (US-52) | Token CATALOG_ADMIN; `projectId` en la ruta; `code`, `stageName`, `area`, `price` y `polygon`; `front` y `depth` opcionales (ejemplo F). | 201 con `id`, `projectId`, `status=DRAFT` y geometría. La etapa debe pertenecer al proyecto, el precio y el área deben ser positivos y el polígono válido; un código duplicado produce 409. |
-| GET | /<wbr>api/<wbr>v1/<wbr>catalog/<wbr>projects/<wbr>{project<wbr>Id}/<wbr>lots | Consultar inventario administrativo (soporte de US-52) | Token CATALOG_ADMIN; `projectId` en la ruta. | 200 con la lista de lotes, incluidos los DRAFT, para verificarlos antes de publicar. |
-| PUT | /<wbr>api/<wbr>v1/<wbr>catalog/<wbr>projects/<wbr>{project<wbr>Id}/<wbr>publish | Publicar proyecto (prerrequisito de US-53) | Token CATALOG_ADMIN; `projectId`; sin body. | 200 con <code>status=<wbr>PUBLISHED</code>. Un proyecto sin lotes produce 422. |
-| PUT | /<wbr>api/<wbr>v1/<wbr>catalog/<wbr>lots/<wbr>{lot<wbr>Id}/<wbr>publish | Publicar lote (US-53) | Token CATALOG_ADMIN; `lotId`; sin body. | 200 con <code>status=<wbr>AVAILABLE</code> para un lote DRAFT válido. Si el proyecto no está publicado produce 422; repetir la operación no reinicia lotes BLOCKED, RESERVED ni SOLD. |
-| GET | /<wbr>api/<wbr>v1/<wbr>projects | Listar proyectos publicados (US-15) | Sin parámetros obligatorios; acceso público. | 200 con id, nombre, ubicación, miniatura, `priceRange`, `totalLots`, <code>availability<wbr>Percentage</code> y `soldOut` (ejemplo A). Puede devolver una lista vacía. |
-| GET | /<wbr>api/<wbr>v1/<wbr>projects/<wbr>{project<wbr>Id} | Consultar detalle de proyecto (US-15) | `projectId` en la ruta; público para proyectos publicados y restringido a CATALOG_ADMIN para borradores. | 200 con estado, etapas y reglas financieras (por ejemplo, <code>status=<wbr>PUBLISHED</code>, etapas Norte y Sur, TEA 12 %). Un proyecto inexistente o un borrador no autorizado produce 404. |
-| GET | /<wbr>api/<wbr>v1/<wbr>projects/<wbr>{project<wbr>Id}/<wbr>lots | Consultar plano de lotes (US-52, US-15) | `projectId`; filtros opcionales `minArea`, `maxArea`, `minPrice`, `maxPrice`, `status` y viewport (`west`, `south`, `east`, `north` juntos). | 200 con GeoJSON de coordenadas [longitud, latitud], propiedades comerciales y estado (ejemplo B). Sin coincidencias devuelve `features=[]`; rangos inválidos, 400; proyecto no visible, 404. |
-| GET | /<wbr>api/<wbr>v1/<wbr>field-<wbr>sync/<wbr>portfolio | Descargar el portafolio para el cliente offline (dependencia de US-02) | Token con rol FIELD_AGENT; `If-None-Match` opcional. | 200 con proyectos, reglas y lotes en GeoJSON, y ETag en el header; 304 sin cuerpo cuando el ETag coincide; 401 sin token (Figura 4.25). |
-| POST | /<wbr>api/<wbr>v1/<wbr>field-<wbr>sync | Recibir prospectos y reservas desde campo (US-32; soporte de US-04 y, en el Sprint 3, de US-11 y US-12) | Token FIELD_AGENT y body JSON con hasta 500 prospectos y 200 reservas (ejemplos C y D). | 201 con <code>prospects<wbr>Synced</code> y el resultado por reserva: SYNCED, CONFLICT o DUPLICATE. Un payload inválido produce 400 sin guardar datos. |
-| GET | /health | Comprobar disponibilidad (transversal) | Sin autenticación. | 200 con <code>{"status":<wbr>"UP",<wbr>"services":<wbr>{"database":<wbr>"UP",<wbr>"api":<wbr>"UP"}}</code>; 503 si falla PostgreSQL. |
+| <span style="white-space: nowrap;">POST</span> | /<wbr>api/<wbr>v1/<wbr>catalog/<wbr>projects | Crear proyecto en borrador (US-51) | Token con rol CATALOG_ADMIN; `name`, `location`, `stages` y `financingRules` obligatorios; coordenadas e imagen de portada opcionales (ejemplo E). | 201 con `id`, `status=DRAFT`, etapas y reglas. El proyecto no se publica; datos incompletos o etapas inválidas producen 400. |
+| <span style="white-space: nowrap;">POST</span> | /<wbr>api/<wbr>v1/<wbr>catalog/<wbr>projects/<wbr>{projectId}/<wbr>lots | Registrar lote no publicado (US-52) | Token CATALOG_ADMIN; `projectId` en la ruta; `code`, `stageName`, `area`, `price` y `polygon`; `front` y `depth` opcionales (ejemplo F). | 201 con `id`, `projectId`, `status=DRAFT` y geometría. La etapa debe pertenecer al proyecto, el precio y el área deben ser positivos y el polígono válido; un código duplicado produce 409. |
+| <span style="white-space: nowrap;">GET</span> | /<wbr>api/<wbr>v1/<wbr>catalog/<wbr>projects/<wbr>{projectId}/<wbr>lots | Consultar inventario administrativo (soporte de US-52) | Token CATALOG_ADMIN; `projectId` en la ruta. | 200 con la lista de lotes, incluidos los DRAFT, para verificarlos antes de publicar. |
+| <span style="white-space: nowrap;">PUT</span> | /<wbr>api/<wbr>v1/<wbr>catalog/<wbr>projects/<wbr>{projectId}/<wbr>publish | Publicar proyecto (prerrequisito de US-53) | Token CATALOG_ADMIN; `projectId`; sin body. | 200 con <code>status=<wbr>PUBLISHED</code>. Un proyecto sin lotes produce 422. |
+| <span style="white-space: nowrap;">PUT</span> | /<wbr>api/<wbr>v1/<wbr>catalog/<wbr>lots/<wbr>{lotId}/<wbr>publish | Publicar lote (US-53) | Token CATALOG_ADMIN; `lotId`; sin body. | 200 con <code>status=<wbr>AVAILABLE</code> para un lote DRAFT válido. Si el proyecto no está publicado produce 422; repetir la operación no reinicia lotes BLOCKED, RESERVED ni SOLD. |
+| <span style="white-space: nowrap;">GET</span> | /<wbr>api/<wbr>v1/<wbr>projects | Listar proyectos publicados (US-15) | Sin parámetros obligatorios; acceso público. | 200 con id, nombre, ubicación, miniatura, `priceRange`, `totalLots`, <code>availability<wbr>Percentage</code> y `soldOut` (ejemplo A). Puede devolver una lista vacía. |
+| <span style="white-space: nowrap;">GET</span> | /<wbr>api/<wbr>v1/<wbr>projects/<wbr>{projectId} | Consultar detalle de proyecto (US-15) | `projectId` en la ruta; público para proyectos publicados y restringido a CATALOG_ADMIN para borradores. | 200 con estado, etapas y reglas financieras (por ejemplo, <code>status=<wbr>PUBLISHED</code>, etapas Norte y Sur, TEA 12 %). Un proyecto inexistente o un borrador no autorizado produce 404. |
+| <span style="white-space: nowrap;">GET</span> | /<wbr>api/<wbr>v1/<wbr>projects/<wbr>{projectId}/<wbr>lots | Consultar plano de lotes (US-52, US-15) | `projectId`; filtros opcionales `minArea`, `maxArea`, `minPrice`, `maxPrice`, `status` y viewport (`west`, `south`, `east`, `north` juntos). | 200 con GeoJSON de coordenadas [longitud, latitud], propiedades comerciales y estado (ejemplo B). Sin coincidencias devuelve `features=[]`; rangos inválidos, 400; proyecto no visible, 404. |
+| <span style="white-space: nowrap;">GET</span> | /<wbr>api/<wbr>v1/<wbr>field-<wbr>sync/<wbr>portfolio | Descargar el portafolio para el cliente offline (dependencia de US-02) | Token con rol FIELD_AGENT; `If-None-Match` opcional. | 200 con proyectos, reglas y lotes en GeoJSON, y ETag en el header; 304 sin cuerpo cuando el ETag coincide; 401 sin token (Figura 4.25). |
+| <span style="white-space: nowrap;">POST</span> | /<wbr>api/<wbr>v1/<wbr>field-<wbr>sync | Recibir prospectos y reservas desde campo (US-32; soporte de US-04 y, en el Sprint 3, de US-11 y US-12) | Token FIELD_AGENT y body JSON con hasta 500 prospectos y 200 reservas (ejemplos C y D). | 201 con <code>prospects<wbr>Synced</code> y el resultado por reserva: SYNCED, CONFLICT o DUPLICATE. Un payload inválido produce 400 sin guardar datos. |
+| <span style="white-space: nowrap;">GET</span> | /health | Comprobar disponibilidad (transversal) | Sin autenticación. | 200 con <code>{"status":<wbr>"UP",<wbr>"services":<wbr>{"database":<wbr>"UP",<wbr>"api":<wbr>"UP"}}</code>; 503 si falla PostgreSQL. |
+
+</div>
 
 Los ejemplos A y B son respuestas reales obtenidas en el entorno local de validación con datos de prueba. Los ejemplos C a F son requests de referencia para invocar los endpoints de escritura.
 
@@ -856,12 +892,16 @@ En el Sprint 1 el equipo publicó la Landing Page en GitHub Pages y desplegó lo
 
 *Pasos de despliegue del Sprint 1*
 
+<div style="font-size: 12px; line-height: 1.45;">
+
 | Producto | Paso | Proveedor y recurso | Configuración y automatización | Resultado verificado |
 |:---|:---|:---|:---|:---|
 | Landing Page | Publicar el sitio estático | GitHub Pages, repositorio InmoNode-Landing-Page | Versiones 1.0.0, 1.1.0 y 1.2.0 integradas mediante ramas `release/` el 2026-10-09 y el 2026-10-10. | Sitio público en [GitHub Pages](https://1acc0238-2620-13981-novacorp-inmonode.github.io/InmoNode-Landing-Page/). |
 | Web Services | Construir la imagen local del backend | Docker Desktop (entorno local) | Imagen `inmonode-backend:0.0.1`, ID 20c1e8c55158, 622.72 MB. | Imagen disponible para pruebas locales (Figura 4.26). |
 | Web Services | Configurar la integración continua | GitHub Actions, runner ubuntu-latest | `ci.yml` con Java 21, Maven verify, Docker/Testcontainers y artefactos de Surefire en cada pull request y push a `main` y `develop`, y ejecución manual. | Workflow versionado en el repositorio InmoNode-Backend. |
 | Web Services | Publicar y verificar el backend | Render, Web Service Docker, plan Free, entorno Production | Rama `main`, commit cac4444, Auto-Deploy On Commit; Tomcat en el puerto 10000. | Deploy succeeded / Live el 2026-10-09 a las 04:47:24 (GMT-5) en 4 min 02 s; `GET /health` devuelve HTTP 200 con API y base de datos UP (figuras 4.27 a 4.31). |
+
+</div>
 
 Docker Desktop muestra la imagen `inmonode-backend:0.0.1` junto con las imágenes de soporte postgres:18, axllent/mailpit:v1.31.3, rustfs/rustfs:1.0.0, testcontainers/ryuk:0.14.0 y httpd:2.4-alpine.
 
@@ -1057,13 +1097,17 @@ Según lo acordado en la retrospectiva del Sprint 1, cada integrante lidera un a
 
 *Leadership-and-Collaboration Matrix del Sprint 2*
 
+<div style="font-size: 11px; line-height: 1.45;">
+
 | Team Member | GitHub Username | Flutter App Base & IAM | Buyer Self-Service | Catalog Back-office | Testing | Deployment |
 |:---|:---|:---:|:---:|:---:|:---:|:---:|
-| Caisahuana Osores, Becker Junior | becker693 | C | L | C | C | C |
-| Capillo Lema, Mía Valentina | MiaCL-5 | C | C | C | L | C |
-| Nuñez Soto, Andy Arturo | arturo-ns | C | C | C | C | L |
-| Perez Encarnacion, Breithner Rodolfo | Breithner1 | C | C | L | C | C |
-| Rocca Mariaca, Angel Mathias | MRMpro13 | L | C | C | C | C |
+| Caisahuana Osores, Becker Junior | <span style="white-space: nowrap;">becker693</span> | C | L | C | C | C |
+| Capillo Lema, Mía Valentina | <span style="white-space: nowrap;">MiaCL-5</span> | C | C | C | L | C |
+| Nuñez Soto, Andy Arturo | <span style="white-space: nowrap;">arturo-ns</span> | C | C | C | C | L |
+| Perez Encarnacion, Breithner Rodolfo | <span style="white-space: nowrap;">Breithner1</span> | C | C | L | C | C |
+| Rocca Mariaca, Angel Mathias | <span style="white-space: nowrap;">MRMpro13</span> | L | C | C | C | C |
+
+</div>
 
 Las tareas del Sprint Backlog ([Tabla 4.21](#tabla-4-21)) se asignan según esta matriz. El líder de cada aspecto asume sus tareas principales, y los colaboradores figuran entre paréntesis en la columna Assigned To:
 - **Angel Rocca** configura la base de la aplicación y el registro, la verificación, el inicio de sesión y la navegación por rol (T24 a T27).
@@ -1090,13 +1134,15 @@ El tablero está disponible en [Trello: NovaCorp-InmoNode Sprint 2](https://trel
 <img src="../assets/sprint2.jpg" alt="Tablero del Sprint 2 en Trello con las columnas Sprint Info, To Do, In Process, To Review y Done" width="1000" style="max-width: 100%; height: auto;"/>
 </p>
 
-El tablero contiene el objetivo y la Definition of Done, las seis historias con sus criterios de aceptación y las 23 tareas con su descripción, estimación y responsable. A la fecha de la captura las 23 tareas se encuentran en Done, y la tarjeta del objetivo y las seis historias están marcadas como completas, cada historia con sus dos criterios de aceptación cumplidos (2/2). La [Tabla 4.21](#tabla-4-21) presenta el estado de cada tarea.
+El tablero contiene el objetivo y la Definition of Done, las seis historias con sus criterios de aceptación y las 23 tareas con su descripción, estimación y responsable. A la fecha de la captura las 23 tareas se encuentran en Done, y la tarjeta del objetivo y las seis historias están marcadas como completas, cada historia con sus dos criterios de aceptación cumplidos (2/2). La [Tabla 4.21](#tabla-4-21) presenta el estado de cada tarea según la evidencia disponible. Por eso, aunque el tablero muestra T46 en Done, la tabla la registra como pendiente de verificación: el APK se publicó en Firebase App Distribution, pero no hay evidencia de que un tester lo recibiera ([sección 4.2.2.8](#4228-software-deployment-evidence-for-sprint-review)).
 
 <a id="tabla-4-21"></a>
 
 **Tabla 4.21**
 
 *Sprint Backlog 2*
+
+<div style="font-size: 11px; line-height: 1.45;">
 
 | User Story | Work-Item / Task | Description | Estimation (Hours) | Assigned To | Status |
 |:---|:---|:---|:---:|:---|:---|
@@ -1123,7 +1169,9 @@ El tablero contiene el objetivo y la Definition of Done, las seis historias con 
 | Transversal: Testing | T43 Ejecutar suite de integración con Testcontainers | Ejecutar en CI las pruebas de integración de los Web Services que consume el Sprint con PostgreSQL en Testcontainers y registrar los resultados. | 4 | Becker Caisahuana (colabora Mía Capillo) | Done |
 | Transversal: Documentation | T44 Revisar y capturar OpenAPI de IAM y cotizaciones | Verificar esquemas, roles y respuestas de /auth y /lots/{lotId}/quotations; capturar Swagger. | 4 | Becker Caisahuana | Done |
 | Transversal: Deployment | T45 Publicar Flutter Web en Vercel | Desplegar build/web; registrar su origen en CORS_ALLOWED_ORIGINS y su ruta /verify-email en VERIFICATION_URL de Render; comprobar el acceso público. | 6 | Andy Nuñez (colabora Becker Caisahuana) | Done |
-| Transversal: Deployment | T46 Distribuir APK y demostrar flujos | Generar el APK con flutter build apk, distribuirlo con Firebase App Distribution, registrar versión y dispositivo y demostrar los flujos del comprador y del back-office. | 4 | Andy Nuñez (colabora Angel Rocca) | Done |
+| Transversal: Deployment | T46 Distribuir APK y demostrar flujos | Generar el APK con flutter build apk, distribuirlo con Firebase App Distribution, registrar versión y dispositivo y demostrar los flujos del comprador y del back-office. | 4 | Andy Nuñez (colabora Angel Rocca) | Pendiente de verificación: APK 0.2.0 (2) publicado, sin evidencia de recepción |
+
+</div>
 
 ##### 4.2.2.4. Development Evidence for Sprint Review
 
@@ -1139,26 +1187,30 @@ La revisión del backend corresponde a la rama `main` en el commit [c763c8b](htt
 
 *Commits de implementación del backend en el Sprint 2*
 
+<div style="font-size: 11px; line-height: 1.45;">
+
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
 |:---|:---|:---|:---|:---|:---|
-| InmoNode-Backend | fix/cors-flutter-web → develop | [af92522](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/af92522af7f4c1a5447b71d17009722fd0b60a7e) | fix(security): admit Flutter Web origins in CORS | — | 2026-11-10 |
-| InmoNode-Backend | feature/NO-DEBT-CERTIFICATE → develop | [6ff06b8](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/6ff06b8cf0ba8cd04cab8be184ec4328f521dea5) | feat(financial): issue the no-debt certificate of a paid-off account statement | — | 2026-11-10 |
-| InmoNode-Backend | feature/NO-DEBT-CERTIFICATE → develop | [1dbba29](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/1dbba290a2b557a1a2227051be2d6320984b4216) | Merge pull request #12 from 1ACC0238-2620-13981-NovaCorp-InmoNode/feature/NO-DEBT-CERTIFICATE | feat(financial): issue the no-debt certificate of a paid-off account statement | 2026-11-10 |
-| InmoNode-Backend | fix/cors-flutter-web → develop | [3e23fa4](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/3e23fa4e6c4d748a386ac5fe9714a8dc13059c09) | Merge pull request #13 from 1ACC0238-2620-13981-NovaCorp-InmoNode/fix/cors-flutter-web | fix(security): admit Flutter Web origins in CORS | 2026-11-10 |
-| InmoNode-Backend | develop → main | [e612ea1](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/e612ea1d93fd416303d27b13675b8bf208075dae) | Merge pull request #14 from 1ACC0238-2620-13981-NovaCorp-InmoNode/develop | Develop | 2026-11-10 |
-| InmoNode-Backend | feature/PASSWORD-RECOVERY → develop | [ec185eb](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/ec185ebbfd1ab3b2e872be078e1576ec2c869090) | feat(iam): reset a forgotten password through an emailed link | — | 2026-11-11 |
-| InmoNode-Backend | feature/PASSWORD-RECOVERY → develop | [ed2a5bc](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/ed2a5bc4aea24779f8ede1d89d0815fefa4383ac) | docs(iam): document the 204 answers of the auth endpoints | — | 2026-11-11 |
-| InmoNode-Backend | feature/PASSWORD-RECOVERY → develop | [89b48c3](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/89b48c3ec2a690325a7636f5d71bdb65190cb208) | Merge pull request #15 from 1ACC0238-2620-13981-NovaCorp-InmoNode/feature/PASSWORD-RECOVERY | Feature/password recovery | 2026-11-11 |
-| InmoNode-Backend | develop → main | [e2aafaf](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/e2aafaf0e34ea4395cef51aafd049e1fcafc381d) | Merge pull request #16 from 1ACC0238-2620-13981-NovaCorp-InmoNode/develop | Develop | 2026-11-11 |
-| InmoNode-Backend | test/T43-catalog-administration-integration → develop | [b3ded28](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/b3ded28c7f6ce17308f0ab8cb084cba05933a352) | test(catalog): cover the catalog back-office web services against PostgreSQL | Registers projects with stages and their lots, rejects crossing polygons, repeated codes and foreign stages, enforces the publication order and checks that a published lot reaches the buyer catalog. | 2026-11-12 |
-| InmoNode-Backend | test/T43-catalog-administration-integration → develop | [58fc5e4](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/58fc5e46e243d5f122ec7a3e774aa5ba1bef0243) | Merge pull request #17 from 1ACC0238-2620-13981-NovaCorp-InmoNode/test/T43-catalog-administration-integration | T43: integration tests for the catalog back-office web services | 2026-11-12 |
-| InmoNode-Backend | docs/T44-openapi-iam-quotations → develop | [2586436](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/2586436869d9bbe931b9e6f2e1885f3b8dbc88cd) | docs(api): document the answers and access of the auth and quotation operations | The auth operations are public, so they no longer show the bearer lock. Register and the quotation simulation document 201 instead of an inferred 200, every operation documents its body schema and its error codes, and password recovery is labeled US-14 instead of US-52. | 2026-11-12 |
-| InmoNode-Backend | docs/T44-openapi-iam-quotations → develop | [889ef84](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/889ef84e1cdb3af5fff4311e4925736ae5fd64fc) | test(api): check the OpenAPI contract of the auth and quotation operations | — | 2026-11-12 |
-| InmoNode-Backend | docs/T44-openapi-iam-quotations → develop | [aeaaa79](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/aeaaa79059fe427eff74fba48b5bbde5c9af7e9a) | Merge pull request #18 from 1ACC0238-2620-13981-NovaCorp-InmoNode/docs/T44-openapi-iam-quotations | T44: document the answers and access of the auth and quotation operations | 2026-11-12 |
-| InmoNode-Backend | docs/openapi-public-catalog → develop | [cd29852](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/cd29852e274416a85c211e2cebde037bcd2d31b0) | docs(api): document the catalog reads as public instead of token-only | GET /api/v1/projects inherited the global bearerAuth requirement, so Swagger UI showed it as protected although anyone can call it. It now declares no security. | 2026-11-12 |
-| InmoNode-Backend | docs/openapi-public-catalog → develop | [d152629](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/d152629219b9d0a91fe08db5a798b44ad5fcfa64) | test(api): check the security of the catalog reads in the OpenAPI document | — | 2026-11-12 |
-| InmoNode-Backend | docs/openapi-public-catalog → develop | [4f99ecf](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/4f99ecf5e9730cc52917dcea2e1765e7b8b12796) | Merge pull request #19 from 1ACC0238-2620-13981-NovaCorp-InmoNode/docs/openapi-public-catalog | Document the public catalog reads without the token requirement | 2026-11-12 |
-| InmoNode-Backend | develop → main | [c763c8b](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/c763c8b7a8580dee7f4f8a16bb3ce1f4d2c82022) | Merge pull request #20 from 1ACC0238-2620-13981-NovaCorp-InmoNode/develop | Release the OpenAPI corrections and catalog integration tests to main | 2026-11-12 |
+| <span style="white-space: nowrap;">InmoNode-Backend</span> | fix/cors-flutter-web → develop | <span style="white-space: nowrap;">[af92522](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/af92522af7f4c1a5447b71d17009722fd0b60a7e)</span> | fix(security): admit Flutter Web origins in CORS | — | <span style="white-space: nowrap;">2026-11-10</span> |
+| <span style="white-space: nowrap;">InmoNode-Backend</span> | feature/NO-DEBT-CERTIFICATE → develop | <span style="white-space: nowrap;">[6ff06b8](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/6ff06b8cf0ba8cd04cab8be184ec4328f521dea5)</span> | feat(financial): issue the no-debt certificate of a paid-off account statement | — | <span style="white-space: nowrap;">2026-11-10</span> |
+| <span style="white-space: nowrap;">InmoNode-Backend</span> | feature/NO-DEBT-CERTIFICATE → develop | <span style="white-space: nowrap;">[1dbba29](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/1dbba290a2b557a1a2227051be2d6320984b4216)</span> | Merge pull request #12 from 1ACC0238-2620-13981-NovaCorp-InmoNode/feature/NO-DEBT-CERTIFICATE | feat(financial): issue the no-debt certificate of a paid-off account statement | <span style="white-space: nowrap;">2026-11-10</span> |
+| <span style="white-space: nowrap;">InmoNode-Backend</span> | fix/cors-flutter-web → develop | <span style="white-space: nowrap;">[3e23fa4](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/3e23fa4e6c4d748a386ac5fe9714a8dc13059c09)</span> | Merge pull request #13 from 1ACC0238-2620-13981-NovaCorp-InmoNode/fix/cors-flutter-web | fix(security): admit Flutter Web origins in CORS | <span style="white-space: nowrap;">2026-11-10</span> |
+| <span style="white-space: nowrap;">InmoNode-Backend</span> | develop → main | <span style="white-space: nowrap;">[e612ea1](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/e612ea1d93fd416303d27b13675b8bf208075dae)</span> | Merge pull request #14 from 1ACC0238-2620-13981-NovaCorp-InmoNode/develop | Develop | <span style="white-space: nowrap;">2026-11-10</span> |
+| <span style="white-space: nowrap;">InmoNode-Backend</span> | feature/PASSWORD-RECOVERY → develop | <span style="white-space: nowrap;">[ec185eb](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/ec185ebbfd1ab3b2e872be078e1576ec2c869090)</span> | feat(iam): reset a forgotten password through an emailed link | — | <span style="white-space: nowrap;">2026-11-11</span> |
+| <span style="white-space: nowrap;">InmoNode-Backend</span> | feature/PASSWORD-RECOVERY → develop | <span style="white-space: nowrap;">[ed2a5bc](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/ed2a5bc4aea24779f8ede1d89d0815fefa4383ac)</span> | docs(iam): document the 204 answers of the auth endpoints | — | <span style="white-space: nowrap;">2026-11-11</span> |
+| <span style="white-space: nowrap;">InmoNode-Backend</span> | feature/PASSWORD-RECOVERY → develop | <span style="white-space: nowrap;">[89b48c3](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/89b48c3ec2a690325a7636f5d71bdb65190cb208)</span> | Merge pull request #15 from 1ACC0238-2620-13981-NovaCorp-InmoNode/feature/PASSWORD-RECOVERY | Feature/password recovery | <span style="white-space: nowrap;">2026-11-11</span> |
+| <span style="white-space: nowrap;">InmoNode-Backend</span> | develop → main | <span style="white-space: nowrap;">[e2aafaf](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/e2aafaf0e34ea4395cef51aafd049e1fcafc381d)</span> | Merge pull request #16 from 1ACC0238-2620-13981-NovaCorp-InmoNode/develop | Develop | <span style="white-space: nowrap;">2026-11-11</span> |
+| <span style="white-space: nowrap;">InmoNode-Backend</span> | test/T43-catalog-administration-integration → develop | <span style="white-space: nowrap;">[b3ded28](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/b3ded28c7f6ce17308f0ab8cb084cba05933a352)</span> | test(catalog): cover the catalog back-office web services against PostgreSQL | Registers projects with stages and their lots, rejects crossing polygons, repeated codes and foreign stages, enforces the publication order and checks that a published lot reaches the buyer catalog. | <span style="white-space: nowrap;">2026-11-12</span> |
+| <span style="white-space: nowrap;">InmoNode-Backend</span> | test/T43-catalog-administration-integration → develop | <span style="white-space: nowrap;">[58fc5e4](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/58fc5e46e243d5f122ec7a3e774aa5ba1bef0243)</span> | Merge pull request #17 from 1ACC0238-2620-13981-NovaCorp-InmoNode/test/T43-catalog-administration-integration | T43: integration tests for the catalog back-office web services | <span style="white-space: nowrap;">2026-11-12</span> |
+| <span style="white-space: nowrap;">InmoNode-Backend</span> | docs/T44-openapi-iam-quotations → develop | <span style="white-space: nowrap;">[2586436](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/2586436869d9bbe931b9e6f2e1885f3b8dbc88cd)</span> | docs(api): document the answers and access of the auth and quotation operations | The auth operations are public, so they no longer show the bearer lock. Register and the quotation simulation document 201 instead of an inferred 200, every operation documents its body schema and its error codes, and password recovery is labeled US-14 instead of US-52. | <span style="white-space: nowrap;">2026-11-12</span> |
+| <span style="white-space: nowrap;">InmoNode-Backend</span> | docs/T44-openapi-iam-quotations → develop | <span style="white-space: nowrap;">[889ef84](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/889ef84e1cdb3af5fff4311e4925736ae5fd64fc)</span> | test(api): check the OpenAPI contract of the auth and quotation operations | — | <span style="white-space: nowrap;">2026-11-12</span> |
+| <span style="white-space: nowrap;">InmoNode-Backend</span> | docs/T44-openapi-iam-quotations → develop | <span style="white-space: nowrap;">[aeaaa79](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/aeaaa79059fe427eff74fba48b5bbde5c9af7e9a)</span> | Merge pull request #18 from 1ACC0238-2620-13981-NovaCorp-InmoNode/docs/T44-openapi-iam-quotations | T44: document the answers and access of the auth and quotation operations | <span style="white-space: nowrap;">2026-11-12</span> |
+| <span style="white-space: nowrap;">InmoNode-Backend</span> | docs/openapi-public-catalog → develop | <span style="white-space: nowrap;">[cd29852](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/cd29852e274416a85c211e2cebde037bcd2d31b0)</span> | docs(api): document the catalog reads as public instead of token-only | GET /api/v1/projects inherited the global bearerAuth requirement, so Swagger UI showed it as protected although anyone can call it. It now declares no security. | <span style="white-space: nowrap;">2026-11-12</span> |
+| <span style="white-space: nowrap;">InmoNode-Backend</span> | docs/openapi-public-catalog → develop | <span style="white-space: nowrap;">[d152629](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/d152629219b9d0a91fe08db5a798b44ad5fcfa64)</span> | test(api): check the security of the catalog reads in the OpenAPI document | — | <span style="white-space: nowrap;">2026-11-12</span> |
+| <span style="white-space: nowrap;">InmoNode-Backend</span> | docs/openapi-public-catalog → develop | <span style="white-space: nowrap;">[4f99ecf](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/4f99ecf5e9730cc52917dcea2e1765e7b8b12796)</span> | Merge pull request #19 from 1ACC0238-2620-13981-NovaCorp-InmoNode/docs/openapi-public-catalog | Document the public catalog reads without the token requirement | <span style="white-space: nowrap;">2026-11-12</span> |
+| <span style="white-space: nowrap;">InmoNode-Backend</span> | develop → main | <span style="white-space: nowrap;">[c763c8b](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/c763c8b7a8580dee7f4f8a16bb3ce1f4d2c82022)</span> | Merge pull request #20 from 1ACC0238-2620-13981-NovaCorp-InmoNode/develop | Release the OpenAPI corrections and catalog integration tests to main | <span style="white-space: nowrap;">2026-11-12</span> |
+
+</div>
 
 La rama de cada commit corresponde al pull request que lo integró, según el historial de Git. La columna Commit Message Body reproduce el primer párrafo del cuerpo del commit; en los merges de GitHub es el título del pull request, y los commits sin cuerpo aparecen con (—). Las fechas son las de commit en GMT-5.
 
@@ -1172,7 +1224,7 @@ El flujo de cuenta de comprador (US-14) comprende el registro con verificación 
 
 El alta y la publicación administrativa de proyectos y lotes (US-51, US-52 y US-53) incorporan los formularios de registro de proyectos y lotes, la validación de polígonos de lote, la lista de borradores, las solicitudes al backend y los comandos de publicación. Cada acción muestra su respuesta junto a ella y en español, y la capa de administración se reorganizó para seguir la misma estructura del resto de la aplicación.
 
-Las pruebas de aceptación se automatizaron a partir de los criterios de aceptación de las historias del Sprint 2. Se generan desde escenarios Gherkin con bdd_widget_test y se ejecutan sobre la aplicación real con servicios web en memoria. El flujo de integración continua ejecuta análisis, pruebas unitarias y de aceptación en cada pull request. Para el despliegue, la versión web se publica en Vercel con rutas que sirven la aplicación completa, y los builds de Android se firman con la llave de carga del equipo y se distribuyen mediante Firebase App Distribution. La versión 0.2.0+2 corresponde a los builds del Sprint 2.
+Las pruebas de aceptación se automatizaron a partir de los criterios de aceptación de las historias del Sprint 2. Se generan desde escenarios Gherkin con bdd_widget_test y se ejecutan sobre la aplicación real con servicios web en memoria. El flujo de integración continua ejecuta análisis, pruebas unitarias y de aceptación en cada pull request. Para el despliegue, la versión web se publica en Vercel con rutas que sirven la aplicación completa, y los builds de Android se firman con la llave de carga del equipo. La versión 0.2.0+2 corresponde a los builds del Sprint 2: su APK se publicó en Firebase App Distribution el 12 de noviembre de 2026, aunque el proyecto de Firebase no registra testers que lo hayan recibido, como detalla la [sección 4.2.2.8](#4228-software-deployment-evidence-for-sprint-review).
 
 La planificación de la aplicación se documentó en el README el 10 de noviembre: las historias se repartieron entre el Sprint 2 y el Sprint 3, las restantes pasaron a Release 2 y el backlog del Sprint 2 se alineó con el alcance de Release 2. La [Tabla 4.23](#tabla-4-23) lista los commits de la aplicación.
 
@@ -1182,68 +1234,72 @@ La planificación de la aplicación se documentó en el README el 10 de noviembr
 
 *Commits de implementación de la aplicación Flutter en el Sprint 2*
 
+<div style="font-size: 11px; line-height: 1.45;">
+
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
 |:---|:---|:---|:---|:---|:---|
-| InmoNode-Flutter | develop | [1dc46c3](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/1dc46c3ef6693941b8002bb65494402cd25e2d05) | Initial commit | — | 2026-11-09 |
-| InmoNode-Flutter | develop | [b1d8460](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/b1d846078588161479f2fb874785324d30d1487e) | chore: initialize Flutter project for android and web | — | 2026-11-09 |
-| InmoNode-Flutter | develop | [5af8024](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/5af8024e56e7201ff4ece32c365010c8441c6f51) | chore: add base dependencies for networking and DI | — | 2026-11-09 |
-| InmoNode-Flutter | develop | [3f27551](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/3f27551022620b005d9b57b83c65ab7f7a5d052b) | feat(core): add InmoNode theme, dependency injection and API constants | — | 2026-11-09 |
-| InmoNode-Flutter | develop | [e238455](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/e238455e433c1d58c07fcfd6746e13e0a2f1a18d) | chore: scaffold feature directories by bounded context | — | 2026-11-09 |
-| InmoNode-Flutter | develop | [b2ddc7c](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/b2ddc7c9b38d587917762534fa0bc02b4becc128) | docs: describe features, architecture and branching strategy | — | 2026-11-09 |
-| InmoNode-Flutter | develop | [d8ee68f](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/d8ee68f42d188ae09e97e0d7d421c89a67aca66d) | docs(readme): plan Sprint 2 and move remaining stories to Release 2 | — | 2026-11-10 |
-| InmoNode-Flutter | develop | [ffcdbd7](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/ffcdbd7161103ce855c4285d5ccbac1467d9bbb5) | docs(readme): plan every app story within Sprint 2 | — | 2026-11-10 |
-| InmoNode-Flutter | develop | [da03e76](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/da03e76648324f3e99880bd13af9e6066680062b) | docs(readme): split the app stories between Sprints 2 and 3 | — | 2026-11-11 |
-| InmoNode-Flutter | develop | [68fa848](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/68fa848107e4fad6e35e0f6139bb4ba9ed798ce1) | docs(readme): align planning with Sprint Backlog 2 and the Release 2 scope | — | 2026-11-11 |
-| InmoNode-Flutter | feature/US-14-buyer-account → develop | [8f562a9](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/8f562a9cee1e829b1a32c2a1fd8ed36a26463c9b) | feat(core): add API errors and an authorized HTTP client | AuthorizedClient sends the session's JWT, asks for Spanish error messages and renews the session once when the Web Services answer 401. Shared message banner, loading button and section placeholder widgets. | 2026-11-11 |
-| InmoNode-Flutter | feature/US-14-buyer-account → develop | [d503fdb](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/d503fdb2922beb4f2a67abecfc19ebc46fc63bc6) | feat(iam): add account and session domain with auth use cases | Register, verify the email, resend the link, sign in, renew, restore and sign out. Refresh tokens are single-use, so concurrent renewals share one request. | 2026-11-11 |
-| InmoNode-Flutter | feature/US-14-buyer-account → develop | [d7ab641](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/d7ab6419ae3967d0ed4c3427eaa1c96e3a4ae2ac) | feat(iam): consume auth web services and keep the session | Consume POST /auth/register, /verify-email, /resend-verification, /login, /refresh and /logout. The session is built from the JWT claims and kept with flutter_secure_storage. | 2026-11-11 |
-| InmoNode-Flutter | feature/US-14-buyer-account → develop | [40488e3](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/40488e397aec36af7ef9442a89181fa6e23fdc73) | feat(iam): add sign-up, email verification and sign-in pages | Reject an already registered email with access to sign-in and password recovery, read the token of the /verify-email link and offer a new link to inactive accounts. | 2026-11-11 |
-| InmoNode-Flutter | feature/US-14-buyer-account → develop | [3ccef9a](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/3ccef9a50ca76302028b976b951c3db34a4948e7) | feat(main): route each role to its navigation | BUYER gets Proyectos, Simulador and Perfil; CATALOG_ADMIN gets Catálogo and Perfil. Sections not yet integrated show a placeholder. Web uses path URLs so the verification link opens the app. | 2026-11-11 |
-| InmoNode-Flutter | feature/US-14-buyer-account → develop | [632f0d2](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/632f0d2d7b7d5d30e0128441d09669e6875223ea) | test(iam): cover auth use cases, repository and view models | — | 2026-11-11 |
-| InmoNode-Flutter | feature/US-14-buyer-account → develop | [299af37](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/299af37ad3d3f7bab1dcda0d6c6721927d3a0adc) | docs(readme): run web on port 5173 for email verification | — | 2026-11-11 |
-| InmoNode-Flutter | feature/US-14-buyer-account → develop | [82548f6](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/82548f6128b908be30e0558af415eaa8bb41f886) | feat(iam): recover a forgotten password through an emailed link | "¿Olvidaste tu contraseña?" on sign-in and on the registered-email rejection now asks for the account email and calls POST /auth/forgot-password. The /reset-password?token= link of the email opens a form that sets the new password with POST /auth/reset-password, and an expired or used link offers to request a new one. | 2026-11-11 |
-| InmoNode-Flutter | feature/US-14-buyer-account → develop | [b5ed32a](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/b5ed32ae88c143df1e5efdd8e0c8296ed6cde556) | test(iam): cover the password recovery flow | — | 2026-11-11 |
-| InmoNode-Flutter | feature/US-14-buyer-account → develop | [36a7840](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/36a784062a9cffdbd361cbcb0adf5d3f6aab1347) | docs(readme): note the password reset link and its endpoints | — | 2026-11-11 |
-| InmoNode-Flutter | feature/US-14-buyer-account → develop | [490fd89](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/490fd89a88bd39397f020354e454850205ea8751) | feat(iam): offer password recovery after a failed sign-in | Wrong credentials or an account locked by failed sign-ins show the recovery next to the error. For a locked account it says that a new password also unlocks it. | 2026-11-11 |
-| InmoNode-Flutter | feature/US-14-buyer-account → develop | [dc8fbfd](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/dc8fbfd5ea5a6bd6df931a9cb6fba7bee2fb7787) | Merge pull request #1 from 1ACC0238-2620-13981-NovaCorp-InmoNode/feature/US-14-buyer-account | feat(iam): add buyer sign-up, email verification, password recovery and role navigation | 2026-11-11 |
-| InmoNode-Flutter | feature/US-15-project-catalog → develop | [4c81a96](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/4c81a9608c7e5446de8f66867b627c0e960fdca4) | feat(core): format soles and allow a local backend URL | — | 2026-11-11 |
-| InmoNode-Flutter | feature/US-15-project-catalog → develop | [10b82e2](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/10b82e242f480f72c7db76f8bcbe8bbaa2246830) | feat(catalog): explore published projects and their lots | — | 2026-11-11 |
-| InmoNode-Flutter | feature/US-15-project-catalog → develop | [514699e](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/514699e557f57fddb5a35afa06cccd8056097f7c) | test(catalog): cover the catalog with and without stock | — | 2026-11-11 |
-| InmoNode-Flutter | feature/US-15-project-catalog → develop | [6b21c33](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/6b21c33f2cc66e33e86b6407c34152af72a9c25d) | docs(readme): run the app against the local backend | — | 2026-11-11 |
-| InmoNode-Flutter | feature/US-15-project-catalog → develop | [03cfb03](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/03cfb03578aedbfe173ad56bc8c425c8c90326a9) | Merge pull request #2 from 1ACC0238-2620-13981-NovaCorp-InmoNode/feature/US-15-project-catalog | feat(catalog): explore published projects with their financing terms and lots | 2026-11-11 |
-| InmoNode-Flutter | feature/US-17-financing-simulation → develop | [2e4a6b2](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/2e4a6b220a21978e852b740bc6cc0a391d43ed98) | feat(core): format interest rates, dates and typed amounts | — | 2026-11-11 |
-| InmoNode-Flutter | feature/US-17-financing-simulation → develop | [8e46fd6](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/8e46fd64014ea1c7d5dc31f5c7a358043da16e16) | feat(quotations): simulate the financing of a lot under its project's rules | — | 2026-11-11 |
-| InmoNode-Flutter | feature/US-17-financing-simulation → develop | [bd497af](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/bd497af6757b5f9f4aaf3ef361d40f52f7725afc) | feat(catalog): open the simulator from an available lot | — | 2026-11-11 |
-| InmoNode-Flutter | feature/US-17-financing-simulation → develop | [bdecd56](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/bdecd56e32e30d9b6c0ff45b678e6901f8d56d69) | test(quotations): cover the simulator, the minimum down payment and the schedule | — | 2026-11-11 |
-| InmoNode-Flutter | feature/US-17-financing-simulation → develop | [43b7dcc](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/43b7dccac1ca76b933e9de717c6813f44916b3a4) | docs(readme): note the rates and dates in formatting | — | 2026-11-11 |
-| InmoNode-Flutter | feature/US-17-financing-simulation → develop | [bbf52c2](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/bbf52c2c4b749cb8593bfc23b0c0b5405879fc90) | Merge pull request #3 from 1ACC0238-2620-13981-NovaCorp-InmoNode/feature/US-17-financing-simulation | feat(quotations): simulate the financing of an available lot | 2026-11-11 |
-| InmoNode-Flutter | feature/US-53-lot-publication → develop | [a45c9a5](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/a45c9a534e121a472c16a0eb39bd1a7225b46c74) | feat(catalog_admin): define project registration contracts | — | 2026-11-11 |
-| InmoNode-Flutter | feature/US-53-lot-publication → develop | [5e12007](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/5e12007d601c70b9af9a491f9a1f1d26c2886cfc) | feat(catalog_admin): connect project creation to backend | — | 2026-11-11 |
-| InmoNode-Flutter | feature/US-53-lot-publication → develop | [052203d](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/052203da7231045963db2ba6d8f4e9d253d1dab5) | feat(catalog_admin): add project registration screen and test | — | 2026-11-11 |
-| InmoNode-Flutter | feature/US-53-lot-publication → develop | [fa34099](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/fa34099091be5db2487fd7e50e360db6b510b797) | feat(catalog_admin): define lot registration contract and polygon validation | — | 2026-11-11 |
-| InmoNode-Flutter | feature/US-53-lot-publication → develop | [d0a24d9](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/d0a24d94e1cfd859e30d6a972a924d7f9525e1b6) | feat(catalog_admin): send lot registration and list requests | — | 2026-11-11 |
-| InmoNode-Flutter | feature/US-53-lot-publication → develop | [45a586a](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/45a586a929538398271b9bdcb9e302d32c780130) | feat(catalog_admin): add lot form and draft list | — | 2026-11-11 |
-| InmoNode-Flutter | feature/US-53-lot-publication → develop | [9e426b3](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/9e426b3a1bd1858497f887fafdb0363929df3288) | feat(catalog_admin): define project and lot publication commands | — | 2026-11-11 |
-| InmoNode-Flutter | feature/US-53-lot-publication → develop | [bdb27fa](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/bdb27fadbd115a38f3e72fc6277f0be255829b80) | feat(catalog_admin): call project and lot publication endpoints | — | 2026-11-11 |
-| InmoNode-Flutter | feature/US-53-lot-publication → develop | [b3d50a6](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/b3d50a6f63c6817aa454c49ff4a1a0e9b3589820) | feat(catalog_admin): expose publication actions with coverage | — | 2026-11-11 |
-| InmoNode-Flutter | feature/US-53-lot-publication → develop | [390ce9d](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/390ce9d0fd0f8066c63a29cb3bf549dcd74f4791) | docs(catalog_admin): describe project and lot publication flow | — | 2026-11-11 |
-| InmoNode-Flutter | feature/US-53-lot-publication → develop | [413a969](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/413a969b978777e482cb9436a9096faeb0da7a3a) | test(quotations): accept disposed notifier error across Flutter versions | — | 2026-11-11 |
-| InmoNode-Flutter | feature/US-53-lot-publication → develop | [e1a8845](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/e1a8845708ba94994c7332903f2bc8c1c4392444) | fix(catalog_admin): answer each action next to it and in Spanish | - Show errors and confirmations above the button that asked for them, with the error or info banner, instead of at the top of the list. - Check names, coordinates, financing rules, stages, prices and the polygon before sending them, naming the field to correct. - Read prices as soles, so 38,000 is no longer sent as 38. - Translate the rejections of the Web Services (duplicate lot code, crossed polygon, project without lots) instead of appending their English details. - Name project and lot statuses in Spanish. - Clear the project and lot forms after saving, keep the chosen stage and ignore a second tap while an action runs. | 2026-11-12 |
-| InmoNode-Flutter | feature/US-53-lot-publication → develop | [69ee0d6](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/69ee0d6820465b83ea72e22f87504a29f787f16f) | test(catalog_admin): cover the catalog page, its checks and its messages | — | 2026-11-12 |
-| InmoNode-Flutter | feature/US-53-lot-publication → develop | [3ee1735](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/3ee1735ab527895213546d6e81aeb23684d5f463) | refactor(catalog_admin): layer the back-office like the rest of the app | Split the catalog back-office into domain, application, infrastructure and presentation, following the structure described in the README: | 2026-11-12 |
-| InmoNode-Flutter | feature/US-53-lot-publication → develop | [761ce2f](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/761ce2fc4e859902c2af688217250d5c873c8480) | Merge pull request #4 from 1ACC0238-2620-13981-NovaCorp-InmoNode/feature/US-53-lot-publication | feat(catalog_admin): create, register and publish projects and lots | 2026-11-12 |
-| InmoNode-Flutter | chore/T45-T46-deploy → develop | [5b9647d](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/5b9647d94bc3d87c87955354194b68f39737a0f2) | fix(android): let release builds reach the Web Services | The INTERNET permission was only declared in the debug and profile manifests, so a release APK could not call Render. | 2026-11-12 |
-| InmoNode-Flutter | chore/T45-T46-deploy → develop | [8d914d8](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/8d914d8c56c80e127963111031f652874c9b01ec) | build(android): sign release builds with the team upload keystore | android/key.properties points to the keystore; neither is committed. Without that file, release builds keep using the debug key. | 2026-11-12 |
-| InmoNode-Flutter | chore/T45-T46-deploy → develop | [9ab1797](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/9ab1797939f723a0a7ae7dc3ca853bb707bb8241) | build(web): serve the app on every Vercel route | Paths that are not files fall back to index.html, so the /verify-email and /reset-password links in the emails open the app. | 2026-11-12 |
-| InmoNode-Flutter | chore/T45-T46-deploy → develop | [3615e0b](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/3615e0b50e6e17d69ae4b586ee31afd1fd518cf7) | chore(release): set version 0.2.0+2 for the Sprint 2 builds | — | 2026-11-12 |
-| InmoNode-Flutter | chore/T45-T46-deploy → develop | [32d1bb7](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/32d1bb7a4c8f2f3cb78eac77bef8f0785eb0420b) | docs(readme): describe the Vercel and Firebase App Distribution deploys | — | 2026-11-12 |
-| InmoNode-Flutter | chore/T45-T46-deploy → develop | [4dd67d1](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/4dd67d1738ed20408417766c0a56f6054070c254) | Merge pull request #5 from 1ACC0238-2620-13981-NovaCorp-InmoNode/chore/T45-T46-deploy | chore(release): deploy Flutter Web to Vercel and the APK to Firebase App Distribution | 2026-11-12 |
-| InmoNode-Flutter | test/T42-bdd-acceptance → develop | [ea13d49](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/ea13d49b39b0421cf5f527aa38b583cb0cbdeeb1) | build(test): generate acceptance tests from Gherkin with bdd_widget_test | — | 2026-11-12 |
-| InmoNode-Flutter | test/T42-bdd-acceptance → develop | [cf12ead](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/cf12ead26d7731605f9da264ffe3c62c8b7d0eb5) | test(acceptance): add in-memory Web Services and drive the real app | — | 2026-11-12 |
-| InmoNode-Flutter | test/T42-bdd-acceptance → develop | [09ddc93](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/09ddc936cf9b00b515243770b0c4a3fddafc4ce1) | test(acceptance): automate the acceptance criteria of the Sprint 2 stories | — | 2026-11-12 |
-| InmoNode-Flutter | test/T42-bdd-acceptance → develop | [3115007](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/3115007362be79eb705a374701d9e5841f28bb4f) | ci: run analysis, unit and acceptance tests on pull requests | — | 2026-11-12 |
-| InmoNode-Flutter | test/T42-bdd-acceptance → develop | [94bc473](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/94bc4737d8536e41394bad5549230b1348a5f5d1) | docs(readme): describe the acceptance tests and the CI workflow | — | 2026-11-12 |
-| InmoNode-Flutter | test/T42-bdd-acceptance → develop | [d7648a3](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/d7648a31b10fa2a124972d96a25f6c657e73364a) | Merge pull request #6 from 1ACC0238-2620-13981-NovaCorp-InmoNode/test/T42-bdd-acceptance | T42: Automate the BDD acceptance tests of the Sprint 2 stories | 2026-11-12 |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | develop | <span style="white-space: nowrap;">[1dc46c3](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/1dc46c3ef6693941b8002bb65494402cd25e2d05)</span> | Initial commit | — | <span style="white-space: nowrap;">2026-11-09</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | develop | <span style="white-space: nowrap;">[b1d8460](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/b1d846078588161479f2fb874785324d30d1487e)</span> | chore: initialize Flutter project for android and web | — | <span style="white-space: nowrap;">2026-11-09</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | develop | <span style="white-space: nowrap;">[5af8024](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/5af8024e56e7201ff4ece32c365010c8441c6f51)</span> | chore: add base dependencies for networking and DI | — | <span style="white-space: nowrap;">2026-11-09</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | develop | <span style="white-space: nowrap;">[3f27551](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/3f27551022620b005d9b57b83c65ab7f7a5d052b)</span> | feat(core): add InmoNode theme, dependency injection and API constants | — | <span style="white-space: nowrap;">2026-11-09</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | develop | <span style="white-space: nowrap;">[e238455](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/e238455e433c1d58c07fcfd6746e13e0a2f1a18d)</span> | chore: scaffold feature directories by bounded context | — | <span style="white-space: nowrap;">2026-11-09</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | develop | <span style="white-space: nowrap;">[b2ddc7c](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/b2ddc7c9b38d587917762534fa0bc02b4becc128)</span> | docs: describe features, architecture and branching strategy | — | <span style="white-space: nowrap;">2026-11-09</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | develop | <span style="white-space: nowrap;">[d8ee68f](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/d8ee68f42d188ae09e97e0d7d421c89a67aca66d)</span> | docs(readme): plan Sprint 2 and move remaining stories to Release 2 | — | <span style="white-space: nowrap;">2026-11-10</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | develop | <span style="white-space: nowrap;">[ffcdbd7](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/ffcdbd7161103ce855c4285d5ccbac1467d9bbb5)</span> | docs(readme): plan every app story within Sprint 2 | — | <span style="white-space: nowrap;">2026-11-10</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | develop | <span style="white-space: nowrap;">[da03e76](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/da03e76648324f3e99880bd13af9e6066680062b)</span> | docs(readme): split the app stories between Sprints 2 and 3 | — | <span style="white-space: nowrap;">2026-11-11</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | develop | <span style="white-space: nowrap;">[68fa848](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/68fa848107e4fad6e35e0f6139bb4ba9ed798ce1)</span> | docs(readme): align planning with Sprint Backlog 2 and the Release 2 scope | — | <span style="white-space: nowrap;">2026-11-11</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | feature/US-14-buyer-account → develop | <span style="white-space: nowrap;">[8f562a9](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/8f562a9cee1e829b1a32c2a1fd8ed36a26463c9b)</span> | feat(core): add API errors and an authorized HTTP client | AuthorizedClient sends the session's JWT, asks for Spanish error messages and renews the session once when the Web Services answer 401. Shared message banner, loading button and section placeholder widgets. | <span style="white-space: nowrap;">2026-11-11</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | feature/US-14-buyer-account → develop | <span style="white-space: nowrap;">[d503fdb](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/d503fdb2922beb4f2a67abecfc19ebc46fc63bc6)</span> | feat(iam): add account and session domain with auth use cases | Register, verify the email, resend the link, sign in, renew, restore and sign out. Refresh tokens are single-use, so concurrent renewals share one request. | <span style="white-space: nowrap;">2026-11-11</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | feature/US-14-buyer-account → develop | <span style="white-space: nowrap;">[d7ab641](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/d7ab6419ae3967d0ed4c3427eaa1c96e3a4ae2ac)</span> | feat(iam): consume auth web services and keep the session | Consume POST /auth/register, /verify-email, /resend-verification, /login, /refresh and /logout. The session is built from the JWT claims and kept with flutter_secure_storage. | <span style="white-space: nowrap;">2026-11-11</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | feature/US-14-buyer-account → develop | <span style="white-space: nowrap;">[40488e3](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/40488e397aec36af7ef9442a89181fa6e23fdc73)</span> | feat(iam): add sign-up, email verification and sign-in pages | Reject an already registered email with access to sign-in and password recovery, read the token of the /verify-email link and offer a new link to inactive accounts. | <span style="white-space: nowrap;">2026-11-11</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | feature/US-14-buyer-account → develop | <span style="white-space: nowrap;">[3ccef9a](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/3ccef9a50ca76302028b976b951c3db34a4948e7)</span> | feat(main): route each role to its navigation | BUYER gets Proyectos, Simulador and Perfil; CATALOG_ADMIN gets Catálogo and Perfil. Sections not yet integrated show a placeholder. Web uses path URLs so the verification link opens the app. | <span style="white-space: nowrap;">2026-11-11</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | feature/US-14-buyer-account → develop | <span style="white-space: nowrap;">[632f0d2](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/632f0d2d7b7d5d30e0128441d09669e6875223ea)</span> | test(iam): cover auth use cases, repository and view models | — | <span style="white-space: nowrap;">2026-11-11</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | feature/US-14-buyer-account → develop | <span style="white-space: nowrap;">[299af37](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/299af37ad3d3f7bab1dcda0d6c6721927d3a0adc)</span> | docs(readme): run web on port 5173 for email verification | — | <span style="white-space: nowrap;">2026-11-11</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | feature/US-14-buyer-account → develop | <span style="white-space: nowrap;">[82548f6](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/82548f6128b908be30e0558af415eaa8bb41f886)</span> | feat(iam): recover a forgotten password through an emailed link | "¿Olvidaste tu contraseña?" on sign-in and on the registered-email rejection now asks for the account email and calls POST /auth/forgot-password. The /reset-password?token= link of the email opens a form that sets the new password with POST /auth/reset-password, and an expired or used link offers to request a new one. | <span style="white-space: nowrap;">2026-11-11</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | feature/US-14-buyer-account → develop | <span style="white-space: nowrap;">[b5ed32a](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/b5ed32ae88c143df1e5efdd8e0c8296ed6cde556)</span> | test(iam): cover the password recovery flow | — | <span style="white-space: nowrap;">2026-11-11</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | feature/US-14-buyer-account → develop | <span style="white-space: nowrap;">[36a7840](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/36a784062a9cffdbd361cbcb0adf5d3f6aab1347)</span> | docs(readme): note the password reset link and its endpoints | — | <span style="white-space: nowrap;">2026-11-11</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | feature/US-14-buyer-account → develop | <span style="white-space: nowrap;">[490fd89](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/490fd89a88bd39397f020354e454850205ea8751)</span> | feat(iam): offer password recovery after a failed sign-in | Wrong credentials or an account locked by failed sign-ins show the recovery next to the error. For a locked account it says that a new password also unlocks it. | <span style="white-space: nowrap;">2026-11-11</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | feature/US-14-buyer-account → develop | <span style="white-space: nowrap;">[dc8fbfd](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/dc8fbfd5ea5a6bd6df931a9cb6fba7bee2fb7787)</span> | Merge pull request #1 from 1ACC0238-2620-13981-NovaCorp-InmoNode/feature/US-14-buyer-account | feat(iam): add buyer sign-up, email verification, password recovery and role navigation | <span style="white-space: nowrap;">2026-11-11</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | feature/US-15-project-catalog → develop | <span style="white-space: nowrap;">[4c81a96](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/4c81a9608c7e5446de8f66867b627c0e960fdca4)</span> | feat(core): format soles and allow a local backend URL | — | <span style="white-space: nowrap;">2026-11-11</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | feature/US-15-project-catalog → develop | <span style="white-space: nowrap;">[10b82e2](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/10b82e242f480f72c7db76f8bcbe8bbaa2246830)</span> | feat(catalog): explore published projects and their lots | — | <span style="white-space: nowrap;">2026-11-11</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | feature/US-15-project-catalog → develop | <span style="white-space: nowrap;">[514699e](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/514699e557f57fddb5a35afa06cccd8056097f7c)</span> | test(catalog): cover the catalog with and without stock | — | <span style="white-space: nowrap;">2026-11-11</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | feature/US-15-project-catalog → develop | <span style="white-space: nowrap;">[6b21c33](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/6b21c33f2cc66e33e86b6407c34152af72a9c25d)</span> | docs(readme): run the app against the local backend | — | <span style="white-space: nowrap;">2026-11-11</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | feature/US-15-project-catalog → develop | <span style="white-space: nowrap;">[03cfb03](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/03cfb03578aedbfe173ad56bc8c425c8c90326a9)</span> | Merge pull request #2 from 1ACC0238-2620-13981-NovaCorp-InmoNode/feature/US-15-project-catalog | feat(catalog): explore published projects with their financing terms and lots | <span style="white-space: nowrap;">2026-11-11</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | feature/US-17-financing-simulation → develop | <span style="white-space: nowrap;">[2e4a6b2](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/2e4a6b220a21978e852b740bc6cc0a391d43ed98)</span> | feat(core): format interest rates, dates and typed amounts | — | <span style="white-space: nowrap;">2026-11-11</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | feature/US-17-financing-simulation → develop | <span style="white-space: nowrap;">[8e46fd6](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/8e46fd64014ea1c7d5dc31f5c7a358043da16e16)</span> | feat(quotations): simulate the financing of a lot under its project's rules | — | <span style="white-space: nowrap;">2026-11-11</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | feature/US-17-financing-simulation → develop | <span style="white-space: nowrap;">[bd497af](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/bd497af6757b5f9f4aaf3ef361d40f52f7725afc)</span> | feat(catalog): open the simulator from an available lot | — | <span style="white-space: nowrap;">2026-11-11</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | feature/US-17-financing-simulation → develop | <span style="white-space: nowrap;">[bdecd56](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/bdecd56e32e30d9b6c0ff45b678e6901f8d56d69)</span> | test(quotations): cover the simulator, the minimum down payment and the schedule | — | <span style="white-space: nowrap;">2026-11-11</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | feature/US-17-financing-simulation → develop | <span style="white-space: nowrap;">[43b7dcc](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/43b7dccac1ca76b933e9de717c6813f44916b3a4)</span> | docs(readme): note the rates and dates in formatting | — | <span style="white-space: nowrap;">2026-11-11</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | feature/US-17-financing-simulation → develop | <span style="white-space: nowrap;">[bbf52c2](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/bbf52c2c4b749cb8593bfc23b0c0b5405879fc90)</span> | Merge pull request #3 from 1ACC0238-2620-13981-NovaCorp-InmoNode/feature/US-17-financing-simulation | feat(quotations): simulate the financing of an available lot | <span style="white-space: nowrap;">2026-11-11</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | feature/US-53-lot-publication → develop | <span style="white-space: nowrap;">[a45c9a5](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/a45c9a534e121a472c16a0eb39bd1a7225b46c74)</span> | feat(catalog_admin): define project registration contracts | — | <span style="white-space: nowrap;">2026-11-11</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | feature/US-53-lot-publication → develop | <span style="white-space: nowrap;">[5e12007](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/5e12007d601c70b9af9a491f9a1f1d26c2886cfc)</span> | feat(catalog_admin): connect project creation to backend | — | <span style="white-space: nowrap;">2026-11-11</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | feature/US-53-lot-publication → develop | <span style="white-space: nowrap;">[052203d](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/052203da7231045963db2ba6d8f4e9d253d1dab5)</span> | feat(catalog_admin): add project registration screen and test | — | <span style="white-space: nowrap;">2026-11-11</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | feature/US-53-lot-publication → develop | <span style="white-space: nowrap;">[fa34099](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/fa34099091be5db2487fd7e50e360db6b510b797)</span> | feat(catalog_admin): define lot registration contract and polygon validation | — | <span style="white-space: nowrap;">2026-11-11</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | feature/US-53-lot-publication → develop | <span style="white-space: nowrap;">[d0a24d9](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/d0a24d94e1cfd859e30d6a972a924d7f9525e1b6)</span> | feat(catalog_admin): send lot registration and list requests | — | <span style="white-space: nowrap;">2026-11-11</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | feature/US-53-lot-publication → develop | <span style="white-space: nowrap;">[45a586a](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/45a586a929538398271b9bdcb9e302d32c780130)</span> | feat(catalog_admin): add lot form and draft list | — | <span style="white-space: nowrap;">2026-11-11</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | feature/US-53-lot-publication → develop | <span style="white-space: nowrap;">[9e426b3](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/9e426b3a1bd1858497f887fafdb0363929df3288)</span> | feat(catalog_admin): define project and lot publication commands | — | <span style="white-space: nowrap;">2026-11-11</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | feature/US-53-lot-publication → develop | <span style="white-space: nowrap;">[bdb27fa](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/bdb27fadbd115a38f3e72fc6277f0be255829b80)</span> | feat(catalog_admin): call project and lot publication endpoints | — | <span style="white-space: nowrap;">2026-11-11</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | feature/US-53-lot-publication → develop | <span style="white-space: nowrap;">[b3d50a6](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/b3d50a6f63c6817aa454c49ff4a1a0e9b3589820)</span> | feat(catalog_admin): expose publication actions with coverage | — | <span style="white-space: nowrap;">2026-11-11</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | feature/US-53-lot-publication → develop | <span style="white-space: nowrap;">[390ce9d](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/390ce9d0fd0f8066c63a29cb3bf549dcd74f4791)</span> | docs(catalog_admin): describe project and lot publication flow | — | <span style="white-space: nowrap;">2026-11-11</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | feature/US-53-lot-publication → develop | <span style="white-space: nowrap;">[413a969](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/413a969b978777e482cb9436a9096faeb0da7a3a)</span> | test(quotations): accept disposed notifier error across Flutter versions | — | <span style="white-space: nowrap;">2026-11-11</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | feature/US-53-lot-publication → develop | <span style="white-space: nowrap;">[e1a8845](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/e1a8845708ba94994c7332903f2bc8c1c4392444)</span> | fix(catalog_admin): answer each action next to it and in Spanish | - Show errors and confirmations above the button that asked for them, with the error or info banner, instead of at the top of the list. - Check names, coordinates, financing rules, stages, prices and the polygon before sending them, naming the field to correct. - Read prices as soles, so 38,000 is no longer sent as 38. - Translate the rejections of the Web Services (duplicate lot code, crossed polygon, project without lots) instead of appending their English details. - Name project and lot statuses in Spanish. - Clear the project and lot forms after saving, keep the chosen stage and ignore a second tap while an action runs. | <span style="white-space: nowrap;">2026-11-12</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | feature/US-53-lot-publication → develop | <span style="white-space: nowrap;">[69ee0d6](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/69ee0d6820465b83ea72e22f87504a29f787f16f)</span> | test(catalog_admin): cover the catalog page, its checks and its messages | — | <span style="white-space: nowrap;">2026-11-12</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | feature/US-53-lot-publication → develop | <span style="white-space: nowrap;">[3ee1735](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/3ee1735ab527895213546d6e81aeb23684d5f463)</span> | refactor(catalog_admin): layer the back-office like the rest of the app | Split the catalog back-office into domain, application, infrastructure and presentation, following the structure described in the README: | <span style="white-space: nowrap;">2026-11-12</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | feature/US-53-lot-publication → develop | <span style="white-space: nowrap;">[761ce2f](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/761ce2fc4e859902c2af688217250d5c873c8480)</span> | Merge pull request #4 from 1ACC0238-2620-13981-NovaCorp-InmoNode/feature/US-53-lot-publication | feat(catalog_admin): create, register and publish projects and lots | <span style="white-space: nowrap;">2026-11-12</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | chore/T45-T46-deploy → develop | <span style="white-space: nowrap;">[5b9647d](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/5b9647d94bc3d87c87955354194b68f39737a0f2)</span> | fix(android): let release builds reach the Web Services | The INTERNET permission was only declared in the debug and profile manifests, so a release APK could not call Render. | <span style="white-space: nowrap;">2026-11-12</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | chore/T45-T46-deploy → develop | <span style="white-space: nowrap;">[8d914d8](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/8d914d8c56c80e127963111031f652874c9b01ec)</span> | build(android): sign release builds with the team upload keystore | android/key.properties points to the keystore; neither is committed. Without that file, release builds keep using the debug key. | <span style="white-space: nowrap;">2026-11-12</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | chore/T45-T46-deploy → develop | <span style="white-space: nowrap;">[9ab1797](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/9ab1797939f723a0a7ae7dc3ca853bb707bb8241)</span> | build(web): serve the app on every Vercel route | Paths that are not files fall back to index.html, so the /verify-email and /reset-password links in the emails open the app. | <span style="white-space: nowrap;">2026-11-12</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | chore/T45-T46-deploy → develop | <span style="white-space: nowrap;">[3615e0b](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/3615e0b50e6e17d69ae4b586ee31afd1fd518cf7)</span> | chore(release): set version 0.2.0+2 for the Sprint 2 builds | — | <span style="white-space: nowrap;">2026-11-12</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | chore/T45-T46-deploy → develop | <span style="white-space: nowrap;">[32d1bb7](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/32d1bb7a4c8f2f3cb78eac77bef8f0785eb0420b)</span> | docs(readme): describe the Vercel and Firebase App Distribution deploys | — | <span style="white-space: nowrap;">2026-11-12</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | chore/T45-T46-deploy → develop | <span style="white-space: nowrap;">[4dd67d1](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/4dd67d1738ed20408417766c0a56f6054070c254)</span> | Merge pull request #5 from 1ACC0238-2620-13981-NovaCorp-InmoNode/chore/T45-T46-deploy | chore(release): deploy Flutter Web to Vercel and the APK to Firebase App Distribution | <span style="white-space: nowrap;">2026-11-12</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | test/T42-bdd-acceptance → develop | <span style="white-space: nowrap;">[ea13d49](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/ea13d49b39b0421cf5f527aa38b583cb0cbdeeb1)</span> | build(test): generate acceptance tests from Gherkin with bdd_widget_test | — | <span style="white-space: nowrap;">2026-11-12</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | test/T42-bdd-acceptance → develop | <span style="white-space: nowrap;">[cf12ead](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/cf12ead26d7731605f9da264ffe3c62c8b7d0eb5)</span> | test(acceptance): add in-memory Web Services and drive the real app | — | <span style="white-space: nowrap;">2026-11-12</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | test/T42-bdd-acceptance → develop | <span style="white-space: nowrap;">[09ddc93](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/09ddc936cf9b00b515243770b0c4a3fddafc4ce1)</span> | test(acceptance): automate the acceptance criteria of the Sprint 2 stories | — | <span style="white-space: nowrap;">2026-11-12</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | test/T42-bdd-acceptance → develop | <span style="white-space: nowrap;">[3115007](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/3115007362be79eb705a374701d9e5841f28bb4f)</span> | ci: run analysis, unit and acceptance tests on pull requests | — | <span style="white-space: nowrap;">2026-11-12</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | test/T42-bdd-acceptance → develop | <span style="white-space: nowrap;">[94bc473](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/94bc4737d8536e41394bad5549230b1348a5f5d1)</span> | docs(readme): describe the acceptance tests and the CI workflow | — | <span style="white-space: nowrap;">2026-11-12</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | test/T42-bdd-acceptance → develop | <span style="white-space: nowrap;">[d7648a3](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/d7648a31b10fa2a124972d96a25f6c657e73364a)</span> | Merge pull request #6 from 1ACC0238-2620-13981-NovaCorp-InmoNode/test/T42-bdd-acceptance | T42: Automate the BDD acceptance tests of the Sprint 2 stories | <span style="white-space: nowrap;">2026-11-12</span> |
+
+</div>
 
 La rama de cada commit corresponde al pull request que lo integró; la configuración inicial y la planificación se registraron directamente en `develop`. La columna Commit Message Body reproduce el primer párrafo del cuerpo del commit; en los merges de GitHub es el título del pull request, y los commits sin cuerpo aparecen con (—). Las fechas son las de commit en GMT-5.
 
@@ -1269,19 +1325,23 @@ La [Tabla 4.24](#tabla-4-24) relaciona cada grupo de pruebas con su historia, la
 
 *Pruebas automatizadas del Sprint 2*
 
+<div style="font-size: 11px; line-height: 1.45;">
+
 | Test Id | Type | User Story | Class and behavior | Test file | Result |
 |:---|:---|:---|:---|:---|:---|
-| TS14 | Unit | US-14 | Casos de uso de sesión: el inicio guarda la sesión, el cierre la limpia aunque falle la red y la restauración refresca un token vencido; el proveedor de tokens avisa cuando el refresh falla. | session_<wbr>use_<wbr>cases_<wbr>test.<wbr>dart, session_<wbr>token_<wbr>provider_<wbr>test.<wbr>dart | 12 + 6 casos aprobados. |
-| TS15 | Unit | US-14 | AuthRepositoryImpl contra respuestas simuladas: cuenta Inactiva, 409 USER_CONFLICT, verificación y recuperación; claims del JWT; almacenamiento seguro de la sesión; AuthorizedClient agrega el Bearer y reintenta tras refrescar ante un 401. | auth_<wbr>repository_<wbr>impl_<wbr>test.<wbr>dart, jwt_<wbr>claims_<wbr>test.<wbr>dart, session_<wbr>repository_<wbr>impl_<wbr>test.<wbr>dart, authorized_<wbr>client_<wbr>test.<wbr>dart | 10 + 2 + 3 + 4 casos aprobados. |
-| TS16 | Unit / Widget | US-14 | ViewModels de registro, verificación, inicio de sesión y recuperación; validación de correo y contraseña; lectura de los enlaces de correo; página de inicio de sesión. | auth_<wbr>view_<wbr>models_<wbr>test.<wbr>dart, auth_<wbr>validators_<wbr>test.<wbr>dart, email_<wbr>link_<wbr>test.<wbr>dart, login_<wbr>page_<wbr>test.<wbr>dart | 20 + 7 + 3 + 4 casos aprobados. |
-| TS17 | Unit / Widget | US-15 | ProjectRepositoryImpl, ViewModels del catálogo, tarjetas con y sin stock (Vendido Totalmente), página de proyectos y formato de montos en soles. | project_<wbr>repository_<wbr>impl_<wbr>test.<wbr>dart, catalog_<wbr>view_<wbr>models_<wbr>test.<wbr>dart, project_<wbr>card_<wbr>test.<wbr>dart, projects_<wbr>page_<wbr>test.<wbr>dart, formats_<wbr>test.<wbr>dart | 5 + 6 + 4 + 7 + 6 casos aprobados. |
-| TS18 | Unit / Widget | US-17 | Cuota inicial mínima del lote, QuotationRepositoryImpl con los rechazos del backend, ViewModels del simulador, panel de resultados y página del Simulador. | quotable_<wbr>lot_<wbr>test.<wbr>dart, quotation_<wbr>repository_<wbr>impl_<wbr>test.<wbr>dart, simulation_<wbr>view_<wbr>model_<wbr>test.<wbr>dart, simulator_<wbr>view_<wbr>model_<wbr>test.<wbr>dart, simulation_<wbr>panel_<wbr>test.<wbr>dart, simulator_<wbr>page_<wbr>test.<wbr>dart | 6 + 7 + 11 + 6 + 5 + 3 casos aprobados. |
-| TS19 | Unit / Widget | US-51, US-52, US-53 | Polígono cerrado y sin cruces; casos de uso, repositorio con rechazos tipados, validación de campos, etiquetas en español, ViewModel y página del back-office. | lot_<wbr>boundary_<wbr>test.<wbr>dart, catalog_<wbr>admin_<wbr>use_<wbr>cases_<wbr>test.<wbr>dart, admin_<wbr>catalog_<wbr>repository_<wbr>impl_<wbr>test.<wbr>dart, admin_<wbr>catalog_<wbr>validators_<wbr>test.<wbr>dart, admin_<wbr>catalog_<wbr>labels_<wbr>test.<wbr>dart, admin_<wbr>catalog_<wbr>view_<wbr>model_<wbr>test.<wbr>dart, admin_<wbr>catalog_<wbr>page_<wbr>test.<wbr>dart | 4 + 3 + 7 + 10 + 4 + 7 + 10 casos aprobados. |
-| TS20 | Acceptance (BDD) | US-14, US-15, US-17, US-51, US-52, US-53 | Doce escenarios Gherkin, que con los ejemplos de los Scenario Outline suman 14 casos, ejecutados sobre la aplicación real ([Tabla 4.25](#tabla-4-25)). | test/<wbr>acceptance/<wbr>us*.<wbr>feature | 14 casos aprobados. |
-| TS21 | Integration | US-14 | Registro, verificación, inicio de sesión, rotación del refresh token, cierre de sesión, bloqueo y recuperación de contraseña por HTTP; reglas de acceso por rol y CORS; persistencia de los refresh tokens. | Auth<wbr>Controller<wbr>Integration<wbr>Test.<wbr>java, Web<wbr>Security<wbr>Configuration<wbr>Integration<wbr>Test.<wbr>java, Refresh<wbr>Token<wbr>Repository<wbr>Impl<wbr>Integration<wbr>Test.<wbr>java | 16 + 10 + 3 casos aprobados con PostgreSQL en Testcontainers. |
-| TS22 | Integration | US-15 | Catálogo público con rango de precios y disponibilidad, proyectos vendidos visibles, borradores ocultos, lotes en GeoJSON y filtros; alta y publicación de proyectos e importación de lotes. | Project<wbr>Catalog<wbr>Integration<wbr>Test.<wbr>java, Projects<wbr>Controller<wbr>Integration<wbr>Test.<wbr>java, Project<wbr>Lots<wbr>Controller<wbr>Integration<wbr>Test.<wbr>java | 8 + 6 + 4 casos aprobados con PostgreSQL en Testcontainers. |
-| TS23 | Integration | US-17 | Simulación con las reglas del proyecto, rechazo de la cuota inicial menor al mínimo y del plazo mayor al máximo, lotes no disponibles o de proyectos en borrador y acceso solo para BUYER. | Quotations<wbr>Integration<wbr>Test.<wbr>java | 7 casos aprobados con PostgreSQL en Testcontainers. |
-| TS24 | Integration | US-51, US-52, US-53 | Alta de proyecto en DRAFT con sus etapas y rechazo sin ubicación; alta de lote en DRAFT y rechazo de polígono cruzado, código repetido, etapa ajena y proyecto inexistente; publicación del proyecto solo con lotes y del lote solo con su proyecto publicado; el lote publicado aparece como AVAILABLE en el catálogo del comprador; 403 para BUYER y 401 sin sesión. | Catalog<wbr>Administration<wbr>Integration<wbr>Test.<wbr>java | 12 casos aprobados con PostgreSQL en Testcontainers. |
+| <span style="white-space: nowrap;">TS14</span> | Unit | US-14 | Casos de uso de sesión: el inicio guarda la sesión, el cierre la limpia aunque falle la red y la restauración refresca un token vencido; el proveedor de tokens avisa cuando el refresh falla. | session_<wbr>use_<wbr>cases_<wbr>test.<wbr>dart, session_<wbr>token_<wbr>provider_<wbr>test.<wbr>dart | 12 + 6 casos aprobados. |
+| <span style="white-space: nowrap;">TS15</span> | Unit | US-14 | AuthRepositoryImpl contra respuestas simuladas: cuenta Inactiva, 409 USER_CONFLICT, verificación y recuperación; claims del JWT; almacenamiento seguro de la sesión; AuthorizedClient agrega el Bearer y reintenta tras refrescar ante un 401. | auth_<wbr>repository_<wbr>impl_<wbr>test.<wbr>dart, jwt_<wbr>claims_<wbr>test.<wbr>dart, session_<wbr>repository_<wbr>impl_<wbr>test.<wbr>dart, authorized_<wbr>client_<wbr>test.<wbr>dart | 10 + 2 + 3 + 4 casos aprobados. |
+| <span style="white-space: nowrap;">TS16</span> | Unit / Widget | US-14 | ViewModels de registro, verificación, inicio de sesión y recuperación; validación de correo y contraseña; lectura de los enlaces de correo; página de inicio de sesión. | auth_<wbr>view_<wbr>models_<wbr>test.<wbr>dart, auth_<wbr>validators_<wbr>test.<wbr>dart, email_<wbr>link_<wbr>test.<wbr>dart, login_<wbr>page_<wbr>test.<wbr>dart | 20 + 7 + 3 + 4 casos aprobados. |
+| <span style="white-space: nowrap;">TS17</span> | Unit / Widget | US-15 | ProjectRepositoryImpl, ViewModels del catálogo, tarjetas con y sin stock (Vendido Totalmente), página de proyectos y formato de montos en soles. | project_<wbr>repository_<wbr>impl_<wbr>test.<wbr>dart, catalog_<wbr>view_<wbr>models_<wbr>test.<wbr>dart, project_<wbr>card_<wbr>test.<wbr>dart, projects_<wbr>page_<wbr>test.<wbr>dart, formats_<wbr>test.<wbr>dart | 5 + 6 + 4 + 7 + 6 casos aprobados. |
+| <span style="white-space: nowrap;">TS18</span> | Unit / Widget | US-17 | Cuota inicial mínima del lote, QuotationRepositoryImpl con los rechazos del backend, ViewModels del simulador, panel de resultados y página del Simulador. | quotable_<wbr>lot_<wbr>test.<wbr>dart, quotation_<wbr>repository_<wbr>impl_<wbr>test.<wbr>dart, simulation_<wbr>view_<wbr>model_<wbr>test.<wbr>dart, simulator_<wbr>view_<wbr>model_<wbr>test.<wbr>dart, simulation_<wbr>panel_<wbr>test.<wbr>dart, simulator_<wbr>page_<wbr>test.<wbr>dart | 6 + 7 + 11 + 6 + 5 + 3 casos aprobados. |
+| <span style="white-space: nowrap;">TS19</span> | Unit / Widget | US-51, US-52, US-53 | Polígono cerrado y sin cruces; casos de uso, repositorio con rechazos tipados, validación de campos, etiquetas en español, ViewModel y página del back-office. | lot_<wbr>boundary_<wbr>test.<wbr>dart, catalog_<wbr>admin_<wbr>use_<wbr>cases_<wbr>test.<wbr>dart, admin_<wbr>catalog_<wbr>repository_<wbr>impl_<wbr>test.<wbr>dart, admin_<wbr>catalog_<wbr>validators_<wbr>test.<wbr>dart, admin_<wbr>catalog_<wbr>labels_<wbr>test.<wbr>dart, admin_<wbr>catalog_<wbr>view_<wbr>model_<wbr>test.<wbr>dart, admin_<wbr>catalog_<wbr>page_<wbr>test.<wbr>dart | 4 + 3 + 7 + 10 + 4 + 7 + 10 casos aprobados. |
+| <span style="white-space: nowrap;">TS20</span> | Acceptance (BDD) | US-14, US-15, US-17, US-51, US-52, US-53 | Doce escenarios Gherkin, que con los ejemplos de los Scenario Outline suman 14 casos, ejecutados sobre la aplicación real ([Tabla 4.25](#tabla-4-25)). | test/<wbr>acceptance/<wbr>us*.<wbr>feature | 14 casos aprobados. |
+| <span style="white-space: nowrap;">TS21</span> | Integration | US-14 | Registro, verificación, inicio de sesión, rotación del refresh token, cierre de sesión, bloqueo y recuperación de contraseña por HTTP; reglas de acceso por rol y CORS; persistencia de los refresh tokens. | Auth<wbr>Controller<wbr>Integration<wbr>Test.<wbr>java, Web<wbr>Security<wbr>Configuration<wbr>Integration<wbr>Test.<wbr>java, Refresh<wbr>Token<wbr>Repository<wbr>Impl<wbr>Integration<wbr>Test.<wbr>java | 16 + 10 + 3 casos aprobados con PostgreSQL en Testcontainers. |
+| <span style="white-space: nowrap;">TS22</span> | Integration | US-15 | Catálogo público con rango de precios y disponibilidad, proyectos vendidos visibles, borradores ocultos, lotes en GeoJSON y filtros; alta y publicación de proyectos e importación de lotes. | Project<wbr>Catalog<wbr>Integration<wbr>Test.<wbr>java, Projects<wbr>Controller<wbr>Integration<wbr>Test.<wbr>java, Project<wbr>Lots<wbr>Controller<wbr>Integration<wbr>Test.<wbr>java | 8 + 6 + 4 casos aprobados con PostgreSQL en Testcontainers. |
+| <span style="white-space: nowrap;">TS23</span> | Integration | US-17 | Simulación con las reglas del proyecto, rechazo de la cuota inicial menor al mínimo y del plazo mayor al máximo, lotes no disponibles o de proyectos en borrador y acceso solo para BUYER. | Quotations<wbr>Integration<wbr>Test.<wbr>java | 7 casos aprobados con PostgreSQL en Testcontainers. |
+| <span style="white-space: nowrap;">TS24</span> | Integration | US-51, US-52, US-53 | Alta de proyecto en DRAFT con sus etapas y rechazo sin ubicación; alta de lote en DRAFT y rechazo de polígono cruzado, código repetido, etapa ajena y proyecto inexistente; publicación del proyecto solo con lotes y del lote solo con su proyecto publicado; el lote publicado aparece como AVAILABLE en el catálogo del comprador; 403 para BUYER y 401 sin sesión. | Catalog<wbr>Administration<wbr>Integration<wbr>Test.<wbr>java | 12 casos aprobados con PostgreSQL en Testcontainers. |
+
+</div>
 
 La [Tabla 4.25](#tabla-4-25) presenta el resultado de cada escenario de aceptación, tomado del resumen de `Flutter CI` que muestra la [Figura 4.37](#figura-4-37). Los archivos `.feature` se encuentran en [test/acceptance](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/tree/d7648a31b10fa2a124972d96a25f6c657e73364a/test/acceptance).
 
@@ -1290,6 +1350,8 @@ La [Tabla 4.25](#tabla-4-25) presenta el resultado de cada escenario de aceptaci
 **Tabla 4.25**
 
 *Resultados de los escenarios de aceptación del Sprint 2*
+
+<div style="font-size: 12px; line-height: 1.45;">
 
 | User Story | Feature | Scenario | Cases | Result |
 |:---|:---|:---|:---:|:---|
@@ -1305,6 +1367,8 @@ La [Tabla 4.25](#tabla-4-25) presenta el resultado de cada escenario de aceptaci
 | US-52 | Lot registration with its technical sheet and cadastral polygon | Invalid polygon rejected (polígono cruzado y polígono de dos vértices) | 2 | Passed |
 | US-53 | Lot publication to the catalog | Successful publication | 1 | Passed |
 | US-53 | Lot publication to the catalog | Publication blocked by missing data (sin precio y sin polígono) | 2 | Passed |
+
+</div>
 
 <a id="figura-4-37"></a>
 
@@ -1349,19 +1413,23 @@ La [Tabla 4.26](#tabla-4-26) lista los commits que incorporaron las pruebas.
 
 *Commits relacionados con pruebas en el Sprint 2*
 
+<div style="font-size: 11px; line-height: 1.45;">
+
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
 |:---|:---|:---|:---|:---|:---|
-| Inmo<wbr>Node-<wbr>Flutter | feature/<wbr>US-14-<wbr>buyer-<wbr>account → develop | [632f0d2](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/632f0d2d7b7d5d30e0128441d09669e6875223ea) | test(iam): cover auth use cases, repository and view models | — (pruebas de TS14 a TS16) | 2026-11-11 |
-| Inmo<wbr>Node-<wbr>Flutter | feature/<wbr>US-14-<wbr>buyer-<wbr>account → develop | [b5ed32a](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/b5ed32ae88c143df1e5efdd8e0c8296ed6cde556) | test(iam): cover the password recovery flow | — | 2026-11-11 |
-| Inmo<wbr>Node-<wbr>Flutter | feature/<wbr>US-15-<wbr>project-<wbr>catalog → develop | [514699e](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/514699e557f57fddb5a35afa06cccd8056097f7c) | test(catalog): cover the catalog with and without stock | — (TS17, salvo formats_<wbr>test.<wbr>dart, que llegó con el commit [4c81a96](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/4c81a9608c7e5446de8f66867b627c0e960fdca4) del formato de montos) | 2026-11-11 |
-| Inmo<wbr>Node-<wbr>Flutter | feature/<wbr>US-17-<wbr>financing-<wbr>simulation → develop | [bdecd56](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/bdecd56e32e30d9b6c0ff45b678e6901f8d56d69) | test(quotations): cover the simulator, the minimum down payment and the schedule | — (TS18) | 2026-11-11 |
-| Inmo<wbr>Node-<wbr>Flutter | feature/<wbr>US-53-<wbr>lot-<wbr>publication → develop | [413a969](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/413a969b978777e482cb9436a9096faeb0da7a3a) | test(quotations): accept disposed notifier error across Flutter versions | — | 2026-11-11 |
-| Inmo<wbr>Node-<wbr>Flutter | feature/<wbr>US-53-<wbr>lot-<wbr>publication → develop | [69ee0d6](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/69ee0d6820465b83ea72e22f87504a29f787f16f) | test(catalog_admin): cover the catalog page, its checks and its messages | — (pruebas de etiquetas y de página de TS19) | 2026-11-12 |
-| Inmo<wbr>Node-<wbr>Flutter | feature/<wbr>US-53-<wbr>lot-<wbr>publication → develop | [3ee1735](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/3ee1735ab527895213546d6e81aeb23684d5f463) | refactor(catalog_admin): layer the back-office like the rest of the app | Separa el back-office en dominio, aplicación, infraestructura y presentación (agrega las pruebas de polígono, casos de uso, repositorio, validación y ViewModel de TS19) | 2026-11-12 |
-| Inmo<wbr>Node-<wbr>Flutter | test/<wbr>T42-<wbr>bdd-<wbr>acceptance → develop | [cf12ead](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/cf12ead26d7731605f9da264ffe3c62c8b7d0eb5) | test(acceptance): add in-memory Web Services and drive the real app | — (soporte de TS20) | 2026-11-12 |
-| Inmo<wbr>Node-<wbr>Flutter | test/<wbr>T42-<wbr>bdd-<wbr>acceptance → develop | [09ddc93](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/09ddc936cf9b00b515243770b0c4a3fddafc4ce1) | test(acceptance): automate the acceptance criteria of the Sprint 2 stories | — (TS20) | 2026-11-12 |
-| Inmo<wbr>Node-<wbr>Flutter | test/<wbr>T42-<wbr>bdd-<wbr>acceptance → develop | [3115007](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/3115007362be79eb705a374701d9e5841f28bb4f) | ci: run analysis, unit and acceptance tests on pull requests | — (workflow Flutter CI) | 2026-11-12 |
-| Inmo<wbr>Node-<wbr>Backend | test/<wbr>T43-<wbr>catalog-<wbr>administration-<wbr>integration → develop | [b3ded28](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/b3ded28c7f6ce17308f0ab8cb084cba05933a352) | test(catalog): cover the catalog back-office web services against PostgreSQL | Registers projects with stages and their lots, rejects crossing polygons, repeated codes and foreign stages, enforces the publication order and checks that a published lot reaches the buyer catalog. (TS24) | 2026-11-12 |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | feature/<wbr>US-14-<wbr>buyer-<wbr>account → develop | <span style="white-space: nowrap;">[632f0d2](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/632f0d2d7b7d5d30e0128441d09669e6875223ea)</span> | test(iam): cover auth use cases, repository and view models | — (pruebas de TS14 a TS16) | <span style="white-space: nowrap;">2026-11-11</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | feature/<wbr>US-14-<wbr>buyer-<wbr>account → develop | <span style="white-space: nowrap;">[b5ed32a](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/b5ed32ae88c143df1e5efdd8e0c8296ed6cde556)</span> | test(iam): cover the password recovery flow | — | <span style="white-space: nowrap;">2026-11-11</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | feature/<wbr>US-15-<wbr>project-<wbr>catalog → develop | <span style="white-space: nowrap;">[514699e](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/514699e557f57fddb5a35afa06cccd8056097f7c)</span> | test(catalog): cover the catalog with and without stock | — (TS17, salvo formats_<wbr>test.<wbr>dart, que llegó con el commit [4c81a96](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/4c81a9608c7e5446de8f66867b627c0e960fdca4) del formato de montos) | <span style="white-space: nowrap;">2026-11-11</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | feature/<wbr>US-17-<wbr>financing-<wbr>simulation → develop | <span style="white-space: nowrap;">[bdecd56](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/bdecd56e32e30d9b6c0ff45b678e6901f8d56d69)</span> | test(quotations): cover the simulator, the minimum down payment and the schedule | — (TS18) | <span style="white-space: nowrap;">2026-11-11</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | feature/<wbr>US-53-<wbr>lot-<wbr>publication → develop | <span style="white-space: nowrap;">[413a969](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/413a969b978777e482cb9436a9096faeb0da7a3a)</span> | test(quotations): accept disposed notifier error across Flutter versions | — | <span style="white-space: nowrap;">2026-11-11</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | feature/<wbr>US-53-<wbr>lot-<wbr>publication → develop | <span style="white-space: nowrap;">[69ee0d6](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/69ee0d6820465b83ea72e22f87504a29f787f16f)</span> | test(catalog_admin): cover the catalog page, its checks and its messages | — (pruebas de etiquetas y de página de TS19) | <span style="white-space: nowrap;">2026-11-12</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | feature/<wbr>US-53-<wbr>lot-<wbr>publication → develop | <span style="white-space: nowrap;">[3ee1735](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/3ee1735ab527895213546d6e81aeb23684d5f463)</span> | refactor(catalog_admin): layer the back-office like the rest of the app | Separa el back-office en dominio, aplicación, infraestructura y presentación (agrega las pruebas de polígono, casos de uso, repositorio, validación y ViewModel de TS19) | <span style="white-space: nowrap;">2026-11-12</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | test/<wbr>T42-<wbr>bdd-<wbr>acceptance → develop | <span style="white-space: nowrap;">[cf12ead](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/cf12ead26d7731605f9da264ffe3c62c8b7d0eb5)</span> | test(acceptance): add in-memory Web Services and drive the real app | — (soporte de TS20) | <span style="white-space: nowrap;">2026-11-12</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | test/<wbr>T42-<wbr>bdd-<wbr>acceptance → develop | <span style="white-space: nowrap;">[09ddc93](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/09ddc936cf9b00b515243770b0c4a3fddafc4ce1)</span> | test(acceptance): automate the acceptance criteria of the Sprint 2 stories | — (TS20) | <span style="white-space: nowrap;">2026-11-12</span> |
+| <span style="white-space: nowrap;">InmoNode-Flutter</span> | test/<wbr>T42-<wbr>bdd-<wbr>acceptance → develop | <span style="white-space: nowrap;">[3115007](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/3115007362be79eb705a374701d9e5841f28bb4f)</span> | ci: run analysis, unit and acceptance tests on pull requests | — (workflow Flutter CI) | <span style="white-space: nowrap;">2026-11-12</span> |
+| <span style="white-space: nowrap;">InmoNode-Backend</span> | test/<wbr>T43-<wbr>catalog-<wbr>administration-<wbr>integration → develop | <span style="white-space: nowrap;">[b3ded28](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/b3ded28c7f6ce17308f0ab8cb084cba05933a352)</span> | test(catalog): cover the catalog back-office web services against PostgreSQL | Registers projects with stages and their lots, rejects crossing polygons, repeated codes and foreign stages, enforces the publication order and checks that a published lot reaches the buyer catalog. (TS24) | <span style="white-space: nowrap;">2026-11-12</span> |
+
+</div>
 
 Las pruebas de integración TS21 a TS23 ya formaban parte del backend; T43 las ejecutó en CI y agregó TS24. Los resultados de cada ejecución quedan como artefactos de GitHub Actions: `acceptance-results` en Flutter y `test-reports` en el backend.
 
@@ -1375,6 +1443,8 @@ Durante el Sprint 2 la aplicación Flutter se ejecutó con dos roles: el comprad
 
 *Evidencia de ejecución de la aplicación Flutter en el Sprint 2*
 
+<div style="font-size: 12px; line-height: 1.45;">
+
 | Producto | Historia | Flujo | Resultado | Evidencia           |
 |:---|:---|:---|:---|:--------------------|
 | Aplicación Flutter | US-14 | Registro e inicio de sesión | El formulario de creación de cuenta exige una contraseña de al menos 8 caracteres y su confirmación; la pantalla de inicio de sesión da acceso a la recuperación de contraseña. | Figuras 4.39 y 4.40 |
@@ -1383,6 +1453,8 @@ Durante el Sprint 2 la aplicación Flutter se ejecutó con dos roles: el comprad
 | Aplicación Flutter | US-15 | Catálogo de proyectos y lotes | La lista muestra el rango de precios y la disponibilidad; el detalle presenta las condiciones de financiamiento, las etapas y los lotes disponibles. | Figuras 4.42 a 4.44 |
 | Aplicación Flutter | US-17 | Simulación de financiamiento | Con una cuota inicial de S/ 4,000.00 el sistema exige el mínimo de S/ 4,500.00; con la cuota mínima calcula una cuota mensual de S/ 897.55 y un cronograma de 60 cuotas. | Figuras 4.45 a 4.51 |
 | Aplicación Flutter | US-51, US-52, US-53 | Alta y publicación en la administración del catálogo | Se registra un proyecto borrador, se carga por su ID, se registran lotes y se publican; el botón Publicar proyecto aparece deshabilitado cuando el proyecto ya está publicado. | Figuras 4.52 a 4.55 |
+
+</div>
 
 Acceso de los usuarios con sus credenciales, creación de cuenta y recuperación de contraseña (US-14).
 
@@ -1631,18 +1703,22 @@ La [Tabla 4.28](#tabla-4-28) presenta las acciones documentadas.
 
 *Endpoints de identidad y cotizaciones documentados con OpenAPI en el Sprint 2*
 
+<div style="font-size: 12px; line-height: 1.45;">
+
 | Verbo | Endpoint | Acción implementada | Parámetros | Response y explicación |
 |:---|:---|:---|:---|:---|
-| POST | /<wbr>api/<wbr>v1/<wbr>auth/<wbr>register | Registrar cuenta de comprador (US-14) | Público; `email` válido y `password` de 8 a 72 caracteres (ejemplo A). | 201 con `id`, `email`, `role=BUYER` y `status=INACTIVE`, y envío del enlace de verificación. 400 VALIDATION_ERROR por datos inválidos; 409 USER_CONFLICT si el correo ya está registrado. |
-| POST | /<wbr>api/<wbr>v1/<wbr>auth/<wbr>verify-<wbr>email | Activar la cuenta (US-14) | Público; `token` del enlace del correo. | 200 con la cuenta en `status=ACTIVE`. 400 VALIDATION_ERROR si el token no existe, venció o ya se usó. |
-| POST | /<wbr>api/<wbr>v1/<wbr>auth/<wbr>resend-<wbr>verification | Reenviar el enlace de verificación (US-14) | Público; `email`. | 204 siempre, para no revelar si la cuenta existe. Solo una cuenta pendiente recibe el correo, con 60 s de espera entre envíos. |
-| POST | /<wbr>api/<wbr>v1/<wbr>auth/<wbr>login | Iniciar sesión (US-14; también US-01 del agente de campo) | Público; `email` y `password` (ejemplo B). | 200 con `token` (JWT con el claim `role`), `tokenType`, `expiresIn` y `refreshToken`. 401 INVALID_CREDENTIALS; 403 ACCOUNT_INACTIVE si el correo no está verificado; 423 ACCOUNT_LOCKED tras el quinto intento fallido. |
-| POST | /<wbr>api/<wbr>v1/<wbr>auth/<wbr>refresh | Renovar la sesión (US-14) | Público; `refreshToken`. | 200 con un nuevo par de tokens; el refresh token presentado deja de servir. 401 INVALID_REFRESH_TOKEN; reutilizar uno ya usado revoca todas las sesiones de la cuenta. |
-| POST | /<wbr>api/<wbr>v1/<wbr>auth/<wbr>logout | Cerrar sesión (US-14) | Público; `refreshToken`. | 204 siempre, con el refresh token revocado. El JWT sigue vigente hasta vencer, por lo que el cliente lo descarta. |
-| POST | /<wbr>api/<wbr>v1/<wbr>auth/<wbr>forgot-<wbr>password | Solicitar la recuperación de contraseña (US-14) | Público; `email`. | 204 siempre. Solo una cuenta activa recibe el enlace, que funciona una vez durante 30 minutos. |
-| POST | /<wbr>api/<wbr>v1/<wbr>auth/<wbr>reset-<wbr>password | Restablecer la contraseña (US-14) | Público; `token` y `newPassword` de 8 a 72 caracteres. | 204 sin cuerpo; la cuenta se desbloquea y todas sus sesiones se cierran. 400 INVALID_RESET_TOKEN o VALIDATION_ERROR. |
-| POST | /<wbr>api/<wbr>v1/<wbr>lots/<wbr>{lot<wbr>Id}/<wbr>quotations | Simular el financiamiento de un lote (US-17) | Token con rol BUYER; `lotId` en la ruta; `initialPayment` y `termMonths` (ejemplo C). | 201 con la cotización: monto financiado, tasa anual, cuota mensual, intereses, total, vigencia de 7 días y cronograma de cuotas por el sistema francés. 400 VALIDATION_ERROR si la cuota inicial es menor al mínimo o cubre todo el precio, o si el plazo supera el máximo; 401 sin token; 403 con otro rol; 404 LOT_NOT_FOUND; 409 LOT_CONFLICT si el lote no está disponible. |
-| GET | /<wbr>api/<wbr>v1/<wbr>quotations/<wbr>{quotation<wbr>Id} | Consultar una cotización propia (soporte de US-17) | Token con rol BUYER; `quotationId` en la ruta. | 200 con la cotización y su cronograma. 404 QUOTATION_NOT_FOUND si no existe o pertenece a otro comprador. |
+| <span style="white-space: nowrap;">POST</span> | /<wbr>api/<wbr>v1/<wbr>auth/<wbr>register | Registrar cuenta de comprador (US-14) | Público; `email` válido y `password` de 8 a 72 caracteres (ejemplo A). | 201 con `id`, `email`, `role=BUYER` y `status=INACTIVE`, y envío del enlace de verificación. 400 VALIDATION_ERROR por datos inválidos; 409 USER_CONFLICT si el correo ya está registrado. |
+| <span style="white-space: nowrap;">POST</span> | /<wbr>api/<wbr>v1/<wbr>auth/<wbr>verify-<wbr>email | Activar la cuenta (US-14) | Público; `token` del enlace del correo. | 200 con la cuenta en `status=ACTIVE`. 400 VALIDATION_ERROR si el token no existe, venció o ya se usó. |
+| <span style="white-space: nowrap;">POST</span> | /<wbr>api/<wbr>v1/<wbr>auth/<wbr>resend-<wbr>verification | Reenviar el enlace de verificación (US-14) | Público; `email`. | 204 siempre, para no revelar si la cuenta existe. Solo una cuenta pendiente recibe el correo, con 60 s de espera entre envíos. |
+| <span style="white-space: nowrap;">POST</span> | /<wbr>api/<wbr>v1/<wbr>auth/<wbr>login | Iniciar sesión (US-14; también US-01 del agente de campo) | Público; `email` y `password` (ejemplo B). | 200 con `token` (JWT con el claim `role`), `tokenType`, `expiresIn` y `refreshToken`. 401 INVALID_CREDENTIALS; 403 ACCOUNT_INACTIVE si el correo no está verificado; 423 ACCOUNT_LOCKED tras el quinto intento fallido. |
+| <span style="white-space: nowrap;">POST</span> | /<wbr>api/<wbr>v1/<wbr>auth/<wbr>refresh | Renovar la sesión (US-14) | Público; `refreshToken`. | 200 con un nuevo par de tokens; el refresh token presentado deja de servir. 401 INVALID_REFRESH_TOKEN; reutilizar uno ya usado revoca todas las sesiones de la cuenta. |
+| <span style="white-space: nowrap;">POST</span> | /<wbr>api/<wbr>v1/<wbr>auth/<wbr>logout | Cerrar sesión (US-14) | Público; `refreshToken`. | 204 siempre, con el refresh token revocado. El JWT sigue vigente hasta vencer, por lo que el cliente lo descarta. |
+| <span style="white-space: nowrap;">POST</span> | /<wbr>api/<wbr>v1/<wbr>auth/<wbr>forgot-<wbr>password | Solicitar la recuperación de contraseña (US-14) | Público; `email`. | 204 siempre. Solo una cuenta activa recibe el enlace, que funciona una vez durante 30 minutos. |
+| <span style="white-space: nowrap;">POST</span> | /<wbr>api/<wbr>v1/<wbr>auth/<wbr>reset-<wbr>password | Restablecer la contraseña (US-14) | Público; `token` y `newPassword` de 8 a 72 caracteres. | 204 sin cuerpo; la cuenta se desbloquea y todas sus sesiones se cierran. 400 INVALID_RESET_TOKEN o VALIDATION_ERROR. |
+| <span style="white-space: nowrap;">POST</span> | /<wbr>api/<wbr>v1/<wbr>lots/<wbr>{lotId}/<wbr>quotations | Simular el financiamiento de un lote (US-17) | Token con rol BUYER; `lotId` en la ruta; `initialPayment` y `termMonths` (ejemplo C). | 201 con la cotización: monto financiado, tasa anual, cuota mensual, intereses, total, vigencia de 7 días y cronograma de cuotas por el sistema francés. 400 VALIDATION_ERROR si la cuota inicial es menor al mínimo o cubre todo el precio, o si el plazo supera el máximo; 401 sin token; 403 con otro rol; 404 LOT_NOT_FOUND; 409 LOT_CONFLICT si el lote no está disponible. |
+| <span style="white-space: nowrap;">GET</span> | /<wbr>api/<wbr>v1/<wbr>quotations/<wbr>{quotationId} | Consultar una cotización propia (soporte de US-17) | Token con rol BUYER; `quotationId` en la ruta. | 200 con la cotización y su cronograma. 404 QUOTATION_NOT_FOUND si no existe o pertenece a otro comprador. |
+
+</div>
 
 Los ejemplos A a C son requests de referencia para invocar los endpoints.
 
@@ -1731,7 +1807,7 @@ La [Tabla 4.29](#tabla-4-29) lista los commits relacionados con la documentació
 
 ##### 4.2.2.8. Software Deployment Evidence for Sprint Review
 
-En el Sprint 2 se publicó la versión web de Flutter en Vercel y se integró el backend corregido en la rama `main` para su despliegue en Render. La comprobación del 12 de noviembre de 2026 distingue entre la configuración versionada, la respuesta pública observada y la distribución de Android, para la cual no se dispone de una captura de Firebase App Distribution. La [Tabla 4.30](#tabla-4-30) reúne estas evidencias.
+En el Sprint 2 se publicó la versión web de Flutter en Vercel, se integró el backend corregido en la rama `main` para su despliegue en Render y se publicó el APK de Android en Firebase App Distribution. La comprobación distingue entre la configuración versionada, la respuesta pública observada y la recepción de cada entrega. La [Tabla 4.30](#tabla-4-30) reúne estas evidencias.
 
 <a id="tabla-4-30"></a>
 
@@ -1739,11 +1815,11 @@ En el Sprint 2 se publicó la versión web de Flutter en Vercel y se integró el
 
 *Publicación y verificación de los productos del Sprint 2*
 
-| Producto | Configuración y entrega | Comprobación del 12 de noviembre de 2026 | Alcance de la evidencia |
+| Producto | Configuración y entrega | Comprobación | Alcance de la evidencia |
 |:---|:---|:---|:---|
-| Flutter Web | El [pull request #5 de InmoNode-Flutter](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/pull/5) incorporó la configuración de Vercel y las instrucciones del README: `flutter build web --release`, publicación de `build/web` y reescritura de rutas hacia `index.html`. | [inmonode-swart.vercel.app](https://inmonode-swart.vercel.app/) cargó la pantalla de inicio de sesión; las rutas `/`, `/verify-email`, `/reset-password` y el recurso `/main.dart.js` respondieron HTTP 200 (Figura 4.61). | Confirma la disponibilidad de la aplicación web y sus rutas; la captura no demuestra por sí sola los flujos privados ni la configuración del panel de Vercel. |
-| Web Services | El [pull request #20 de InmoNode-Backend](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/pull/20) integró `develop` en `main`, la rama conectada al servicio Docker de Render descrito en la [sección 4.2.1.8](#4218-software-deployment-evidence-for-sprint-review). | [`GET /health`](https://inmonode-backend.onrender.com/health) respondió HTTP 200 con `status: UP`, `api: UP` y `database: UP` (Figura 4.62). | Verifica la disponibilidad de la API y de la conexión de base de datos en ese momento. El primer acceso esperó el arranque del servicio Free de Render. |
-| Flutter Android | El [README de InmoNode-Flutter](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/blob/develop/README.md) documenta la compilación del APK de release firmado y su entrega al grupo `novacorp` del proyecto Firebase `inmonode` mediante Firebase App Distribution. | Las capturas de ejecución en Android de la [sección 4.2.2.6](#4226-execution-evidence-for-sprint-review) muestran la aplicación en uso. | La ejecución en el dispositivo no acredita la carga de un APK en Firebase ni su recepción por los testers; esa distribución queda sin evidencia verificable en este informe. |
+| Flutter Web | El [pull request #5 de InmoNode-Flutter](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/pull/5) incorporó la configuración de Vercel y las instrucciones del README: `flutter build web --release`, publicación de `build/web` y reescritura de rutas hacia `index.html`. | El 12 de noviembre de 2026, [inmonode-swart.vercel.app](https://inmonode-swart.vercel.app/) cargó la pantalla de inicio de sesión; las rutas `/`, `/verify-email`, `/reset-password` y el recurso `/main.dart.js` respondieron HTTP 200 (Figura 4.61). | Confirma la disponibilidad de la aplicación web y sus rutas; la captura no demuestra por sí sola los flujos privados ni la configuración del panel de Vercel. |
+| Web Services | El [pull request #20 de InmoNode-Backend](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/pull/20) integró `develop` en `main`, la rama conectada al servicio Docker de Render descrito en la [sección 4.2.1.8](#4218-software-deployment-evidence-for-sprint-review). | El 12 de noviembre de 2026, [`GET /health`](https://inmonode-backend.onrender.com/health) respondió HTTP 200 con `status: UP`, `api: UP` y `database: UP` (Figura 4.62). | Verifica la disponibilidad de la API y de la conexión de base de datos en ese momento. El primer acceso esperó el arranque del servicio Free de Render. |
+| Flutter Android | El [README de InmoNode-Flutter](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/blob/develop/README.md) documenta la compilación del APK de release firmado y su entrega al grupo `novacorp` del proyecto Firebase `inmonode`, cuya aplicación Android es `com.novacorp.inmonode`. | El 26 de noviembre de 2026 se consultó en modo de solo lectura la API de Firebase App Distribution del proyecto `inmonode`. Registra una sola release, `46j5pd19i7220`: el APK de la versión 0.2.0 (build 2), cargado el 12 de noviembre de 2026 a las 13:53 (GMT-5) para el grupo NovaCorp, con la nota «Sprint 2 (0.2.0)». El proyecto no tiene testers registrados. | Acredita la publicación de la versión 0.2.0 (2), su fecha y su grupo de destino, pero no su recepción: como el proyecto no tiene testers registrados, no hay evidencia de que alguien recibiera la invitación o instalara el APK desde Firebase. La verificación de T46 queda pendiente, y las tareas T93 y T96 del Sprint 3 deben registrar a los testers y capturar su recepción. |
 
 Para permitir que la versión web consulte la API, la configuración del backend incluye el origen de Vercel en `CORS_ALLOWED_ORIGINS`; el README de Flutter también documenta las URL públicas de verificación de correo y recuperación de contraseña. La respuesta de `/health` y la carga de la pantalla de acceso confirman que ambos servicios están disponibles, mientras que las pruebas funcionales y de aceptación se presentan en la [sección 4.2.2.5](#4225-testing-suite-evidence-for-sprint-review).
 
@@ -1779,8 +1855,8 @@ El equipo organizó las responsabilidades en la matriz LACX ([Tabla 4.20](#tabla
 
 | Repositorio y revisión | Integración observada | Commits sin merges en el período | Evidencia |
 |:---|:---|:---|:---|
-| [InmoNode-Flutter](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter), `develop` en `d7648a3` | Se fusionaron seis pull requests para la aplicación, la administración del catálogo, el despliegue web y la suite de aceptación; la [lista de PR](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/pulls?q=is%3Apr+is%3Aclosed) muestra las integraciones recientes #3 a #6. | AngelRocca: 37; becker693: 11. | Figura 4.63 y commits de las [tablas 4.26](#tabla-4-26) y [4.29](#tabla-4-29). |
-| [InmoNode-Backend](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend), `main` en `c763c8b` | Las [PR #17 a #20](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/pulls?q=is%3Apr+is%3Aclosed) integraron pruebas de catálogo, contrato OpenAPI y la entrega de `develop` a `main`. | AngelRocca: 9. | Figura 4.64 y tablas [4.26](#tabla-4-26) y [4.29](#tabla-4-29). |
+| [InmoNode-Flutter](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter), `develop` en `d7648a3` | Se fusionaron seis pull requests para la aplicación, la administración del catálogo, el despliegue web y la suite de aceptación; la [lista de PR](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/pulls?q=is%3Apr+is%3Aclosed) muestra las integraciones recientes #3 a #6. | AngelRocca: 37; becker693: 11. | Figura 4.63 y commits de las tablas [4.23](#tabla-4-23) y [4.26](#tabla-4-26). |
+| [InmoNode-Backend](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend), `main` en `c763c8b` | Las [PR #17 a #20](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/pulls?q=is%3Apr+is%3Aclosed) integraron pruebas de catálogo, contrato OpenAPI y la entrega de `develop` a `main`. | AngelRocca: 9. | Figura 4.64 y tablas [4.22](#tabla-4-22), [4.26](#tabla-4-26) y [4.29](#tabla-4-29). |
 | [InmoNode-Project-Report](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Project-Report), `feature/sprint-2` hasta el commit `86d9265` | Se redactaron las evidencias de planificación, desarrollo, pruebas, ejecución, documentación, despliegue y colaboración del Sprint 2 y las Validation Interviews en la rama del informe. | AngelRocca: 14; breithner1911: 2; becker693: 1; MiaCL-5: 1. | Historial Git de la rama `feature/sprint-2`. |
 
 Los conteos corresponden al campo *author* de Git en esas revisiones y fechas: no miden horas, participación en revisión ni aportes realizados fuera de los repositorios. La lista de PR muestra la integración de cambios, pero tampoco atribuye por sí sola cada tarea de la LACX. En Flutter, los commits de dos autores reflejan colaboración directa en código; en el backend, la autoría observada se concentra en un autor pese al reparto de responsabilidades de la [Tabla 4.20](#tabla-4-20). Conviene mantener las revisiones de PR y el traspaso de conocimiento entre responsables para que esa concentración no deje trabajo dependiente de una sola persona.
@@ -1805,24 +1881,42 @@ Los conteos corresponden al campo *author* de Git en esas revisiones y fechas: n
   <img src="../assets/sprint2/collaboration-backend-prs.png" alt="Lista de pull requests cerrados del backend con pruebas, documentación y entrega a main" width="1000" style="max-width: 100%; height: auto;" />
 </p>
 
+**Aportes por integrante.** La distribución planificada de la [Tabla 4.21](#tabla-4-21) reparte las tareas entre los cinco integrantes, pero la autoría del código se concentra en dos autores en Flutter y en uno en el backend. Para respaldar el aporte de cada integrante, se revisaron el 26 de noviembre de 2026 los commits, los pull requests, sus revisiones y los entregables del informe asociados a sus tareas. Ninguno de los doce pull requests de implementación del Sprint tuvo revisiones ni comentarios: los #1 a #6 de InmoNode-Flutter y los #12, #13, #15, #17, #18 y #19 de InmoNode-Backend fueron abiertos e integrados por la cuenta MRMpro13. Por eso, la evidencia disponible se limita a los commits y a los entregables, como muestra la [Tabla 4.32](#tabla-4-32).
+
+<a id="tabla-4-32"></a>
+
+**Tabla 4.32**
+
+*Tareas asignadas y evidencias verificables por integrante en el Sprint 2*
+
+| Integrante | Tareas asignadas | Evidencias verificables | Relación con las tareas asignadas |
+|:---|:---|:---|:---|
+| Caisahuana Osores, Becker Junior | T29, T30, T32, T43 y T44 | Autor de 11 commits del back-office del catálogo en la rama `feature/US-53-lot-publication`, integrada con el pull request #4 de InmoNode-Flutter el 2026-11-11: contratos, formularios, validación del polígono, publicación y una prueba de la pantalla de registro. Autor del commit `a493c25` del informe, con las evidencias de despliegue y de colaboración (figuras 4.61 a 4.64). | Diez de sus commits de código corresponden a T35, T37, T38 y T40, asignadas a Breithner Perez. El restante, `413a969`, ajusta una línea de la prueba del simulador de cuotas. Sus tareas asignadas no registran commits de implementación suyos. |
+| Capillo Lema, Mía Valentina | T28, T31, T34, T36, T39 y T42 | Los videos de las seis Validation Interviews están en su OneDrive institucional. Es autora del commit `86d9265` del informe, con la [sección 4.3](#43-validation-interviews) y la evaluación según heurísticas. | Las pruebas automatizadas de sus tareas tienen como autores a Angel Rocca y Becker Caisahuana. Su aporte verificable es la validación con usuarios. |
+| Nuñez Soto, Andy Arturo | T33, T41, T45 y T46 | No registra commits, pull requests ni revisiones en InmoNode-Flutter, en InmoNode-Backend ni en el informe durante el Sprint. | El simulador (T33) y el despliegue (T45 y T46) tienen como autor a Angel Rocca. T41 no tiene evidencia propia. |
+| Perez Encarnacion, Breithner Rodolfo | T35, T37, T38 y T40 | Figura como responsable del Sprint Planning 2 ([Tabla 4.19](#tabla-4-19)). Es autor de dos commits del informe: `6193cf7`, con las tablas de commits del backend y de Flutter ([tablas 4.22](#tabla-4-22) y [4.23](#tabla-4-23)), y `04474f7`, con la evidencia de ejecución: las 18 capturas de las figuras 4.39 a 4.56 y la [Tabla 4.27](#tabla-4-27). | El código del back-office del catálogo tiene como autores a Becker Caisahuana y Angel Rocca. Su aporte verificable es la documentación del desarrollo y de la ejecución de la aplicación. |
+| Rocca Mariaca, Angel Mathias | T24 a T27 | Autor de los commits de T24 a T27 (pull request #1 de InmoNode-Flutter) y de 18 commits del informe entre el 9 y el 12 de noviembre de 2026. | También es autor de los commits de US-15, US-17, la aceptación BDD, el despliegue y los Web Services (pull requests #2, #3, #5 y #6 de InmoNode-Flutter y #12 a #19 de InmoNode-Backend), que corresponden a tareas asignadas a otros integrantes. |
+
+La tabla muestra que el plan de la LACX no se cumplió en la autoría del código. Un integrante es autor de sus tareas y también de la mayor parte de las tareas de los demás. Otros tres tienen aportes verificables, pero en entregables distintos de sus tareas asignadas. El quinto no registra aportes en los repositorios. Los aportes realizados fuera de los repositorios, como el trabajo en pareja o la revisión verbal, no quedan acreditados por esta revisión. Por eso, en la retrospectiva del Sprint 2 se acordó que, en el Sprint 3, cada integrante integre su trabajo desde su propia rama mediante pull request y que otro integrante lo revise ([Tabla 4.33](#tabla-4-33)), de modo que cada aporte deje un registro verificable.
+
 #### 4.2.3. Sprint 3
 
 El Sprint 3 completa las funcionalidades del Product Backlog. Lleva a la aplicación Android de InmoNode el flujo de campo del agente comercial: la detección de conectividad, la consulta del plano, la separación offline, la captura, compresión y extracción OCR del voucher, su corrección manual, la sincronización con los Web Services, la resolución de conflictos de disponibilidad y la previsualización del contrato preliminar. Lleva a la aplicación Flutter el autoservicio web del comprador, con la separación, los comprobantes, los contratos y el seguimiento financiero, y completa en los Web Services la verificación de comprobantes, las integraciones de pago y de firma electrónica y las historias técnicas pendientes. Además, atiende los problemas de la evaluación según heurísticas del Sprint 2. Su valor es que el agente cierre en el terreno, sin conexión ni formularios en papel, la separación de un lote con su comprobante, y que el comprador separe, pague y siga su compra desde la plataforma, sin acudir a una oficina de ventas.
 
 ##### 4.2.3.1. Sprint Planning 3
 
-En el Sprint Planning 3 el equipo seleccionó del Product Backlog ([Tabla 2.63](Chapter-02.md#tabla-2-63)) las 35 historias pendientes, que suman 184 Story Points. Como el TB2 exige presentar la aplicación con todas las funcionalidades del Product Backlog, el Sprint incorpora, además del flujo de campo, las historias antes agrupadas en el Release 2. También incorpora las correcciones de la evaluación según heurísticas del Sprint 2 ([Tabla 4.35](#tabla-4-35)): las nuevas historias US-57, US-58 y US-59 atienden los problemas #1, #4 y #5, y los escenarios añadidos a US-19 y US-05 atienden los problemas #2 y #3, de severidad 3.
+En el Sprint Planning 3 el equipo seleccionó del Product Backlog ([Tabla 2.63](Chapter-02.md#tabla-2-63)) las 35 historias pendientes, que suman 184 Story Points. Como el TB2 exige presentar la aplicación con todas las funcionalidades del Product Backlog, el Sprint incorpora, además del flujo de campo, las historias antes agrupadas en el Release 2. También incorpora las correcciones de la evaluación según heurísticas del Sprint 2 ([Tabla 4.37](#tabla-4-37)): las nuevas historias US-57, US-58 y US-59 atienden los problemas #1, #4 y #5, y los escenarios añadidos a US-19 y US-05 atienden los problemas #2 y #3, de severidad 3.
 
 El trabajo se reparte entre tres repositorios, que consumen o exponen los Web Services desplegados en `https://inmonode-backend.onrender.com/api/v1`:
 - En [InmoNode-Mobile](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile), el código del flujo de campo se incorporó durante el Sprint 1, fuera de su alcance y sin validación en el dispositivo. El Sprint lo integra con los Web Services, completa sus pruebas, lo valida en un dispositivo Android físico y agrega las condiciones de negociación y el documento de identidad en la separación (US-58 y US-59).
 - En [InmoNode-Flutter](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter) se construye el autoservicio web del comprador. Los Web Services ya exponen operaciones para varias de sus historias, como la descarga de la cotización, la solicitud de separación, el estado de cuenta, el certificado de no adeudo y la verificación de comprobantes.
 - En [InmoNode-Backend](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend) se implementan las integraciones de pago y de firma electrónica con sus spikes, las historias técnicas pendientes y los cambios que requieren las correcciones, como el almacenamiento de las fotografías del proyecto (US-57).
 
-Por ese código previo, la velocidad comprometida, de 184 Story Points, supera ampliamente la de los Sprints 1 y 2 (21 y 23). US-09 incorpora el feature de aprendizaje autónomo: la extracción de los datos del voucher con ML Kit Text Recognition. El avance de las historias comienza el 2026-11-19. La [Tabla 4.32](#tabla-4-32) resume la reunión.
+Por ese código previo, la velocidad comprometida, de 184 Story Points, supera ampliamente la de los Sprints 1 y 2 (21 y 23). US-09 incorpora el feature de aprendizaje autónomo: la extracción de los datos del voucher con ML Kit Text Recognition. El avance de las historias comienza el 2026-11-19. La [Tabla 4.33](#tabla-4-33) resume la reunión.
 
-<a id="tabla-4-32"></a>
+<a id="tabla-4-33"></a>
 
-**Tabla 4.32**
+**Tabla 4.33**
 
 *Resumen del Sprint Planning 3*
 
@@ -1835,7 +1929,7 @@ Por ese código previo, la velocidad comprometida, de 184 Story Points, supera a
 | Location | Reunión virtual |
 | Prepared By | Rocca Mariaca, Angel Mathias |
 | Attendees (to planning meeting) | Caisahuana Osores, Becker Junior / Capillo Lema, Mía Valentina / Nuñez Soto, Andy Arturo / Perez Encarnacion, Breithner Rodolfo |
-| Sprint 2 Review Summary | Se presentó la aplicación Flutter para Android y Web, que consume los Web Services desplegados en Render. El comprador crea y verifica su cuenta, inicia sesión, explora los proyectos publicados y simula el financiamiento de un lote con su cronograma de cuotas (US-14, US-15 y US-17). El administrador de catálogo registra y publica proyectos y lotes desde el back-office (US-51, US-52 y US-53). Se cerraron las 23 tareas del Sprint Backlog 2. Las 196 pruebas de la aplicación, entre ellas 14 casos de aceptación BDD, y las 454 del backend, ejecutadas con PostgreSQL en Testcontainers, terminaron sin fallos. La versión web se publicó en Vercel. En las Validation Interviews, los compradores comprendieron el simulador sin ayuda de un agente y pidieron una acción de reserva y la descarga del cronograma; los agentes valoraron el mapa con estados por color y pidieron geometrías reales en el plano. Quedaron pendientes la evidencia de la distribución del APK en Firebase App Distribution, y la internacionalización, los términos y condiciones y la accesibilidad de la aplicación Flutter. |
+| Sprint 2 Review Summary | Se presentó la aplicación Flutter para Android y Web, que consume los Web Services desplegados en Render. El comprador crea y verifica su cuenta, inicia sesión, explora los proyectos publicados y simula el financiamiento de un lote con su cronograma de cuotas (US-14, US-15 y US-17). El administrador de catálogo registra y publica proyectos y lotes desde el back-office (US-51, US-52 y US-53). Se cerraron 22 de las 23 tareas del Sprint Backlog 2; T46 quedó pendiente de verificación, porque el APK 0.2.0 (2) se publicó en Firebase App Distribution sin evidencia de recepción por testers. Las 196 pruebas de la aplicación, entre ellas 14 casos de aceptación BDD, y las 454 del backend, ejecutadas con PostgreSQL en Testcontainers, terminaron sin fallos. La versión web se publicó en Vercel. En las Validation Interviews, los compradores comprendieron el simulador sin ayuda de un agente y pidieron una acción de reserva y la descarga del cronograma; los agentes valoraron el mapa con estados por color y pidieron geometrías reales en el plano. Quedaron pendientes la recepción del APK por testers registrados en Firebase App Distribution, y la internacionalización, los términos y condiciones y la accesibilidad de la aplicación Flutter. |
 | Sprint 2 Retrospective Summary | Concentrar el trabajo en una sola aplicación Flutter, con una rama `feature/US-<id>` por historia y un workflow de GitHub Actions que ejecuta el análisis estático y las pruebas en cada pull request, permitió integrar el Sprint en seis pull requests sin fallos en las pruebas. Como aspectos por mejorar, la autoría del código siguió concentrada pese al reparto de la LACX: los commits de Flutter corresponden a dos integrantes y los del backend a uno, y el informe se redactó en una rama compartida. Para el Sprint 3 se acordó que cada integrante abra su propia rama `feature/` desde `develop` y la integre mediante pull request, en cada repositorio y en el informe; que otro integrante revise cada pull request, para que el conocimiento del código no dependa de una sola persona; y que cada historia de campo se valide en un dispositivo Android físico antes de cerrarse. |
 | **Sprint Goal & User Stories** | US-03, de US-05 a US-13, US-16, de US-18 a US-30, US-37, US-42, US-45, US-46, US-48 y de US-54 a US-59 |
 | Sprint 3 Goal | *Our focus is on* completing every feature of the InmoNode Product Backlog: integrating and validating the field flow of the Android application on a physical device, bringing the web reservation, documents and financial follow-up of buyers and investors to the Flutter application, and closing the payment, e-signature and technical stories of the Web Services, together with the fixes found in the Sprint 2 validation. *We believe it delivers* field sales agents the ability to close a lot reservation on site without connectivity or paper forms, and buyers and investors the ability to reserve, pay and follow their purchase from the platform without visiting a sales office. *This will be confirmed when* an agent, on a physical Android device without connectivity, registers a reservation with its voucher and the buyer's ID document, confirms or corrects the data extracted by ML Kit and sees the reservation synchronized with the deployed backend once the connection returns; and a buyer reserves a lot from the financing simulation, attaches the payment voucher, reviews and acknowledges the contract, and checks the account statement after the back-office approves the voucher. |
@@ -1851,21 +1945,25 @@ La Leadership-and-Collaboration Matrix (LACX) del Sprint 3 considera cinco aspec
 - el testing;
 - el deployment.
 
-Según lo acordado en la retrospectiva del Sprint 2, cada aspecto de producto lo lidera un integrante distinto del autor de la mayor parte de su código, y ese autor colabora en él, para que el conocimiento no dependa de una sola persona. La [Tabla 4.33](#tabla-4-33) indica el líder (L), que coordina contratos, revisión y entrega del aspecto, y los colaboradores (C).
+Según lo acordado en la retrospectiva del Sprint 2, cada aspecto de producto lo lidera un integrante distinto del autor de la mayor parte de su código, y ese autor colabora en él, para que el conocimiento no dependa de una sola persona. La [Tabla 4.34](#tabla-4-34) indica el líder (L), que coordina contratos, revisión y entrega del aspecto, y los colaboradores (C).
 
-<a id="tabla-4-33"></a>
+<a id="tabla-4-34"></a>
 
-**Tabla 4.33**
+**Tabla 4.34**
 
 *Leadership-and-Collaboration Matrix del Sprint 3*
 
+<div style="font-size: 11px; line-height: 1.45;">
+
 | Team Member | GitHub Username | Field App (Android) | Buyer Self-Service (Flutter) | Financial Control & Integrations | Testing | Deployment |
 |:---|:---|:---:|:---:|:---:|:---:|:---:|
-| Caisahuana Osores, Becker Junior | becker693 | C | L | C | C | C |
-| Capillo Lema, Mía Valentina | MiaCL-5 | C | C | C | L | C |
-| Nuñez Soto, Andy Arturo | arturo-ns | C | C | C | C | L |
-| Perez Encarnacion, Breithner Rodolfo | Breithner1 | C | C | L | C | C |
-| Rocca Mariaca, Angel Mathias | MRMpro13 | L | C | C | C | C |
+| Caisahuana Osores, Becker Junior | <span style="white-space: nowrap;">becker693</span> | C | L | C | C | C |
+| Capillo Lema, Mía Valentina | <span style="white-space: nowrap;">MiaCL-5</span> | C | C | C | L | C |
+| Nuñez Soto, Andy Arturo | <span style="white-space: nowrap;">arturo-ns</span> | C | C | C | C | L |
+| Perez Encarnacion, Breithner Rodolfo | <span style="white-space: nowrap;">Breithner1</span> | C | C | L | C | C |
+| Rocca Mariaca, Angel Mathias | <span style="white-space: nowrap;">MRMpro13</span> | L | C | C | C | C |
+
+</div>
 
 Las tareas del Sprint Backlog 3 se asignan según esta matriz. El líder de cada aspecto coordina sus historias, y los colaboradores participan en su implementación y en la revisión de sus pull requests:
 - **Angel Rocca** integra el flujo de campo de InmoNode-Mobile con los Web Services y lo valida en un dispositivo físico, con Becker Caisahuana, autor de ese código, como colaborador principal. El aspecto incluye el feature de aprendizaje autónomo (US-09), el dibujo de los polígonos catastrales reales en el plano (US-05, Problema #3) y las condiciones de negociación y el documento de identidad en la separación (US-58 y US-59). Becker Caisahuana implementa la captura del documento de identidad, y Breithner Perez, el soporte de ambas correcciones en los Web Services.
@@ -1880,13 +1978,15 @@ El objetivo del Sprint 3 es completar las funcionalidades del Product Backlog: i
 
 Como el código del flujo de campo ya existe en InmoNode-Mobile, la mayoría de sus tareas validan cada historia en el dispositivo contra los Web Services desplegados, y las de US-58 y US-59 implementan las correcciones de la separación en campo. Las tareas del autoservicio web consumen las operaciones que los Web Services ya exponen. En el backend, las tareas nuevas corresponden a las fotografías del proyecto, las integraciones de pago y de firma, la generación asíncrona de documentos y la paginación.
 
-Las tareas se asignan según la LACX ([Tabla 4.33](#tabla-4-33)): el líder de cada aspecto asume sus tareas principales, y los colaboradores figuran entre paréntesis en la columna Assigned To. La carga es de 61 horas para Breithner Perez, 60 para Angel Rocca, 58 para Becker Caisahuana, 47 para Andy Nuñez y 46 para Mía Capillo. Al cierre del Sprint Planning 3, el 2026-11-18, todas las tareas se encuentran en To Do. La [Tabla 4.34](#tabla-4-34) presenta el Sprint Backlog.
+Las tareas se asignan según la LACX ([Tabla 4.34](#tabla-4-34)): el líder de cada aspecto asume sus tareas principales, y los colaboradores figuran entre paréntesis en la columna Assigned To. La carga es de 61 horas para Breithner Perez, 60 para Angel Rocca, 58 para Becker Caisahuana, 47 para Andy Nuñez y 46 para Mía Capillo. Al cierre del Sprint Planning 3, el 2026-11-18, todas las tareas se encuentran en To Do. La [Tabla 4.35](#tabla-4-35) presenta el Sprint Backlog.
 
-<a id="tabla-4-34"></a>
+<a id="tabla-4-35"></a>
 
-**Tabla 4.34**
+**Tabla 4.35**
 
 *Sprint Backlog 3*
+
+<div style="font-size: 11px; line-height: 1.45;">
 
 | User Story | Work-Item / Task | Description | Estimation (Hours) | Assigned To | Status |
 |:---|:---|:---|:---:|:---|:---|
@@ -1942,6 +2042,8 @@ Las tareas se asignan según la LACX ([Tabla 4.33](#tabla-4-33)): el líder de c
 | Transversal: Deployment | T95 Publicar la versión final de Flutter Web | Desplegar en Vercel la aplicación con el autoservicio completo y verificar las rutas nuevas y los orígenes CORS. | 4 | Andy Nuñez (colabora Becker Caisahuana) | To Do |
 | Transversal: Deployment | T96 Distribuir la aplicación Flutter para Android | Generar el APK de InmoNode-Flutter con las historias del Sprint 3 y distribuirlo con Firebase App Distribution. | 3 | Andy Nuñez (colabora Becker Caisahuana) | To Do |
 
+</div>
+
 ##### 4.2.3.4. Development Evidence for Sprint Review
 
 ##### 4.2.3.5. Testing Suite Evidence for Sprint Review
@@ -1956,7 +2058,7 @@ Las tareas se asignan según la LACX ([Tabla 4.33](#tabla-4-33)): el líder de c
 
 ### 4.3. Validation Interviews
 
-En esta sección se describen las entrevistas de validación desarrolladas con usuarios de los segmentos objetivo 1 y 2. Los agentes comerciales de campo (Segmento 1) evaluaron la aplicación Android de campo y los compradores e inversionistas (Segmento 2) evaluaron la aplicación Flutter del Sprint 2. Cada sesión se registró en video y sus hallazgos se analizan con el formato de evaluación según heurísticas del Anexo E del enunciado.
+En esta sección se describen las entrevistas de validación desarrolladas con usuarios de los segmentos objetivo 1 y 2. Los agentes comerciales de campo (Segmento 1) evaluaron la aplicación Android nativa de campo, del repositorio InmoNode-Mobile, y los compradores e inversionistas (Segmento 2) evaluaron la aplicación Flutter del Sprint 2. Cada sesión se registró en video y sus hallazgos se analizan con el formato de evaluación según heurísticas del Anexo E del enunciado. Las entrevistas evalúan la comprensión, la aceptación y la facilidad de uso de los flujos mostrados; no miden los indicadores de éxito de la [Tabla 1.7](Chapter-01.md#tabla-1-7).
 
 #### 4.3.1. Diseño de Entrevistas
 
@@ -1976,14 +2078,30 @@ En esta sección se describen las entrevistas de validación desarrolladas con u
 4. ¿Qué mejoras o elementos adicionales considerarías necesarios en la interfaz para decidirte a apartar o comprar un lote desde la plataforma?
 
 **User flows evaluados:**
-- **Segmento 1:** consulta de la disponibilidad de lotes en el mapa catastral (US-05), registro de un prospecto en campo (US-04) y registro de una separación con la captura del voucher (US-06 y US-07) en la aplicación Android.
+- **Segmento 1:** consulta de la disponibilidad de lotes en el mapa catastral (US-05), registro de un prospecto en campo (US-04) y registro de una separación con la captura del voucher (US-06 y US-07) en la aplicación Android de InmoNode-Mobile.
 - **Segmento 2:** exploración de los proyectos publicados y de sus lotes (US-15) y simulación de financiamiento con su cronograma de cuotas (US-17) en la aplicación Flutter.
+
+**Condiciones de ejecución.** La [Tabla 4.36](#tabla-4-36) identifica la versión de cada aplicación, el dispositivo y el origen de los datos mostrados en las sesiones. También distingue los datos locales o demostrativos de las operaciones que se persistieron en el backend desplegado. Las entrevistas con los agentes se realizaron con InmoNode-Mobile porque, en ese plazo, el equipo construía la versión Flutter del Sprint 2, cuyo alcance cubre el autoservicio del comprador y el back-office del catálogo, pero no el flujo de campo. Esa aplicación Android corresponde al código incorporado durante el Sprint 1 fuera de su alcance. El Sprint 3 la integra con los Web Services y la valida en el dispositivo (tareas T47 a T61).
+
+<a id="tabla-4-36"></a>
+
+**Tabla 4.36**
+
+*Condiciones de ejecución de las Validation Interviews*
+
+| Aspecto | Segmento 1: Agentes Comerciales de Campo | Segmento 2: Compradores e Inversionistas |
+|:---|:---|:---|
+| Aplicación y revisión | Aplicación Android de campo, repositorio [InmoNode-Mobile](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile), commit [efc7678](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/efc7678) de `main` (2026-10-10), versión 1.0 (versionCode 1). Es el último commit del repositorio antes de las sesiones: no hubo commits entre el 10 de octubre y el 18 de noviembre de 2026. | Aplicación Flutter, repositorio [InmoNode-Flutter](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter), rama `develop` del Sprint 2, cuya revisión de cierre es [d7648a3](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/d7648a31b10fa2a124972d96a25f6c657e73364a), versión 0.2.0+2. Las sesiones no registraron el commit exacto. |
+| Fecha de las sesiones | ‹Por completar: fecha de cada entrevista› | ‹Por completar: fecha de cada entrevista› |
+| Dispositivo y forma de ejecución | APK instalado en un dispositivo Android físico ‹por completar: marca, modelo y versión de Android›. | ‹Por completar: Android, con el modelo del dispositivo, o navegador web, con su nombre› |
+| Origen de los datos mostrados | Datos demostrativos guardados en la base local (Room) del dispositivo. En esta versión, el plano se llena con el portafolio que descarga `GET /field-sync/portfolio` tras iniciar sesión como agente. Hasta el 18 de noviembre de 2026, la cuenta de agente de producción no podía iniciar sesión, lo que corrigieron los pull requests [#21](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/pull/21) y [#23](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/pull/23) de InmoNode-Backend. Por lo tanto, los lotes no provinieron del backend desplegado. ‹Por completar: cómo se cargaron los datos demostrativos en el dispositivo›. | Web Services desplegados en Render, a los que la aplicación apunta por defecto. El catálogo, los lotes y las condiciones de financiamiento son los del proyecto de prueba publicado en producción, Residencial Las Lomas de Lurín. |
+| Operaciones persistidas en el backend | Ninguna. Los prospectos, las separaciones y los vouchers registrados en las sesiones quedaron en el dispositivo, sin sincronizarse con producción. La extracción OCR y la sincronización no se evaluaron. | Las consultas del catálogo no escriben datos. Cada simulación exige una sesión con rol BUYER y registra la cotización en el backend desplegado (`POST /api/v1/lots/{lotId}/quotations`). No se registraron separaciones ni pagos, porque esas funciones no existían en el Sprint 2. |
 
 ---
 
 #### 4.3.2. Registro de Entrevistas
 
-Para cada entrevista se registran los datos del participante, el enlace al video, el momento de inicio dentro del video recopilatorio, su duración, un cuadro del video y el resumen de sus apreciaciones. Las figuras 4.65 a 4.70 muestran el cuadro inicial de cada video.
+Para cada entrevista se registran los datos del participante, el enlace a su video individual y la duración de ese video, el tramo que ocupa dentro del video recopilatorio, un cuadro del video y el resumen de sus apreciaciones. El enlace al recopilatorio se encuentra al final de esta sección. Cinco entrevistas aparecen completas en el recopilatorio, por lo que su tramo dura lo mismo que su video individual. De la entrevista 3, en cambio, el recopilatorio incluye un extracto de 02:43, mientras que su video individual dura 04:55. Las figuras 4.65 a 4.70 muestran el cuadro inicial de cada video.
 
 ##### Segmento 1: Agentes Comerciales de Campo
 
@@ -1992,8 +2110,8 @@ Para cada entrevista se registran los datos del participante, el enlace al video
   * **Edad:** 42 años
   * **Distrito:** Norte Chico
   * **URL del Video Evidencia:** [Ver Video de Validación - Entrevista 1](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241c101_upc_edu_pe/IQBRbvKhaySWRYgbPRnuzo2gAddnZ7ohKTYtavNTTdz40fQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=wwoeFy)
-  * **Timestamp de Inicio:** 00:00:00
-  * **Duración:** 05:08
+  * **Duración del video individual:** 05:08
+  * **Tramo en el video recopilatorio:** 00:00:00 a 00:05:08
 
   <a id="figura-4-65"></a>
 
@@ -2010,8 +2128,8 @@ Para cada entrevista se registran los datos del participante, el enlace al video
   * **Edad:** 54 años
   * **Distrito:** San Luis
   * **URL del Video Evidencia:** [Ver Video de Validación - Entrevista 2](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241c101_upc_edu_pe/IQDxDIAMTKNoSZSTsZbn2VURAeDOvRpqVlOqBtW6kYfeuF0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=8WHlKQ)
-  * **Timestamp de Inicio:** 00:05:09
-  * **Duración:** 05:41
+  * **Duración del video individual:** 05:41
+  * **Tramo en el video recopilatorio:** 00:05:09 a 00:10:50
 
   <a id="figura-4-66"></a>
 
@@ -2028,8 +2146,8 @@ Para cada entrevista se registran los datos del participante, el enlace al video
   * **Edad:** 33 años
   * **Distrito:** Cercado de Lima
   * **URL del Video Evidencia:** [Ver Video de Validación - Entrevista 3](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241c101_upc_edu_pe/IQDGjq_vIegJSL1vTUIEwFXNAcjtW8HXd-tcKqjpVQnBcX0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=lpst8d)
-  * **Timestamp de Inicio:** 00:10:50
-  * **Duración:** 04:55
+  * **Duración del video individual:** 04:55
+  * **Tramo en el video recopilatorio:** 00:10:50 a 00:13:33 (extracto de 02:43)
 
   <a id="figura-4-67"></a>
 
@@ -2043,13 +2161,16 @@ Para cada entrevista se registran los datos del participante, el enlace al video
 
 ##### Segmento 2: Compradores e Inversionistas
 
+Las tres participantes de este segmento tienen 19 años, por debajo del rango de 28 a 60 años del perfil definido en la [sección 1.3](Chapter-01.md#13-segmentos-objetivo). Su inclusión se sustenta en la experiencia o intención de compra o inversión que se registra en cada entrevista. Aun así, como no cumplen el rango de edad del perfil, sus apreciaciones se interpretan como evidencia de comprensión y facilidad de uso de la interfaz, y no validan por sí solas los supuestos del segmento. La validación de la aplicación en el Sprint 3 incluirá al menos tres participantes de 28 a 60 años con intención de compra o inversión en un lote.
+
 * **Entrevista 4**
   * **Nombre y Apellidos:** Danella Palacios Jauregui
   * **Edad:** 19 años
+  * **Experiencia o intención de compra o inversión:** ‹Por completar: experiencia o intención real de compra o inversión en un lote y la evidencia que la respalda›
   * **Distrito:** Surco
   * **URL del Video Evidencia:** [Ver Video de Validación - Entrevista 4](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241c101_upc_edu_pe/IQDTzIKsmBvXSo338X0RQHueAXsORS_cEgz7f3Reeu6Jt8A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=JS4FRG)
-  * **Timestamp de Inicio:** 00:13:33
-  * **Duración:** 02:35
+  * **Duración del video individual:** 02:35
+  * **Tramo en el video recopilatorio:** 00:13:33 a 00:16:08
 
   <a id="figura-4-68"></a>
 
@@ -2064,10 +2185,11 @@ Para cada entrevista se registran los datos del participante, el enlace al video
 * **Entrevista 5**
   * **Nombre y Apellidos:** Shayli Michelle Flores Urbano
   * **Edad:** 19 años
+  * **Experiencia o intención de compra o inversión:** ‹Por completar: experiencia o intención real de compra o inversión en un lote y la evidencia que la respalda›
   * **Distrito:** Surquillo
   * **URL del Video Evidencia:** [Ver Video de Validación - Entrevista 5](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241c101_upc_edu_pe/IQDDWC7zRMCuT76UqlwgaSbFAYiZ1-LJtJFa8syEvsVRUcE?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=DMaDUK)
-  * **Timestamp de Inicio:** 00:16:08
-  * **Duración:** 02:06
+  * **Duración del video individual:** 02:06
+  * **Tramo en el video recopilatorio:** 00:16:08 a 00:18:14
 
   <a id="figura-4-69"></a>
 
@@ -2082,10 +2204,11 @@ Para cada entrevista se registran los datos del participante, el enlace al video
 * **Entrevista 6**
   * **Nombre y Apellidos:** Ariana Naomi Capillo Madera
   * **Edad:** 19 años
+  * **Experiencia o intención de compra o inversión:** ‹Por completar: experiencia o intención real de compra o inversión en un lote y la evidencia que la respalda›
   * **Distrito:** Los Olivos
   * **URL del Video Evidencia:** [Ver Video de Validación - Entrevista 6](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241c101_upc_edu_pe/IQD0z3rHGbbhTYpvXfeKHxcMAbofU83smXTclp9ZtuBgQIo?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=pa6AVz)
-  * **Timestamp de Inicio:** 00:18:15
-  * **Duración:** 02:16
+  * **Duración del video individual:** 02:16
+  * **Tramo en el video recopilatorio:** 00:18:15 a 00:20:31
 
   <a id="figura-4-70"></a>
 
@@ -2098,9 +2221,13 @@ Para cada entrevista se registran los datos del participante, el enlace al video
   * **Resumen Descriptivo:** La entrevistada destacó la claridad inmediata para visualizar rangos de precios, ubicaciones y porcentajes de disponibilidad en la plataforma. En el detalle del proyecto, valoró positivamente el resumen de las condiciones de financiamiento (10% de inicial mínima, tasa y plazo máximo de 60 meses) y la rapidez del simulador para desglosar la cuota mensual, el capital, los intereses y la vigencia del cálculo. Como mejoras clave para la toma de decisiones, sugirió integrar un plano gráfico de la distribución de los lotes y habilitar un botón directo de reserva o contacto con asesores desde el propio simulador.
 
 ##### Resumen General del Análisis de Validaciones
-La síntesis cualitativa de las 6 entrevistas de validación confirma que **InmoNode resuelve eficazmente los principales puntos de dolor de ambos segmentos**:
-1. **Segmento 1 (Agentes):** Mostró una alta aceptación de la aplicación móvil, destacando que el mapa interactivo con códigos de colores agiliza la labor de ventas al diferenciar lotes disponibles, separados y vendidos en tiempo real sin requerir planos impresos ni llamadas de confirmación. Asimismo, los agentes valoraron positivamente la agilidad y lógica de los formularios de prospección y registro de separaciones durante la atención en campo. Como principales oportunidades de mejora, sugirieron incorporar campos para perfiles de clientes, documentos de identidad y acuerdos de negociación especial, además de optimizar la plataforma para soportar planos técnicos con geometrías irregulares y permitir el envío automatizado de resúmenes por WhatsApp.
-2. **Segmento 2 (Compradores):** Demuestra un alto grado de aceptación respecto a la transparencia, el orden visual y la facilidad de navegación de la plataforma. Los participantes destacaron positivamente la inmediatez con la que se visualizan los precios, los porcentajes de disponibilidad y las condiciones de financiamiento (como la cuota inicial y los plazos de hasta 60 meses). Asimismo, el simulador de cuotas y el cronograma detallado fueron calificados como herramientas sumamente intuitivas y claras para el cálculo financiero. Como oportunidades de mejora consolidadas para futuras iteraciones, los usuarios sugirieron incorporar elementos gráficos más enriquecedores (como planos de distribución y renders reales en lugar de iconos genéricos), habilitar la descarga de cronogramas en PDF, e integrar canales de contacto directo o botones de reserva asistida.
+La síntesis cualitativa de las 6 entrevistas de validación muestra que los participantes comprendieron y aceptaron los flujos mostrados y los consideraron fáciles de usar. Estos resultados tienen tres límites:
+- las sesiones no midieron el tiempo de registro en campo, la conversión ni la pérdida de comprobantes ([Tabla 1.7](Chapter-01.md#tabla-1-7));
+- en el Segmento 1 no se evaluaron la extracción OCR ni la sincronización, y la aplicación funcionó solo con datos locales ([Tabla 4.36](#tabla-4-36));
+- las participantes del Segmento 2 no cumplen el rango de edad del perfil.
+
+1. **Segmento 1 (Agentes):** Los tres agentes calificaron como claro el mapa interactivo con códigos de colores para diferenciar lotes disponibles, separados y vendidos. Uno de ellos señaló que esa distinción evita consultar planos impresos y hacer llamadas de confirmación a la central. Los agentes de las entrevistas 2 y 3 valoraron la agilidad y la lógica de los formularios de prospección y de registro de separaciones, y el de la entrevista 1 destacó la captura del voucher en el momento de la separación. Como oportunidades de mejora, sugirieron incorporar campos para el perfil del cliente, el documento de identidad y los acuerdos de negociación especial, soportar planos con geometrías irregulares y enviar al cliente un resumen por WhatsApp. Estas apreciaciones respaldan la comprensión y la aceptación de la interfaz. No demuestran que la aplicación reduzca el tiempo de registro ni las pérdidas de vouchers en campo.
+2. **Segmento 2 (Compradores):** Las participantes consideraron clara y ordenada la presentación de los precios, los porcentajes de disponibilidad y las condiciones de financiamiento, como la cuota inicial mínima y el plazo de hasta 60 meses. Las participantes de las entrevistas 4 y 6 calificaron como claros el simulador de cuotas y el cronograma, y la de la entrevista 5 consideró intuitivo el acceso al cotizador. Como oportunidades de mejora, sugirieron mostrar planos de distribución y fotografías reales en lugar de iconos genéricos, descargar el cronograma en PDF, incluir un botón de reserva o de contacto con un asesor y agregar una sección de preguntas frecuentes. Estas apreciaciones respaldan la comprensión y la facilidad de uso de la interfaz. No demuestran un aumento de la conversión ni validan el perfil completo del segmento.
 
   * **URL del Video recopilación:** [Ver Video de Validación Recopilatorio](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241c101_upc_edu_pe/IQAQ9wSb17R1SqilWZKj1G8hAYC1K0WezG8JQpDfMJuQ9Vk?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=O2p8Ni)
 
@@ -2111,11 +2238,11 @@ La síntesis cualitativa de las 6 entrevistas de validación confirma que **Inmo
 * **CARRERA:** Ingeniería de Software
 * **CURSO:** Aplicaciones para Dispositivos Móviles
 * **NRC:** 13981
-* **PROFESORES:** Todos
+* **PROFESOR:** Mayta Guillermo, Jorge Luis
 * **AUDITOR:** Equipo de Desarrollo - InmoNode
 * **CLIENTE(S):** Segmento 1: Azbel Capillo Varillas, Ann Miriam Lema Santillan y Jorge Chacón. Segmento 2: Danella Palacios Jauregui, Shayli Michelle Flores Urbano y Ariana Naomi Capillo Madera.
 
-* **SITE / APP A EVALUAR:** InmoNode: aplicación Android de campo (Segmento 1) y aplicación Flutter de compradores (Segmento 2).
+* **SITE / APP A EVALUAR:** InmoNode: aplicación Android de campo, InmoNode-Mobile en el commit `efc7678`, versión 1.0 (Segmento 1), y aplicación Flutter de compradores, InmoNode-Flutter del Sprint 2, versión 0.2.0+2 (Segmento 2). La [Tabla 4.36](#tabla-4-36) detalla sus condiciones de ejecución.
 
 **TAREAS A EVALUAR:**
 El alcance de esta evaluación incluye la revisión de la usabilidad de las siguientes tareas:
@@ -2141,13 +2268,15 @@ El alcance de esta evaluación incluye la revisión de la usabilidad de las sigu
 
 ##### TABLA RESUMEN
 
-La [Tabla 4.35](#tabla-4-35) resume los problemas encontrados, su severidad, la heurística o principio que vulneran y la sesión de validación en la que se observaron.
+La [Tabla 4.37](#tabla-4-37) resume los problemas encontrados, su severidad, la heurística o principio que vulneran y la sesión de validación en la que se observaron.
 
-<a id="tabla-4-35"></a>
+<a id="tabla-4-37"></a>
 
-**Tabla 4.35**
+**Tabla 4.37**
 
 *Problemas de la evaluación según heurísticas*
+
+<div style="font-size: 12px; line-height: 1.45;">
 
 | # | Problema | Escala de severidad | Heurística/Principio violada(o) | Sesión |
 |---|---|---|---|---|
@@ -2156,6 +2285,8 @@ La [Tabla 4.35](#tabla-4-35) resume los problemas encontrados, su severidad, la 
 | 3 | En los mapas catastrales de proyectos extensos, el sistema actualmente muestra una distribución estándar sin reflejar las geometrías irregulares reales de las parcelas. | 3 | Usability: Coincidencia entre el sistema y el mundo real | Entrevistas 2 y 3 |
 | 4 | En el formulario de registro de prospectos y separaciones en campo, el sistema no contempla campos específicos para registrar negociaciones especiales, bonos o descuentos acordados. | 2 | Information Architecture: Labelling Systems & Organization | Entrevista 1 |
 | 5 | Al registrar una separación, la aplicación no incluye un mecanismo inmediato para adjuntar o capturar de forma complementaria el documento de identidad del comprador. | 2 | Usability: Prevención de errores | Entrevista 1 |
+
+</div>
 
 ---
 
