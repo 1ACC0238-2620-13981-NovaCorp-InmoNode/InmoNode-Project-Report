@@ -1,6 +1,4 @@
-﻿<div style="break-before: page; page-break-before: always;"></div>
-
-<a id="capitulo-ii-requirements-development-and-software-solution-design"></a>
+﻿<a id="capitulo-ii-requirements-development-and-software-solution-design"></a>
 
 # Capítulo II: Requirements Development and Software Solution Design
 
