@@ -2120,6 +2120,10 @@ La release 0.2.0 (2) de Firebase descrita en el Sprint 2 no acredita la distribu
 
 ##### 4.2.3.9. Team Collaboration Insights during Sprint
 
+**Evidencia incorporada en esta revisión.** Becker Caisahuana (`becker693`) es el autor Git del commit [266aaff](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/266aaff6d7378b99d81e75d5b8c23e9c28a3d856) en `feature/sprint-3` de Flutter, con el incremento descrito en la sección 4.2.3.4. Esto acredita una contribución de código en el Sprint 3; no modifica la atribución histórica del Sprint 2 ni demuestra por sí solo revisión por otro integrante o aceptación de todas sus tareas.
+
+La comparación de responsabilidades y ejecución sigue abierta: el cierre del Sprint debe relacionar cada tarea con su entregable y commit, la PR de integración, el revisor y el resultado de las pruebas o validaciones. No se atribuyen aportes nuevos a otros integrantes sin un registro verificable. Las revisiones verbales o el trabajo en pareja deben documentarse con fecha, participantes y referencia al cambio revisado antes de usarlos como evidencia de colaboración.
+
 ### 4.3. Validation Interviews
 
 En esta sección se describen las entrevistas de validación desarrolladas con usuarios de los segmentos objetivo 1 y 2. Los agentes comerciales de campo (Segmento 1) evaluaron la aplicación Android nativa de campo, del repositorio InmoNode-Mobile, y los compradores e inversionistas (Segmento 2) evaluaron la aplicación Flutter del Sprint 2. Cada sesión se registró en video y sus hallazgos se analizan con el formato de evaluación según heurísticas del Anexo E del enunciado. Las entrevistas evalúan la comprensión, la aceptación y la facilidad de uso de los flujos mostrados; no miden los indicadores de éxito de la [Tabla 1.7](Chapter-01.md#tabla-1-7).
