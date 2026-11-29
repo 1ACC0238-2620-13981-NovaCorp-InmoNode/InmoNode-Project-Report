@@ -2161,7 +2161,7 @@ Para cada entrevista se registran los datos del participante, el enlace a su vid
 
 ##### Segmento 2: Compradores e Inversionistas
 
-Las tres participantes de este segmento tienen 19 años, por debajo del rango de 28 a 60 años del perfil definido en la [sección 1.3](Chapter-01.md#13-segmentos-objetivo). Su inclusión se sustenta en la experiencia o intención de compra o inversión que se registra en cada entrevista. Aun así, como no cumplen el rango de edad del perfil, sus apreciaciones se interpretan como evidencia de comprensión y facilidad de uso de la interfaz, y no validan por sí solas los supuestos del segmento. La validación de la aplicación en el Sprint 3 incluirá al menos tres participantes de 28 a 60 años con intención de compra o inversión en un lote.
+Las tres participantes de este segmento tienen 19 años, por debajo del rango de 28 a 60 años del perfil definido en la [sección 1.3](Chapter-01.md#13-segmentos-objetivo). La experiencia o intención real de compra o inversión de cada participante todavía no está documentada: los campos de sus fichas siguen pendientes. Por ello, esta muestra se considera exploratoria para evaluar la comprensión y la facilidad de uso de la interfaz; su inclusión no está justificada como muestra representativa del segmento. La observación sobre la selección de participantes permanece abierta hasta documentar su experiencia o intención con evidencia verificable, o ampliar la muestra con participantes que cumplan el perfil. Se propone entrevistar al menos a tres personas de 28 a 60 años con intención de compra o inversión en un lote, sin contabilizar esas sesiones como realizadas.
 
 * **Entrevista 4**
   * **Nombre y Apellidos:** Danella Palacios Jauregui
