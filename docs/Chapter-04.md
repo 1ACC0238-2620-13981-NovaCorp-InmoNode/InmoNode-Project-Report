@@ -2071,6 +2071,12 @@ El [README de esa revisión](https://github.com/1ACC0238-2620-13981-NovaCorp-Inm
 
 ##### 4.2.3.5. Testing Suite Evidence for Sprint Review
 
+**Verificación local del incremento Flutter.** El registro local conservado para la revisión `266aaff` termina con **201 pruebas aprobadas**. El [extracto del resultado](../assets/sprint3/flutter-test-summary.txt) permite revisar el conteo y su procedencia; no corresponde a una ejecución de GitHub Actions ni a una prueba contra producción.
+
+La revisión agrega cinco pruebas en [test/features/separations](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/tree/266aaff6d7378b99d81e75d5b8c23e9c28a3d856/test/features/separations): envío del `quotationId` y propagación de un conflicto 409, rechazo de JSON al descargar un PDF, respuesta vacía 204 en conformidad, conservación de vértices GeoJSON irregulares y aislamiento de separaciones recientes entre cuentas. Las pruebas HTTP utilizan `MockClient` y la de almacenamiento usa el doble de FlutterSecureStorage.
+
+Este resultado comprueba esos casos y la regresión automatizada existente. No acredita cobertura completa de T89–T90, ni los escenarios de aceptación de todas las historias nuevas. Siguen pendientes las pruebas BDD del Sprint 3, los flujos de permisos y descarga en dispositivo, las cargas a almacenamiento y el pago y la firma con sus callbacks reales. T92 requiere una ejecución de extremo a extremo registrada por separado.
+
 ##### 4.2.3.6. Execution Evidence for Sprint Review
 
 ##### 4.2.3.7. Services Documentation Evidence for Sprint Review
