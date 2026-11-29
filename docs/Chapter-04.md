@@ -2044,6 +2044,16 @@ Las tareas se asignan según la LACX ([Tabla 4.34](#tabla-4-34)): el líder de c
 
 </div>
 
+**Trabajo adicional para atender el enunciado (observación 7).** El plan original T47–T96 conserva sus 50 tareas y 272 horas como registro del Sprint Planning. Los siguientes trabajos quedan visibles en el backlog como pendientes de asignación y estimación; no se suman al compromiso original ni se consideran implementados.
+
+| Trabajo | Alcance y criterio de aceptación | Responsable y estimación | Estado |
+|:---|:---|:---|:---|
+| C01. Internacionalización | Revisar Landing Page, Flutter, Android y mensajes del backend frente a los locales exigidos en_US y es_419; implementar las traducciones y acreditar selección de idioma, persistencia y flujos de registro, catálogo y errores con capturas y pruebas. | Por acordar en el equipo. | Pendiente |
+| C02. Términos y condiciones | Preparar el texto correspondiente, mostrar un enlace legible en los productos aplicables y exigir aceptación explícita en el registro; acreditar la versión aceptada, su persistencia y el rechazo de registros sin aceptación. | Por acordar en el equipo. | Pendiente |
+| C03. Accesibilidad | Auditar teclado y lector de pantalla en Web y TalkBack en Android, nombres de controles, foco, contraste y escalado de texto; corregir las incidencias y registrar dispositivo, herramienta, resultado y evidencias por flujo. No declarar conformidad WCAG sin una evaluación suficiente. | Por acordar en el equipo. | Pendiente |
+
+El cierre de estos trabajos debe actualizar el [Anexo B](Conclusions-Bibliography-Annexes.md#anexo-b-estado-de-internacionalizacion-terminos-y-condiciones-y-accesibilidad) con la revisión de código y la evidencia de cada producto.
+
 ##### 4.2.3.4. Development Evidence for Sprint Review
 
 ##### 4.2.3.5. Testing Suite Evidence for Sprint Review
