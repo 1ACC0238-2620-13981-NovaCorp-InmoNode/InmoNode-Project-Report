@@ -2107,6 +2107,17 @@ Falta adjuntar el documento OpenAPI de la revisión desplegada y capturas de Swa
 
 ##### 4.2.3.8. Software Deployment Evidence for Sprint Review
 
+**Compilación local disponible; publicación pendiente de acreditar.** La revisión Flutter `266aaff` tiene un [registro local de compilación web de release exitosa](../assets/sprint3/flutter-web-build-summary.txt). El resultado `build/web` es un artefacto local y no acredita que Vercel sirva esa revisión.
+
+| Entrega | Evidencia disponible | Pendiente para cerrar |
+|:---|:---|:---|
+| Flutter Web, T95 | Código de `feature/sprint-3` publicado en GitHub y compilación local exitosa. | ID y fecha del deployment, revisión servida, URL y comprobación de rutas, CORS y flujos nuevos. |
+| Flutter Android, T96 | Configuración de FlutterFragmentActivity y temas AppCompat para Stripe en la revisión de código. | Compilación e instalación del APK, versión, dispositivo, release Firebase, testers y recepción. |
+| Campo Android, T93 | No se incorpora evidencia nueva en esta revisión del informe. | APK de InmoNode-Mobile, fecha, grupo, recepción y ejecución del flujo de campo. |
+| Integraciones, T94 | La interfaz utiliza los datos que devuelve el backend para pagos, firma y almacenamiento. | Verificar configuración de los proveedores sin publicar secretos, salud del servicio y callbacks de prueba. |
+
+La release 0.2.0 (2) de Firebase descrita en el Sprint 2 no acredita la distribución del incremento del Sprint 3. T93–T96 conservan su estado pendiente mientras no se documenten sus entregas.
+
 ##### 4.2.3.9. Team Collaboration Insights during Sprint
 
 ### 4.3. Validation Interviews
