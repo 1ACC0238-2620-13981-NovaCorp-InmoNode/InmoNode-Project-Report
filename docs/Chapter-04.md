@@ -2079,6 +2079,18 @@ Este resultado comprueba esos casos y la regresión automatizada existente. No a
 
 ##### 4.2.3.6. Execution Evidence for Sprint Review
 
+**Pendiente de validación funcional.** La compilación y las pruebas automatizadas del incremento Flutter no sustituyen su ejecución con usuarios de prueba y los servicios desplegados. No se reutilizan las capturas del Sprint 2 como evidencia de las nuevas historias.
+
+Para cerrar esta sección se debe registrar, por escenario: fecha y hora, commit y versión del binario, dispositivo o navegador y su versión, rol de la cuenta, entorno del backend, datos de entrada, resultado esperado y observado, identificadores de las operaciones y captura o tramo de video. Los datos personales y tokens deben ocultarse en los anexos públicos.
+
+| Escenario pendiente | Resultado que debe acreditarse |
+|:---|:---|
+| Simular, descargar y separar | PDF legible, reserva con vencimiento y rechazo de un lote ocupado o cotización caducada. |
+| Adjuntar y verificar comprobante | Carga persistida, decisión financiera visible y motivo de rechazo con posibilidad de sustitución dentro del plazo. |
+| Consultar y aceptar contrato | Documento de la reserva correcta, confirmación explícita y persistencia de la conformidad. |
+| Pagar cuota y consultar activos | Confirmación del backend tras el webhook, saldo actualizado y ausencia de doble acreditación al reintentar. |
+| Galería, plano y disponibilidad | Fotografía real del proyecto, geometría GeoJSON y cambio de estado visible en otra sesión. |
+
 ##### 4.2.3.7. Services Documentation Evidence for Sprint Review
 
 ##### 4.2.3.8. Software Deployment Evidence for Sprint Review
