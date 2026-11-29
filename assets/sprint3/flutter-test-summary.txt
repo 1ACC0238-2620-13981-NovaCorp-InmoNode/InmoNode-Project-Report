@@ -2,5 +2,5 @@ Fuente: ejecución local de flutter test en D:\InmoNode-Flutter.
 Revisión de código: 266aaff6d7378b99d81e75d5b8c23e9c28a3d856.
 Extracto preservado el 2026-11-29; no es una ejecución de GitHub Actions.
 Resultado:
-00:25 +201: D:/InmoNode-Flutter/test/features/separations/sprint3_catalog_test.dart: recent separations remain isolated between buyer accounts                                                         
-00:25 +201: All tests passed!                                                                                                                                                                          
+00:25 +201: D:/InmoNode-Flutter/test/features/separations/sprint3_catalog_test.dart: recent separations remain isolated between buyer accounts
+00:25 +201: All tests passed!
