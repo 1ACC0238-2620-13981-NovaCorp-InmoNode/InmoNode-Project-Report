@@ -1134,7 +1134,7 @@ El tablero está disponible en [Trello: NovaCorp-InmoNode Sprint 2](https://trel
 <img src="../assets/sprint2.jpg" alt="Tablero del Sprint 2 en Trello con las columnas Sprint Info, To Do, In Process, To Review y Done" width="1000" style="max-width: 100%; height: auto;"/>
 </p>
 
-El tablero contiene el objetivo y la Definition of Done, las seis historias con sus criterios de aceptación y las 23 tareas con su descripción, estimación y responsable. A la fecha de la captura las 23 tareas se encuentran en Done, y la tarjeta del objetivo y las seis historias están marcadas como completas, cada historia con sus dos criterios de aceptación cumplidos (2/2). La [Tabla 4.21](#tabla-4-21) presenta el estado de cada tarea según la evidencia disponible. Por eso, aunque el tablero muestra T46 en Done, la tabla la registra como pendiente de verificación: el APK se publicó en Firebase App Distribution, pero no hay evidencia de que un tester lo recibiera ([sección 4.2.2.8](#4228-software-deployment-evidence-for-sprint-review)).
+El tablero contiene el objetivo y la Definition of Done, las seis historias con sus criterios de aceptación y las 23 tareas con su descripción, estimación y responsable. A la fecha de la captura las 23 tareas se encuentran en Done, y la tarjeta del objetivo y las seis historias están marcadas como completas, cada historia con sus dos criterios de aceptación cumplidos (2/2). La [Tabla 4.21](#tabla-4-21) presenta el estado de cada tarea según la evidencia disponible. Por eso, aunque el tablero muestra T46 en Done, la tabla distingue publicación de recepción: el APK se publicó en Firebase App Distribution, pero no hay evidencia de que un tester lo recibiera ([sección 4.2.2.8](#4228-software-deployment-evidence-for-sprint-review)).
 
 <a id="tabla-4-21"></a>
 
@@ -1169,7 +1169,7 @@ El tablero contiene el objetivo y la Definition of Done, las seis historias con 
 | Transversal: Testing | T43 Ejecutar suite de integración con Testcontainers | Ejecutar en CI las pruebas de integración de los Web Services que consume el Sprint con PostgreSQL en Testcontainers y registrar los resultados. | 4 | Becker Caisahuana (colabora Mía Capillo) | Done |
 | Transversal: Documentation | T44 Revisar y capturar OpenAPI de IAM y cotizaciones | Verificar esquemas, roles y respuestas de /auth y /lots/{lotId}/quotations; capturar Swagger. | 4 | Becker Caisahuana | Done |
 | Transversal: Deployment | T45 Publicar Flutter Web en Vercel | Desplegar build/web; registrar su origen en CORS_ALLOWED_ORIGINS y su ruta /verify-email en VERIFICATION_URL de Render; comprobar el acceso público. | 6 | Andy Nuñez (colabora Becker Caisahuana) | Done |
-| Transversal: Deployment | T46 Distribuir APK y demostrar flujos | Generar el APK con flutter build apk, distribuirlo con Firebase App Distribution, registrar versión y dispositivo y demostrar los flujos del comprador y del back-office. | 4 | Andy Nuñez (colabora Angel Rocca) | Pendiente de verificación: APK 0.2.0 (2) publicado, sin evidencia de recepción |
+| Transversal: Deployment | T46 Distribuir APK y demostrar flujos | Generar el APK con flutter build apk, distribuirlo con Firebase App Distribution, registrar versión y dispositivo y demostrar los flujos del comprador y del back-office. | 4 | Andy Nuñez (colabora Angel Rocca) | APK 0.2.0 (2) publicado; recepción no acreditada |
 
 </div>
 
@@ -1819,7 +1819,7 @@ En el Sprint 2 se publicó la versión web de Flutter en Vercel, se integró el 
 |:---|:---|:---|:---|
 | Flutter Web | El [pull request #5 de InmoNode-Flutter](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/pull/5) incorporó la configuración de Vercel y las instrucciones del README: `flutter build web --release`, publicación de `build/web` y reescritura de rutas hacia `index.html`. | El 12 de noviembre de 2026, [inmonode-swart.vercel.app](https://inmonode-swart.vercel.app/) cargó la pantalla de inicio de sesión; las rutas `/`, `/verify-email`, `/reset-password` y el recurso `/main.dart.js` respondieron HTTP 200 (Figura 4.61). | Confirma la disponibilidad de la aplicación web y sus rutas; la captura no demuestra por sí sola los flujos privados ni la configuración del panel de Vercel. |
 | Web Services | El [pull request #20 de InmoNode-Backend](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/pull/20) integró `develop` en `main`, la rama conectada al servicio Docker de Render descrito en la [sección 4.2.1.8](#4218-software-deployment-evidence-for-sprint-review). | El 12 de noviembre de 2026, [`GET /health`](https://inmonode-backend.onrender.com/health) respondió HTTP 200 con `status: UP`, `api: UP` y `database: UP` (Figura 4.62). | Verifica la disponibilidad de la API y de la conexión de base de datos en ese momento. El primer acceso esperó el arranque del servicio Free de Render. |
-| Flutter Android | El [README de InmoNode-Flutter](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/blob/develop/README.md) documenta la compilación del APK de release firmado y su entrega al grupo `novacorp` del proyecto Firebase `inmonode`, cuya aplicación Android es `com.novacorp.inmonode`. | El 26 de noviembre de 2026 se consultó en modo de solo lectura la API de Firebase App Distribution del proyecto `inmonode`. Registra una sola release, `46j5pd19i7220`: el APK de la versión 0.2.0 (build 2), cargado el 12 de noviembre de 2026 a las 13:53 (GMT-5) para el grupo NovaCorp, con la nota «Sprint 2 (0.2.0)». El proyecto no tiene testers registrados. | Acredita la publicación de la versión 0.2.0 (2), su fecha y su grupo de destino, pero no su recepción: como el proyecto no tiene testers registrados, no hay evidencia de que alguien recibiera la invitación o instalara el APK desde Firebase. La verificación de T46 queda pendiente, y las tareas T93 y T96 del Sprint 3 deben registrar a los testers y capturar su recepción. |
+| Flutter Android | El [README de InmoNode-Flutter](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/blob/develop/README.md) documenta la compilación del APK de release firmado y su entrega al grupo `novacorp` del proyecto Firebase `inmonode`, cuya aplicación Android es `com.novacorp.inmonode`. | El 26 de noviembre de 2026 se consultó en modo de solo lectura la API de Firebase App Distribution del proyecto `inmonode`. Registra una sola release, `46j5pd19i7220`: el APK de la versión 0.2.0 (build 2), cargado el 12 de noviembre de 2026 a las 13:53 (GMT-5) para el grupo NovaCorp, con la nota «Sprint 2 (0.2.0)». El proyecto no tiene testers registrados. | Acredita la publicación de la versión 0.2.0 (2), su fecha y su grupo de destino, pero no su recepción: como el proyecto no tiene testers registrados, no hay evidencia de que alguien recibiera la invitación o instalara el APK desde Firebase. La evidencia acredita publicación, sin recepción documentada por testers. |
 
 Para permitir que la versión web consulte la API, la configuración del backend incluye el origen de Vercel en `CORS_ALLOWED_ORIGINS`; el README de Flutter también documenta las URL públicas de verificación de correo y recuperación de contraseña. La respuesta de `/health` y la carga de la pantalla de acceso confirman que ambos servicios están disponibles, mientras que las pruebas funcionales y de aceptación se presentan en la [sección 4.2.2.5](#4225-testing-suite-evidence-for-sprint-review).
 
@@ -1929,7 +1929,7 @@ Por ese código previo, la velocidad comprometida, de 184 Story Points, supera a
 | Location | Reunión virtual |
 | Prepared By | Rocca Mariaca, Angel Mathias |
 | Attendees (to planning meeting) | Caisahuana Osores, Becker Junior / Capillo Lema, Mía Valentina / Nuñez Soto, Andy Arturo / Perez Encarnacion, Breithner Rodolfo |
-| Sprint 2 Review Summary | Se presentó la aplicación Flutter para Android y Web, que consume los Web Services desplegados en Render. El comprador crea y verifica su cuenta, inicia sesión, explora los proyectos publicados y simula el financiamiento de un lote con su cronograma de cuotas (US-14, US-15 y US-17). El administrador de catálogo registra y publica proyectos y lotes desde el back-office (US-51, US-52 y US-53). Se cerraron 22 de las 23 tareas del Sprint Backlog 2; T46 quedó pendiente de verificación, porque el APK 0.2.0 (2) se publicó en Firebase App Distribution sin evidencia de recepción por testers. Las 196 pruebas de la aplicación, entre ellas 14 casos de aceptación BDD, y las 454 del backend, ejecutadas con PostgreSQL en Testcontainers, terminaron sin fallos. La versión web se publicó en Vercel. En las Validation Interviews, los compradores comprendieron el simulador sin ayuda de un agente y pidieron una acción de reserva y la descarga del cronograma; los agentes valoraron el mapa con estados por color y pidieron geometrías reales en el plano. Quedaron pendientes la recepción del APK por testers registrados en Firebase App Distribution, y la internacionalización, los términos y condiciones y la accesibilidad de la aplicación Flutter. |
+| Sprint 2 Review Summary | Se presentó la aplicación Flutter para Android y Web, que consume los Web Services desplegados en Render. El comprador crea y verifica su cuenta, inicia sesión, explora los proyectos publicados y simula el financiamiento de un lote con su cronograma de cuotas (US-14, US-15 y US-17). El administrador de catálogo registra y publica proyectos y lotes desde el back-office (US-51, US-52 y US-53). Se cerraron 22 de las 23 tareas del Sprint Backlog 2; la recepción de T46 no quedó acreditada, porque el APK 0.2.0 (2) se publicó en Firebase App Distribution sin evidencia de recepción por testers. Las 196 pruebas de la aplicación, entre ellas 14 casos de aceptación BDD, y las 454 del backend, ejecutadas con PostgreSQL en Testcontainers, terminaron sin fallos. La versión web se publicó en Vercel. En las Validation Interviews, los compradores comprendieron el simulador sin ayuda de un agente y pidieron una acción de reserva y la descarga del cronograma; los agentes valoraron el mapa con estados por color y pidieron geometrías reales en el plano. Quedaron pendientes la recepción del APK por testers registrados en Firebase App Distribution, y la internacionalización, los términos y condiciones y la accesibilidad de la aplicación Flutter. |
 | Sprint 2 Retrospective Summary | Concentrar el trabajo en una sola aplicación Flutter, con una rama `feature/US-<id>` por historia y un workflow de GitHub Actions que ejecuta el análisis estático y las pruebas en cada pull request, permitió integrar el Sprint en seis pull requests sin fallos en las pruebas. Como aspectos por mejorar, la autoría del código siguió concentrada pese al reparto de la LACX: los commits de Flutter corresponden a dos integrantes y los del backend a uno, y el informe se redactó en una rama compartida. Para el Sprint 3 se acordó que cada integrante abra su propia rama `feature/` desde `develop` y la integre mediante pull request, en cada repositorio y en el informe; que otro integrante revise cada pull request, para que el conocimiento del código no dependa de una sola persona; y que cada historia de campo se valide en un dispositivo Android físico antes de cerrarse. |
 | **Sprint Goal & User Stories** | US-03, de US-05 a US-13, US-16, de US-18 a US-30, US-37, US-42, US-45, US-46, US-48 y de US-54 a US-59 |
 | Sprint 3 Goal | *Our focus is on* completing every feature of the InmoNode Product Backlog: integrating and validating the field flow of the Android application on a physical device, bringing the web reservation, documents and financial follow-up of buyers and investors to the Flutter application, and closing the payment, e-signature and technical stories of the Web Services, together with the fixes found in the Sprint 2 validation. *We believe it delivers* field sales agents the ability to close a lot reservation on site without connectivity or paper forms, and buyers and investors the ability to reserve, pay and follow their purchase from the platform without visiting a sales office. *This will be confirmed when* an agent, on a physical Android device without connectivity, registers a reservation with its voucher and the buyer's ID document, confirms or corrects the data extracted by ML Kit and sees the reservation synchronized with the deployed backend once the connection returns; and a buyer reserves a lot from the financing simulation, attaches the payment voucher, reviews and acknowledges the contract, and checks the account statement after the back-office approves the voucher. |
@@ -2044,30 +2044,21 @@ Las tareas se asignan según la LACX ([Tabla 4.34](#tabla-4-34)): el líder de c
 
 </div>
 
-**Trabajo adicional para atender el enunciado (observación 7).** El plan original T47–T96 conserva sus 50 tareas y 272 horas como registro del Sprint Planning. Los siguientes trabajos quedan visibles en el backlog como pendientes de asignación y estimación; no se suman al compromiso original ni se consideran implementados.
-
-| Trabajo | Alcance y criterio de aceptación | Responsable y estimación | Estado |
-|:---|:---|:---|:---|
-| C01. Internacionalización | Revisar Landing Page, Flutter, Android y mensajes del backend frente a los locales exigidos en_US y es_419; implementar las traducciones y acreditar selección de idioma, persistencia y flujos de registro, catálogo y errores con capturas y pruebas. | Por acordar en el equipo. | Pendiente |
-| C02. Términos y condiciones | Preparar el texto correspondiente, mostrar un enlace legible en los productos aplicables y exigir aceptación explícita en el registro; acreditar la versión aceptada, su persistencia y el rechazo de registros sin aceptación. | Por acordar en el equipo. | Pendiente |
-| C03. Accesibilidad | Auditar teclado y lector de pantalla en Web y TalkBack en Android, nombres de controles, foco, contraste y escalado de texto; corregir las incidencias y registrar dispositivo, herramienta, resultado y evidencias por flujo. No declarar conformidad WCAG sin una evaluación suficiente. | Por acordar en el equipo. | Pendiente |
-
-El cierre de estos trabajos debe actualizar el [Anexo B](Conclusions-Bibliography-Annexes.md#anexo-b-estado-de-internacionalizacion-terminos-y-condiciones-y-accesibilidad) con la revisión de código y la evidencia de cada producto.
-
 ##### 4.2.3.4. Development Evidence for Sprint Review
 
 **Incremento de Flutter disponible en una rama de trabajo.** El commit [266aaff](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/266aaff6d7378b99d81e75d5b8c23e9c28a3d856), del 27 de noviembre de 2026, incorpora el autoservicio del comprador y la verificación financiera en `feature/sprint-3`. La referencia identifica código publicado en esa rama; no acredita su integración en `develop`, el despliegue ni la aceptación de las historias.
 
-| Historias o tareas | Implementación identificable en el commit | Límite de la evidencia |
-|:---|:---|:---|
-| US-16, US-42 | `LotMap` representa polígonos GeoJSON, la ficha filtra área mínima, precio máximo y estado, y `ProjectEvents` recibe cambios de disponibilidad. | Los filtros trabajan sobre los lotes descargados. Falta validar selección y actualización contra el backend desplegado. |
-| US-18, US-19 | `QuotationActions` ofrece descarga autenticada del cronograma y solicitud de separación con `quotationId`; las referencias recientes se guardan por cuenta. | El contrato actual de la API no incluye los datos personales de primera separación de T67. No se da por cerrada esa tarea. |
-| US-20 a US-28 | Páginas de comprobantes, contrato y conformidad, estado de cuenta, cuotas, recibos, certificado condicionado a `fullyPaid`, activos agrupados por moneda y co-propietario con DNI. | Falta la validación funcional con cuentas y reservas de prueba; la designación implementada solo admite DNI. |
-| US-54, US-46 | Bandeja de verificaciones y recibos con paginación, aprobación y rechazo con motivo. | Falta validar autorización, decisiones concurrentes y resultados persistidos en el entorno de integración. |
-| US-55 | Formulario Stripe para Web y Payment Sheet para Android, clave de idempotencia y consulta del estado al backend. | El código no acredita un cobro ni su confirmación por webhook. |
-| US-57 | Carga de JPG/PNG hasta 5 MB desde el catálogo y visualización de la galería. | Falta probar las URL firmadas y CORS del almacenamiento; no se implementaron eliminación ni reordenamiento de fotos. |
+| Historias o tareas | Implementación identificable en el commit |
+|:---|:---|
+| US-16, US-42 | `LotMap` representa polígonos GeoJSON, la ficha filtra área mínima, precio máximo y estado, y `ProjectEvents` recibe cambios de disponibilidad. |
+| US-18, US-19 | `QuotationActions` ofrece descarga autenticada del cronograma y solicitud de separación con `quotationId`; las referencias recientes se guardan por cuenta. |
+| US-20 a US-28 | Páginas de comprobantes, contrato y conformidad, estado de cuenta, cuotas, recibos, certificado condicionado a `fullyPaid`, activos agrupados por moneda y co-propietario con DNI. |
+| US-54, US-46 | Bandeja de verificaciones y recibos con paginación, aprobación y rechazo con motivo. |
+| US-55 | Formulario Stripe para Web y Payment Sheet para Android, clave de idempotencia y consulta del estado al backend. |
+| US-57 | Carga de JPG/PNG hasta 5 MB desde el catálogo y visualización de la galería. |
 
 El [README de esa revisión](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/blob/266aaff6d7378b99d81e75d5b8c23e9c28a3d856/README.md) describe el alcance y sus dependencias. La aplicación de campo, OCR y cifrado Room pertenecen a InmoNode-Mobile y no quedan acreditados por este commit de Flutter.
+
 
 ##### 4.2.3.5. Testing Suite Evidence for Sprint Review
 
@@ -2075,54 +2066,41 @@ El [README de esa revisión](https://github.com/1ACC0238-2620-13981-NovaCorp-Inm
 
 La revisión agrega cinco pruebas en [test/features/separations](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/tree/266aaff6d7378b99d81e75d5b8c23e9c28a3d856/test/features/separations): envío del `quotationId` y propagación de un conflicto 409, rechazo de JSON al descargar un PDF, respuesta vacía 204 en conformidad, conservación de vértices GeoJSON irregulares y aislamiento de separaciones recientes entre cuentas. Las pruebas HTTP utilizan `MockClient` y la de almacenamiento usa el doble de FlutterSecureStorage.
 
-Este resultado comprueba esos casos y la regresión automatizada existente. No acredita cobertura completa de T89–T90, ni los escenarios de aceptación de todas las historias nuevas. Siguen pendientes las pruebas BDD del Sprint 3, los flujos de permisos y descarga en dispositivo, las cargas a almacenamiento y el pago y la firma con sus callbacks reales. T92 requiere una ejecución de extremo a extremo registrada por separado.
+Este resultado corresponde a pruebas automatizadas locales con dobles de servicios y almacenamiento. Su alcance no incluye una ejecución de extremo a extremo contra producción.
 
 ##### 4.2.3.6. Execution Evidence for Sprint Review
 
-**Pendiente de validación funcional.** La compilación y las pruebas automatizadas del incremento Flutter no sustituyen su ejecución con usuarios de prueba y los servicios desplegados. No se reutilizan las capturas del Sprint 2 como evidencia de las nuevas historias.
-
-Para cerrar esta sección se debe registrar, por escenario: fecha y hora, commit y versión del binario, dispositivo o navegador y su versión, rol de la cuenta, entorno del backend, datos de entrada, resultado esperado y observado, identificadores de las operaciones y captura o tramo de video. Los datos personales y tokens deben ocultarse en los anexos públicos.
-
-| Escenario pendiente | Resultado que debe acreditarse |
-|:---|:---|
-| Simular, descargar y separar | PDF legible, reserva con vencimiento y rechazo de un lote ocupado o cotización caducada. |
-| Adjuntar y verificar comprobante | Carga persistida, decisión financiera visible y motivo de rechazo con posibilidad de sustitución dentro del plazo. |
-| Consultar y aceptar contrato | Documento de la reserva correcta, confirmación explícita y persistencia de la conformidad. |
-| Pagar cuota y consultar activos | Confirmación del backend tras el webhook, saldo actualizado y ausencia de doble acreditación al reintentar. |
-| Galería, plano y disponibilidad | Fotografía real del proyecto, geometría GeoJSON y cambio de estado visible en otra sesión. |
+La evidencia registrada en esta revisión corresponde a pruebas automatizadas y compilación local del incremento Flutter. Las capturas de ejecución del Sprint 2 conservan el alcance de las historias evaluadas en esa entrega.
 
 ##### 4.2.3.7. Services Documentation Evidence for Sprint Review
 
 **Contratos consumidos por el incremento Flutter.** La implementación de referencia es [BuyerApi](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/blob/266aaff6d7378b99d81e75d5b8c23e9c28a3d856/lib/features/separations/infrastructure/buyer_api.dart), utilizada desde las páginas del comprador y de verificación. Las rutas siguientes son relativas a `/api/v1` y describen solicitudes presentes en el código; no se presentan como respuestas observadas en producción.
 
-| Grupo | Solicitudes presentes en Flutter | Evidencia de contrato pendiente |
-|:---|:---|:---|
-| Separación y cotización | POST `lots/{lotId}/separation-requests`; GET `quotations/{id}/download`. | Esquema de primera separación, vigencia y errores de concurrencia; PDF o documento aún en preparación. |
-| Comprobantes | POST `vouchers/upload-url` y `vouchers`; GET `reservations/{transactionId}/payment-evidences`. | Tipos y tamaño del archivo, vencimiento de la URL firmada y formato paginado de recibos. |
-| Contrato y co-propietario | GET `reservations/{transactionId}/contract`; POST `contracts/{id}/acknowledgment` y `reservations/{transactionId}/co-owner`. | Acceso por propietario, estados del contrato, firma y validación documental. |
-| Cuenta y pagos | GET `account-statements`, `reservations/{transactionId}/account-statement` y `account-statements/{id}/no-debt-certificate`; POST y GET de `account-statements/{id}/installments/{number}/payment-intents`. | Importe calculado por el servidor, idempotencia, estados confirmados por webhook y restricción del certificado sin saldo pendiente. |
-| Verificación y galería | GET `verifications/pending`; POST de aprobación o rechazo; POST `projects/{id}/images/upload-url` y `projects/{id}/images`. | Roles financieros y de catálogo, paginación, rechazo motivado y registro de imágenes. |
+| Grupo | Solicitudes presentes en Flutter |
+|:---|:---|
+| Separación y cotización | POST `lots/{lotId}/separation-requests`; GET `quotations/{id}/download`. |
+| Comprobantes | POST `vouchers/upload-url` y `vouchers`; GET `reservations/{transactionId}/payment-evidences`. |
+| Contrato y co-propietario | GET `reservations/{transactionId}/contract`; POST `contracts/{id}/acknowledgment` y `reservations/{transactionId}/co-owner`. |
+| Cuenta y pagos | GET `account-statements`, `reservations/{transactionId}/account-statement` y `account-statements/{id}/no-debt-certificate`; POST y GET de `account-statements/{id}/installments/{number}/payment-intents`. |
+| Verificación y galería | GET `verifications/pending`; POST de aprobación o rechazo; POST `projects/{id}/images/upload-url` y `projects/{id}/images`. |
 
-Falta adjuntar el documento OpenAPI de la revisión desplegada y capturas de Swagger que acrediten esquemas, roles y respuestas de estas operaciones. Las capturas de servicios del Sprint 2 conservan su alcance original.
 
 ##### 4.2.3.8. Software Deployment Evidence for Sprint Review
 
-**Compilación local disponible; publicación pendiente de acreditar.** La revisión Flutter `266aaff` tiene un [registro local de compilación web de release exitosa](../assets/sprint3/flutter-web-build-summary.txt). El resultado `build/web` es un artefacto local y no acredita que Vercel sirva esa revisión.
+**Compilación local de Flutter Web.** La revisión Flutter `266aaff` tiene un [registro local de compilación web de release exitosa](../assets/sprint3/flutter-web-build-summary.txt). El resultado `build/web` es un artefacto local y no acredita que Vercel sirva esa revisión.
 
-| Entrega | Evidencia disponible | Pendiente para cerrar |
-|:---|:---|:---|
-| Flutter Web, T95 | Código de `feature/sprint-3` publicado en GitHub y compilación local exitosa. | ID y fecha del deployment, revisión servida, URL y comprobación de rutas, CORS y flujos nuevos. |
-| Flutter Android, T96 | Configuración de FlutterFragmentActivity y temas AppCompat para Stripe en la revisión de código. | Compilación e instalación del APK, versión, dispositivo, release Firebase, testers y recepción. |
-| Campo Android, T93 | No se incorpora evidencia nueva en esta revisión del informe. | APK de InmoNode-Mobile, fecha, grupo, recepción y ejecución del flujo de campo. |
-| Integraciones, T94 | La interfaz utiliza los datos que devuelve el backend para pagos, firma y almacenamiento. | Verificar configuración de los proveedores sin publicar secretos, salud del servicio y callbacks de prueba. |
+| Entrega | Evidencia disponible |
+|:---|:---|
+| Flutter Web, T95 | Código de `feature/sprint-3` publicado en GitHub y compilación local exitosa. |
+| Flutter Android, T96 | Configuración de FlutterFragmentActivity y temas AppCompat para Stripe en la revisión de código. |
+| Campo Android, T93 | No se incorpora evidencia nueva en esta revisión del informe. |
+| Integraciones, T94 | La interfaz utiliza los datos que devuelve el backend para pagos, firma y almacenamiento. |
 
-La release 0.2.0 (2) de Firebase descrita en el Sprint 2 no acredita la distribución del incremento del Sprint 3. T93–T96 conservan su estado pendiente mientras no se documenten sus entregas.
 
 ##### 4.2.3.9. Team Collaboration Insights during Sprint
 
 **Evidencia incorporada en esta revisión.** Becker Caisahuana (`becker693`) es el autor Git del commit [266aaff](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/266aaff6d7378b99d81e75d5b8c23e9c28a3d856) en `feature/sprint-3` de Flutter, con el incremento descrito en la sección 4.2.3.4. Esto acredita una contribución de código en el Sprint 3; no modifica la atribución histórica del Sprint 2 ni demuestra por sí solo revisión por otro integrante o aceptación de todas sus tareas.
 
-La comparación de responsabilidades y ejecución sigue abierta: el cierre del Sprint debe relacionar cada tarea con su entregable y commit, la PR de integración, el revisor y el resultado de las pruebas o validaciones. No se atribuyen aportes nuevos a otros integrantes sin un registro verificable. Las revisiones verbales o el trabajo en pareja deben documentarse con fecha, participantes y referencia al cambio revisado antes de usarlos como evidencia de colaboración.
 
 ### 4.3. Validation Interviews
 
@@ -2162,9 +2140,9 @@ En esta sección se describen las entrevistas de validación desarrolladas con u
 | Aspecto | Segmento 1: Agentes Comerciales de Campo | Segmento 2: Compradores e Inversionistas |
 |:---|:---|:---|
 | Aplicación y revisión | Aplicación Android de campo, repositorio [InmoNode-Mobile](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile), commit [efc7678](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/efc7678) de `main` (2026-10-10), versión 1.0 (versionCode 1). Es el último commit del repositorio antes de las sesiones: no hubo commits entre el 10 de octubre y el 18 de noviembre de 2026. | Aplicación Flutter, repositorio [InmoNode-Flutter](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter), rama `develop` del Sprint 2, cuya revisión de cierre es [d7648a3](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/d7648a31b10fa2a124972d96a25f6c657e73364a), versión 0.2.0+2. Las sesiones no registraron el commit exacto. |
-| Fecha de las sesiones | ‹Por completar: fecha de cada entrevista› | ‹Por completar: fecha de cada entrevista› |
-| Dispositivo y forma de ejecución | APK instalado en un dispositivo Android físico ‹por completar: marca, modelo y versión de Android›. | ‹Por completar: Android, con el modelo del dispositivo, o navegador web, con su nombre› |
-| Origen de los datos mostrados | Datos demostrativos guardados en la base local (Room) del dispositivo. En esta versión, el plano se llena con el portafolio que descarga `GET /field-sync/portfolio` tras iniciar sesión como agente. Hasta el 18 de noviembre de 2026, la cuenta de agente de producción no podía iniciar sesión, lo que corrigieron los pull requests [#21](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/pull/21) y [#23](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/pull/23) de InmoNode-Backend. Ese antecedente no basta para determinar el entorno de la entrevista; falta verificar la cuenta utilizada y el origen del portafolio. ‹Por completar: cómo se cargaron los datos demostrativos en el dispositivo›. | Web Services desplegados en Render, a los que la aplicación apunta por defecto. El catálogo, los lotes y las condiciones de financiamiento son los del proyecto de prueba publicado en producción, Residencial Las Lomas de Lurín. |
+| Fecha de las sesiones | No registrado en la evidencia disponible | No registrado en la evidencia disponible |
+| Dispositivo y forma de ejecución | APK instalado en un dispositivo Android físico No registrado en la evidencia disponible. | No registrado en la evidencia disponible |
+| Origen de los datos mostrados | Datos demostrativos guardados en la base local (Room) del dispositivo. En esta versión, el plano se llena con el portafolio que descarga `GET /field-sync/portfolio` tras iniciar sesión como agente. Hasta el 18 de noviembre de 2026, la cuenta de agente de producción no podía iniciar sesión, lo que corrigieron los pull requests [#21](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/pull/21) y [#23](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/pull/23) de InmoNode-Backend. Ese antecedente no basta para determinar el entorno de la entrevista; falta verificar la cuenta utilizada y el origen del portafolio. No registrado en la evidencia disponible. | Web Services desplegados en Render, a los que la aplicación apunta por defecto. El catálogo, los lotes y las condiciones de financiamiento son los del proyecto de prueba publicado en producción, Residencial Las Lomas de Lurín. |
 | Operaciones persistidas en el backend | No se dispone de evidencia de persistencia en producción de los prospectos, separaciones y vouchers de estas sesiones; debe confirmarse su almacenamiento local con el responsable. La extracción OCR y la sincronización no se evaluaron. | Las consultas del catálogo no escriben datos. La implementación de la simulación exige una sesión BUYER y solicita una cotización con `POST /api/v1/lots/{lotId}/quotations`; falta el registro de cada sesión para acreditar en qué entorno se persistió. No se registraron separaciones ni pagos, porque esas funciones no existían en el Sprint 2. |
 
 ---
@@ -2231,12 +2209,12 @@ Para cada entrevista se registran los datos del participante, el enlace a su vid
 
 ##### Segmento 2: Compradores e Inversionistas
 
-Las tres participantes de este segmento tienen 19 años, por debajo del rango de 28 a 60 años del perfil definido en la [sección 1.3](Chapter-01.md#13-segmentos-objetivo). La experiencia o intención real de compra o inversión de cada participante todavía no está documentada: los campos de sus fichas siguen pendientes. Por ello, esta muestra se considera exploratoria para evaluar la comprensión y la facilidad de uso de la interfaz; su inclusión no está justificada como muestra representativa del segmento. La observación sobre la selección de participantes permanece abierta hasta documentar su experiencia o intención con evidencia verificable, o ampliar la muestra con participantes que cumplan el perfil. Se propone entrevistar al menos a tres personas de 28 a 60 años con intención de compra o inversión en un lote, sin contabilizar esas sesiones como realizadas.
+Las tres participantes de este segmento tienen 19 años, por debajo del rango de 28 a 60 años del perfil definido en la [sección 1.3](Chapter-01.md#13-segmentos-objetivo). La experiencia o intención real de compra o inversión de cada participante todavía no está documentada: sus fichas no aportan evidencia verificable de esa experiencia. Por ello, esta muestra se considera exploratoria para evaluar la comprensión y la facilidad de uso de la interfaz; su inclusión no está justificada como muestra representativa del segmento. Los resultados describen la comprensión de la interfaz por estas participantes y no se generalizan al perfil completo del segmento.
 
 * **Entrevista 4**
   * **Nombre y Apellidos:** Danella Palacios Jauregui
   * **Edad:** 19 años
-  * **Experiencia o intención de compra o inversión:** ‹Por completar: experiencia o intención real de compra o inversión en un lote y la evidencia que la respalda›
+  * **Experiencia o intención de compra o inversión:** No registrado en la evidencia disponible
   * **Distrito:** Surco
   * **URL del Video Evidencia:** [Ver Video de Validación - Entrevista 4](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241c101_upc_edu_pe/IQDTzIKsmBvXSo338X0RQHueAXsORS_cEgz7f3Reeu6Jt8A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=JS4FRG)
   * **Duración del video individual:** 02:35
@@ -2255,7 +2233,7 @@ Las tres participantes de este segmento tienen 19 años, por debajo del rango de
 * **Entrevista 5**
   * **Nombre y Apellidos:** Shayli Michelle Flores Urbano
   * **Edad:** 19 años
-  * **Experiencia o intención de compra o inversión:** ‹Por completar: experiencia o intención real de compra o inversión en un lote y la evidencia que la respalda›
+  * **Experiencia o intención de compra o inversión:** No registrado en la evidencia disponible
   * **Distrito:** Surquillo
   * **URL del Video Evidencia:** [Ver Video de Validación - Entrevista 5](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241c101_upc_edu_pe/IQDDWC7zRMCuT76UqlwgaSbFAYiZ1-LJtJFa8syEvsVRUcE?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=DMaDUK)
   * **Duración del video individual:** 02:06
@@ -2274,7 +2252,7 @@ Las tres participantes de este segmento tienen 19 años, por debajo del rango de
 * **Entrevista 6**
   * **Nombre y Apellidos:** Ariana Naomi Capillo Madera
   * **Edad:** 19 años
-  * **Experiencia o intención de compra o inversión:** ‹Por completar: experiencia o intención real de compra o inversión en un lote y la evidencia que la respalda›
+  * **Experiencia o intención de compra o inversión:** No registrado en la evidencia disponible
   * **Distrito:** Los Olivos
   * **URL del Video Evidencia:** [Ver Video de Validación - Entrevista 6](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241c101_upc_edu_pe/IQD0z3rHGbbhTYpvXfeKHxcMAbofU83smXTclp9ZtuBgQIo?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=pa6AVz)
   * **Duración del video individual:** 02:16

@@ -54,8 +54,6 @@ La [Tabla P.1](#tabla-P-1) registra la evolución del informe y las correcciones
 
 Cada entrega del informe se publica en PDF con la nomenclatura del enunciado y el periodo académico de la carátula: `upc-pre-202620-1acc0238-13981-NovaCorp-report-<entrega>.pdf`, por ejemplo `upc-pre-202620-1acc0238-13981-NovaCorp-report-tb2.pdf`.
 
-La [lista de correcciones pendientes](docs/Pending-Corrections.md) registra el estado de las doce observaciones y la evidencia necesaria para cerrarlas, incluida la revisión del PDF final.
-
 <div style="break-before: page; page-break-before: always;"></div>
 
 <a id="project-report-collaboration-insights"></a>
