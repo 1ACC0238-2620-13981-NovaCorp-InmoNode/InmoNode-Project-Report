@@ -2093,6 +2093,18 @@ Para cerrar esta sección se debe registrar, por escenario: fecha y hora, commit
 
 ##### 4.2.3.7. Services Documentation Evidence for Sprint Review
 
+**Contratos consumidos por el incremento Flutter.** La implementación de referencia es [BuyerApi](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/blob/266aaff6d7378b99d81e75d5b8c23e9c28a3d856/lib/features/separations/infrastructure/buyer_api.dart), utilizada desde las páginas del comprador y de verificación. Las rutas siguientes son relativas a `/api/v1` y describen solicitudes presentes en el código; no se presentan como respuestas observadas en producción.
+
+| Grupo | Solicitudes presentes en Flutter | Evidencia de contrato pendiente |
+|:---|:---|:---|
+| Separación y cotización | POST `lots/{lotId}/separation-requests`; GET `quotations/{id}/download`. | Esquema de primera separación, vigencia y errores de concurrencia; PDF o documento aún en preparación. |
+| Comprobantes | POST `vouchers/upload-url` y `vouchers`; GET `reservations/{transactionId}/payment-evidences`. | Tipos y tamaño del archivo, vencimiento de la URL firmada y formato paginado de recibos. |
+| Contrato y co-propietario | GET `reservations/{transactionId}/contract`; POST `contracts/{id}/acknowledgment` y `reservations/{transactionId}/co-owner`. | Acceso por propietario, estados del contrato, firma y validación documental. |
+| Cuenta y pagos | GET `account-statements`, `reservations/{transactionId}/account-statement` y `account-statements/{id}/no-debt-certificate`; POST y GET de `account-statements/{id}/installments/{number}/payment-intents`. | Importe calculado por el servidor, idempotencia, estados confirmados por webhook y restricción del certificado sin saldo pendiente. |
+| Verificación y galería | GET `verifications/pending`; POST de aprobación o rechazo; POST `projects/{id}/images/upload-url` y `projects/{id}/images`. | Roles financieros y de catálogo, paginación, rechazo motivado y registro de imágenes. |
+
+Falta adjuntar el documento OpenAPI de la revisión desplegada y capturas de Swagger que acrediten esquemas, roles y respuestas de estas operaciones. Las capturas de servicios del Sprint 2 conservan su alcance original.
+
 ##### 4.2.3.8. Software Deployment Evidence for Sprint Review
 
 ##### 4.2.3.9. Team Collaboration Insights during Sprint
