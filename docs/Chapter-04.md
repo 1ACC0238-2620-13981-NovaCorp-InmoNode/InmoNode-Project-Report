@@ -2056,6 +2056,19 @@ El cierre de estos trabajos debe actualizar el [Anexo B](Conclusions-Bibliograph
 
 ##### 4.2.3.4. Development Evidence for Sprint Review
 
+**Incremento de Flutter disponible en una rama de trabajo.** El commit [266aaff](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/266aaff6d7378b99d81e75d5b8c23e9c28a3d856), del 27 de noviembre de 2026, incorpora el autoservicio del comprador y la verificación financiera en `feature/sprint-3`. La referencia identifica código publicado en esa rama; no acredita su integración en `develop`, el despliegue ni la aceptación de las historias.
+
+| Historias o tareas | Implementación identificable en el commit | Límite de la evidencia |
+|:---|:---|:---|
+| US-16, US-42 | `LotMap` representa polígonos GeoJSON, la ficha filtra área mínima, precio máximo y estado, y `ProjectEvents` recibe cambios de disponibilidad. | Los filtros trabajan sobre los lotes descargados. Falta validar selección y actualización contra el backend desplegado. |
+| US-18, US-19 | `QuotationActions` ofrece descarga autenticada del cronograma y solicitud de separación con `quotationId`; las referencias recientes se guardan por cuenta. | El contrato actual de la API no incluye los datos personales de primera separación de T67. No se da por cerrada esa tarea. |
+| US-20 a US-28 | Páginas de comprobantes, contrato y conformidad, estado de cuenta, cuotas, recibos, certificado condicionado a `fullyPaid`, activos agrupados por moneda y co-propietario con DNI. | Falta la validación funcional con cuentas y reservas de prueba; la designación implementada solo admite DNI. |
+| US-54, US-46 | Bandeja de verificaciones y recibos con paginación, aprobación y rechazo con motivo. | Falta validar autorización, decisiones concurrentes y resultados persistidos en el entorno de integración. |
+| US-55 | Formulario Stripe para Web y Payment Sheet para Android, clave de idempotencia y consulta del estado al backend. | El código no acredita un cobro ni su confirmación por webhook. |
+| US-57 | Carga de JPG/PNG hasta 5 MB desde el catálogo y visualización de la galería. | Falta probar las URL firmadas y CORS del almacenamiento; no se implementaron eliminación ni reordenamiento de fotos. |
+
+El [README de esa revisión](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/blob/266aaff6d7378b99d81e75d5b8c23e9c28a3d856/README.md) describe el alcance y sus dependencias. La aplicación de campo, OCR y cifrado Room pertenecen a InmoNode-Mobile y no quedan acreditados por este commit de Flutter.
+
 ##### 4.2.3.5. Testing Suite Evidence for Sprint Review
 
 ##### 4.2.3.6. Execution Evidence for Sprint Review
