@@ -43,7 +43,7 @@ El video App Validation consolida las sesiones de validación realizadas con rep
   <img src="../assets/videos/app-validation.png" alt="Captura representativa del video App Validation de InmoNode" width="600" style="max-width: 100%; height: auto;" />
 </p>
 
-- **Enlace OneDrive:** [upc-pre-202620-1acc0238-13981-novacorp-app-validation.mp4.mp4 ](upc-pre-202620-1acc0238-13981-novacorp-app-validation.mp4.mp4 )
+- **Enlace OneDrive:** [upc-pre-202620-1acc0238-13981-novacorp-app-validation.mp4](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241c101_upc_edu_pe/IQDMqSrGBnHrQ5VXif4jvn5nAQT6rZ4jHtCSSloqHQthj9E?e=gYrG3o&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 - **Duración:** 02:53
 
 El video incluye fragmentos de las sesiones de validación realizadas con representantes de los segmentos objetivo 1 y 2, correspondientes a agentes comerciales de campo y compradores e inversionistas, respectivamente.
@@ -63,7 +63,7 @@ El video About-the-Product presenta InmoNode como una solución digital orientad
   <img src="../assets/videos/about-the-product.png" alt="Captura representativa del video About-the-Product de InmoNode" width="600" style="max-width: 100%; height: auto;" />
 </p>
 
-- **Enlace OneDrive:** [upc-pre-202620-1acc0238-13981-novacorp-about-the-product.mp4](upc-pre-202620-1acc0238-13981-novacorp-about-the-product.mp4)
+- **Enlace OneDrive:** [upc-pre-202620-1acc0238-13981-novacorp-about-the-product.mp4](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241c101_upc_edu_pe/IQAgL3QjBLMpQZEKrhiEKXiDAUHpwvzBDU2RchvwivR17qM?e=qxy72f&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 - **Enlace YouTube:** [https://youtu.be/91RYdC3DCqs](https://youtu.be/91RYdC3DCqs)
 - **Duración:** 01:39
 
