@@ -38,6 +38,19 @@
 ## Video About-the-Product
 
 <a id="video-about-the-team"></a>
+El video About-the-Product presenta InmoNode como una solución digital orientada a facilitar la gestión comercial inmobiliaria y la experiencia de compradores e inversionistas. A través de una presentación audiovisual breve, se expone el modelo de negocio, las principales funcionalidades de los productos digitales y los beneficios que estos ofrecen a los segmentos objetivo. Asimismo, se incorporan testimonios de participantes de las entrevistas de validación, que permiten reforzar la propuesta de valor desde la perspectiva de los usuarios.
+
+**Figura 4.73**
+
+<p align="center">
+  <img src="../assets/videos/about-the-product.png" alt="Captura representativa del video About-the-Product de InmoNode" width="600" style="max-width: 100%; height: auto;" />
+</p>
+
+- **Enlace OneDrive:** [upc-pre-202620-1acc0238-13981-novacorp-about-the-product.mp4](upc-pre-202620-1acc0238-13981-novacorp-about-the-product.mp4)
+- **Enlace YouTube:** [https://youtu.be/91RYdC3DCqs](https://youtu.be/91RYdC3DCqs)
+- **Duración:** 01:39
+
+El video se encuentra incrustado en la sección correspondiente de la Landing Page, permitiendo que los visitantes conozcan las principales características y beneficios de InmoNode.
 
 ## Video About-the-Team
 
