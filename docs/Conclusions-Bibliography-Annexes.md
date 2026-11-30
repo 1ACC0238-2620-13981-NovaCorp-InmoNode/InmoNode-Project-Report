@@ -35,6 +35,23 @@
 
 <a id="video-about-the-product"></a>
 
+El video App Validation consolida las sesiones de validación realizadas con representantes de los segmentos objetivo, quienes interactuaron con las aplicaciones móviles de InmoNode y manifestaron sus observaciones respecto a los flujos evaluados. A través de los registros audiovisuales, se presentan las interacciones de los agentes comerciales de campo y los compradores e inversionistas con las funcionalidades principales de la solución, permitiendo evidenciar sus apreciaciones, fortalezas identificadas y oportunidades de mejora.
+
+**Figura 4.74**
+
+<p align="center">
+  <img src="../assets/videos/app-validation.png" alt="Captura representativa del video App Validation de InmoNode" width="600" style="max-width: 100%; height: auto;" />
+</p>
+
+- **Enlace OneDrive:** [upc-pre-202620-1acc0238-13981-novacorp-app-validation.mp4.mp4 ](upc-pre-202620-1acc0238-13981-novacorp-app-validation.mp4.mp4 )
+- **Duración:** 02:53
+
+El video incluye fragmentos de las sesiones de validación realizadas con representantes de los segmentos objetivo 1 y 2, correspondientes a agentes comerciales de campo y compradores e inversionistas, respectivamente.
+
+#### Evaluación Heurística – Síntesis Consolidada
+
+A partir de la revisión de las entrevistas de validación y la experiencia de uso observada en las sesiones, se consolidó la evaluación heurística de InmoNode considerando las dimensiones de usabilidad, arquitectura de información y diseño inclusivo. Los hallazgos identificados, junto con sus niveles de severidad, heurísticas afectadas y sesiones de referencia, se detallan en la sección 4.3.3. Evaluaciones según heurísticas, incluyendo las oportunidades de mejora propuestas para futuras iteraciones del producto.
+
 ## Video About-the-Product
 
 <a id="video-about-the-team"></a>
