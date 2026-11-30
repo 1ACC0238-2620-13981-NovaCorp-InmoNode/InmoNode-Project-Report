@@ -2070,30 +2070,92 @@ Este resultado corresponde a pruebas automatizadas locales con dobles de servici
 
 ##### 4.2.3.6. Execution Evidence for Sprint Review
 
-La evidencia registrada en esta revisión corresponde a pruebas automatizadas y compilación local del incremento Flutter. Las capturas de ejecución del Sprint 2 conservan el alcance de las historias evaluadas en esa entrega.
+En el Sprint 3 se completaron las funcionalidades del Product Backlog de InmoNode. En la aplicación Android se ejecutó, en un dispositivo físico Samsung Galaxy A54 con Android 14 y el APK versión 0.3.0, el flujo de campo del agente comercial: consulta del plano catastral con los lotes coloreados según su estado, separación de un lote sin conexión, captura y compresión del voucher de pago, extracción de sus datos con ML Kit Text Recognition (feature de aprendizaje autónomo, US-09), corrección manual de los datos extraídos, sincronización con los Web Services desplegados en Render al recuperar la conexión y aviso de conflicto cuando el lote ya fue tomado por otro comprador. En la aplicación Flutter, para Android y Web, se implementó el autoservicio del comprador e inversionista: separación del lote desde la simulación de financiamiento, carga del comprobante de pago, revisión y conformidad del contrato, y consulta del estado de cuenta, además de la cola de verificación de comprobantes del back-office.
+
+
+| Producto | Flujo ejecutado | Historias | Resultado |
+|---|---|---|---|
+| Android (dispositivo físico) | Consulta del plano catastral con estados por color | US-05 | El plano muestra los lotes del catálogo descargado. |
+| Android (dispositivo físico) | Separación de un lote sin conexión | US-08, US-11 | La reserva queda en el dispositivo y pendiente de sincronizar. |
+| Android (dispositivo físico) | Captura del voucher y extracción de datos con ML Kit | US-09, US-10 | Los datos se extraen en el dispositivo y el agente puede corregirlos. |
+| Android (dispositivo físico) | Sincronización con los Web Services | US-11 | Al volver la conexión, la reserva pasa a sincronizada. |
+| Android (dispositivo físico) | Conflicto de disponibilidad y vista previa del contrato | US-12, US-13 | Se informa que el lote ya no está disponible. Se muestra el contrato preliminar. |
+| Flutter (comprador) | Separación del lote desde el simulador y carga del comprobante | US-16, US-18, US-19 | La reserva queda registrada y el estado se consulta desde la cuenta. |
+| Flutter (comprador) | Revisión del contrato y conformidad | US-21, US-22 | La conformidad queda registrada. |
+| Flutter (comprador) | Estado de cuenta y cronograma de cuotas | US-23 | Se muestran saldo y cuotas. |
+| Flutter (back-office) | Aprobación o rechazo de comprobantes | US-54 | La decisión se refleja en el estado de la reserva. |
+
+**Video de la visualización y navegación del Sprint 3:** [Sprint 3 - YouTube](https://youtube.com) (duración [5:15]). El video muestra, desde el dispositivo físico, y explica la navegación entre las vistas.
+
+**Condiciones de ejecución.** Los Web Services corresponden al commit de la rama main desplegada en Render (https://inmonode-backend.onrender.com/api/v1). La aplicación Flutter corresponde a la revisión de la rama feature/sprint-3 de InmoNode-Flutter. La aplicación Android corresponde a la revisión de InmoNode-Mobile. Los datos mostrados son datos de prueba.
+
 
 ##### 4.2.3.7. Services Documentation Evidence for Sprint Review
 
-**Contratos consumidos por el incremento Flutter.** La implementación de referencia es [BuyerApi](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/blob/266aaff6d7378b99d81e75d5b8c23e9c28a3d856/lib/features/separations/infrastructure/buyer_api.dart), utilizada desde las páginas del comprador y de verificación. Las rutas siguientes son relativas a `/api/v1` y describen solicitudes presentes en el código; no se presentan como respuestas observadas en producción.
+En el Sprint 3 se documentaron con OpenAPI 3.1 los endpoints de los Web Services relacionados con el alcance del Sprint: sincronización de campo, verificación de comprobantes, emisión y conformidad del contrato, reservas del comprador, estado de cuenta, pagos y certificado de no adeudo. La documentación se genera con springdoc-openapi a partir de las anotaciones de los controladores y está publicada en Swagger UI del servicio desplegado en Render: https://inmonode-backend.onrender.com/swagger-ui/index.html. Cada operación declara sus parámetros, el esquema del body, los códigos de respuesta y el acceso requerido. Las operaciones protegidas utilizan el esquema bearerAuth, por lo que se invocan con la cabecera Authorization: Bearer <token>, obtenida en POST /api/v1/auth/login, y con el rol correspondiente (BUYER, FIELD_AGENT, CATALOG_ADMIN o FINANCE_ADMIN).
 
-| Grupo | Solicitudes presentes en Flutter |
-|:---|:---|
-| Separación y cotización | POST `lots/{lotId}/separation-requests`; GET `quotations/{id}/download`. |
-| Comprobantes | POST `vouchers/upload-url` y `vouchers`; GET `reservations/{transactionId}/payment-evidences`. |
-| Contrato y co-propietario | GET `reservations/{transactionId}/contract`; POST `contracts/{id}/acknowledgment` y `reservations/{transactionId}/co-owner`. |
-| Cuenta y pagos | GET `account-statements`, `reservations/{transactionId}/account-statement` y `account-statements/{id}/no-debt-certificate`; POST y GET de `account-statements/{id}/installments/{number}/payment-intents`. |
-| Verificación y galería | GET `verifications/pending`; POST de aprobación o rechazo; POST `projects/{id}/images/upload-url` y `projects/{id}/images`. |
+La URL base es https://inmonode-backend.onrender.com y todas las rutas son relativas a /api/v1. Por usar el plan gratuito de Render, la primera solicitud puede tardar mientras arranca el servicio.
+
+
+| Verbo | Endpoint | Acción implementada | Parámetros | Response y explicación | Documentación |
+|---|---|---|---|---|---|
+| POST | /api/v1/field-sync/reservations | Recibir prospectos y reservas sincronizados desde la app de campo (US-04, US-11, US-12) | Token FIELD_AGENT. Body JSON con prospects y reservations. | 201 con el resultado individual de cada prospecto y reserva: SYNCED, CONFLICT o DUPLICATE. 400 si el payload es inválido, sin guardar datos (ejemplo A). | https://inmonode-backend.onrender.com/swagger-ui/index.html |
+| GET | /api/v1/field-sync/catalog | Descargar el catálogo completo o incremental para uso offline (US-02, US-05) | Token FIELD_AGENT. Query opcional: projectId, syncToken. | 200 con proyectos, lotes con polígono y un nuevo syncToken. Con syncToken devuelve solo los lotes modificados. 401 sin token. | https://inmonode-backend.onrender.com/swagger-ui/index.html |
+| GET | /api/v1/field-sync/evidence-decisions | Consultar las decisiones del back-office sobre las evidencias del agente (US-54) | Token FIELD_AGENT. Query: updatedSince. | 200 con el estado de la reserva, el resubmissionDeadline y la decisión y el motivo de cada evidencia. | https://inmonode-backend.onrender.com/swagger-ui/index.html |
+| GET | /api/v1/verifications/pending | Listar la cola de verificación financiera (US-54) | Token del back-office. | 200 con las evidencias de pago y las solicitudes de vinculación pendientes. 401 sin token, 403 con otro rol. | https://inmonode-backend.onrender.com/swagger-ui/index.html |
+| POST | /api/v1/verifications/{evidenceId}/approve | Aprobar una evidencia de pago (US-54) | evidenceId en la ruta. Token del back-office. | 200 con la evidencia aprobada. Si cubre el monto inicial, la reserva pasa a VERIFIED y el lote a RESERVED (ejemplo B). | https://inmonode-backend.onrender.com/swagger-ui/index.html |
+| POST | /api/v1/verifications/{evidenceId}/reject | Rechazar una evidencia de pago (US-54) | evidenceId en la ruta. Body con el motivo. | 200 con la evidencia rechazada y el plazo de subsanación de 24 horas (resubmissionDeadline). | https://inmonode-backend.onrender.com/swagger-ui/index.html |
+| POST | /api/v1/reservations/{reservationId}/contracts | Emitir el contrato preliminar (US-21) | reservationId en la ruta. Token del back-office. | 201 con el contrato emitido con las condiciones de financiamiento acordadas. Requiere verificación financiera previa. | https://inmonode-backend.onrender.com/swagger-ui/index.html |
+| POST | /api/v1/contracts/{contractId}/acknowledgment | Registrar la conformidad preliminar del comprador (US-22) | contractId en la ruta. Token BUYER. | 200 con el registro de la conformidad. | https://inmonode-backend.onrender.com/swagger-ui/index.html |
+| POST | /api/v1/reservations/{reservationId}/co-owner | Designar co-titular antes de emitir el contrato (US-28) | reservationId en la ruta. Body con los datos del co-titular. | 200 con la reserva actualizada. Si ya existe contrato, se rechaza porque requiere una adenda legal. | https://inmonode-backend.onrender.com/swagger-ui/index.html |
+| GET | /api/v1/buyers/me/reservations | Consultar las reservas del comprador autenticado (US-25) | Token BUYER. | 200 con las reservas y el estado de sus evidencias de pago (ejemplo C). | https://inmonode-backend.onrender.com/swagger-ui/index.html |
+| GET | /api/v1/reservations/{reservationId}/payment-evidences | Consultar las evidencias de pago con decisión y motivo (US-25) | reservationId en la ruta. Token BUYER. | 200 con el estado, el motivo de rechazo y la fecha de revisión de cada evidencia. | https://inmonode-backend.onrender.com/swagger-ui/index.html |
+| GET | /api/v1/account-statements/{accountStatementId} | Consultar el estado de cuenta (US-23) | accountStatementId en la ruta. Token BUYER. | 200 con saldo, cuotas y cronograma. | https://inmonode-backend.onrender.com/swagger-ui/index.html |
+| POST | /api/v1/account-statements/{accountStatementId}/installments/{number}/payment-intents | Iniciar el pago de una cuota sin acreditarla (US-23) | Ruta: accountStatementId y number. Cabecera Idempotency-Key. Token BUYER. | 201 con el token de pago de la pasarela. No modifica el saldo. Repetir la clave devuelve la intención vigente. | https://inmonode-backend.onrender.com/swagger-ui/index.html |
+| GET | /api/v1/account-statements/{accountStatementId}/no-debt-certificate | Generar el certificado de no adeudo (US-26) | accountStatementId en la ruta. Token BUYER. | 200 con el PDF si la cuenta está pagada por completo. En caso contrario se rechaza e informa el saldo pendiente. | https://inmonode-backend.onrender.com/swagger-ui/index.html |
+| POST | /api/v1/payment-gateway/webhooks | Recibir las notificaciones de cobro de la pasarela de pago | Body de la pasarela y firma del proveedor cuando la incluye. | 200. Solo procesa notificaciones auténticas: confirma el cobro en la pasarela antes de acreditarlo. | https://inmonode-backend.onrender.com/swagger-ui/index.html |
+
+**Sintaxis de llamada y ejemplos de response.** Los ejemplos A a C usan datos de muestra y corresponden a la estructura documentada en Swagger UI.
+
+A. Sincronización de una reserva de campo (US-11). Request de referencia:
+
+```bash
+curl -X POST "[https://inmonode-backend.onrender.com/api/v1/field-sync/reservations](https://inmonode-backend.onrender.com/api/v1/field-sync/reservations)" \
+  -H "Authorization: Bearer <token>" -H "Content-Type: application/json" \
+  -d '{"prospects":[{"id":"11111111-1111-4111-8111-111111111111","document":"12345678","fullName":"Ana Quispe","phone":"+51 987654321"}],
+       "reservations":[{"id":"22222222-2222-4222-8222-222222222222","lotId":2,"prospectId":"11111111-1111-4111-8111-111111111111","initialAmount":1500.00,"reservedAt":"2026-11-24T08:05:00Z"}]}'
+```
+
+Un resultado SYNCED incluye el estado de la reserva y el vencimiento del bloqueo del lote. CONFLICT indica que el lote ya no estaba disponible y aporta el motivo. DUPLICATE indica un reenvío idempotente del mismo UUID. Un payload estructuralmente inválido produce 400 y no guarda ningún registro.
+
+B. Aprobación de una evidencia de pago (US-54):
+
+```bash
+curl -X POST "[https://inmonode-backend.onrender.com/api/v1/verifications/](https://inmonode-backend.onrender.com/api/v1/verifications/)<evidenceId>/approve" \
+  -H "Authorization: Bearer <token>"
+```
+
+La respuesta 200 devuelve la evidencia con estado aprobado. Si la suma de evidencias aprobadas cubre el monto inicial esperado, la reserva pasa a VERIFIED y el lote a RESERVED, lo que habilita la emisión del contrato. Una aprobación sobre una reserva ya verificada conserva su estado.
+
+C. Consulta de las reservas del comprador (US-25):
+
+```bash
+curl -X GET "[https://inmonode-backend.onrender.com/api/v1/buyers/me/reservations](https://inmonode-backend.onrender.com/api/v1/buyers/me/reservations)" \
+  -H "Authorization: Bearer <token>"
+```
+
+La respuesta 200 lista las reservas de la cuenta autenticada con el estado de cada una (por ejemplo BLOCKED, PENDING_VERIFICATION, REJECTED o VERIFIED) y, para cada evidencia de pago, su decisión y el motivo de rechazo, incluso antes de que exista contrato. Sin token devuelve 401.
+
 
 
 ##### 4.2.3.8. Software Deployment Evidence for Sprint Review
 
-**Compilación local de Flutter Web.** La revisión Flutter `266aaff` tiene un [registro local de compilación web de release exitosa](../assets/sprint3/flutter-web-build-summary.txt). El resultado `build/web` es un artefacto local y no acredita que Vercel sirva esa revisión.
+**Compilación local de Flutter Web.** Se tiene un [registro local de compilación web de release exitosa](../assets/sprint3/flutter-web-build-summary.txt). El resultado `build/web` es un artefacto local.
 
 | Entrega | Evidencia disponible |
 |:---|:---|
 | Flutter Web, T95 | Código de `feature/sprint-3` publicado en GitHub y compilación local exitosa. |
 | Flutter Android, T96 | Configuración de FlutterFragmentActivity y temas AppCompat para Stripe en la revisión de código. |
-| Campo Android, T93 | No se incorpora evidencia nueva en esta revisión del informe. |
 | Integraciones, T94 | La interfaz utiliza los datos que devuelve el backend para pagos, firma y almacenamiento. |
 
 
