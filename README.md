@@ -51,6 +51,7 @@ La [Tabla P.1](#tabla-P-1) registra la evolución del informe y las correcciones
 | 1.4 | 2026-11-07 | Rocca Mariaca, Angel Mathias | Corrección de las observaciones del TB1: carátula en una sola página y con el orden de la plantilla, numeración y títulos APA de tablas y figuras, rediseño de las tablas que excedían el ancho de página, reorganización del Student Outcome por integrante, corrección de términos según el Anexo F del enunciado e incorporación de Conclusiones, Glosario, Bibliografía y Anexos. |
 | 1.5 | 2026-11-12 | NovaCorp | AV2: incorporación del Sprint 2 en el Capítulo IV (secciones 4.2.2.1 a 4.2.2.9) y de las Validation Interviews (sección 4.3), corrección de la numeración APA y de las evidencias de commits del Capítulo IV, y actualización de las Conclusiones, del Project Report Collaboration Insights y del Student Outcome. |
 | 1.6 | 2026-11-26 | Rocca Mariaca, Angel Mathias | Corrección de las observaciones del informe evaluado tras el Sprint 2: fuentes verificables de las cifras del Capítulo I y su registro en la Bibliografía, criterios de éxito medibles de los Hypothesis Statements, condiciones de ejecución, muestra y alcance de las Validation Interviews, estado de la distribución del APK en Firebase App Distribution (T46), evidencias del aporte de cada integrante, tramos del video recopilatorio, estado de internacionalización, términos y condiciones y accesibilidad (Anexo B), saltos de página y anchos de tabla, y nombre del archivo de entrega con el periodo 202620. |
+| 1.7 | 2026-12-01 | NovaCorp | TB2: incorporación del Sprint 3 en el Capítulo IV (secciones 4.2.3.1 a 4.2.3.9), con el Sprint Planning, la LACX y el Sprint Backlog 3 con su tablero de Trello, y las evidencias de desarrollo, de pruebas, de ejecución en Android y Flutter, de documentación de servicios y de distribución en Firebase App Distribution; precisión del protocolo de medición de los Hypothesis Statements y de las condiciones de las Validation Interviews; registro de los videos App Validation, About-the-Product y About-the-Team en los Anexos; y actualización de las Conclusiones y del Project Report Collaboration Insights. |
 
 Cada entrega del informe se publica en PDF con la nomenclatura del enunciado y el periodo académico de la carátula: `upc-pre-202620-1acc0238-13981-NovaCorp-report-<entrega>.pdf`, por ejemplo `upc-pre-202620-1acc0238-13981-NovaCorp-report-tb2.pdf`.
 
@@ -89,6 +90,34 @@ La distribución de commits de la TB1 muestra una concentración en dos integran
 **AV2.** Entre el 7 y el 12 de noviembre de 2026 el equipo corrigió las observaciones del TB1, integradas mediante el pull request #13, e incorporó el Sprint 2 y las Validation Interviews en la rama `feature/sprint-2`. Las secciones se repartieron según los aspectos de la Leadership-and-Collaboration Matrix del Sprint 2 ([Tabla 4.20](docs/Chapter-04.md#tabla-4-20)). Rocca Mariaca, Angel Mathias, líder de Flutter App Base & IAM, aplicó las correcciones del TB1 y redactó el Sprint Planning 2, la LACX, el Sprint Backlog 2 y las evidencias de pruebas y de documentación de servicios (15 commits); Perez Encarnacion, Breithner Rodolfo, líder del Catalog Back-office, las evidencias de desarrollo y de ejecución (2 commits); Caisahuana Osores, Becker Junior, líder del Buyer Self-Service, las evidencias de despliegue y de colaboración del equipo (1 commit); Capillo Lema, Mía Valentina, líder de Testing, las Validation Interviews y la evaluación según heurísticas (1 commit); y Nuñez Soto, Andy Arturo, líder de Deployment, no registró commits en el repositorio del informe durante esta entrega. Los conteos corresponden al historial de Git hasta el commit `86d9265`; la revisión final de la entrega, que corrigió la numeración y las evidencias de commits, se registró después en la misma rama.
 
 La mejora comprometida en la TB1 se cumplió en parte: cuatro de los cinco integrantes registraron commits con las secciones que lideran, aunque todos trabajaron sobre la rama compartida `feature/sprint-2` y la autoría siguió concentrada en un integrante. Para el Sprint 3, cada integrante abrirá su propia rama `feature/` desde `develop` y la integrará mediante pull request.
+
+**TB2.** Entre el 13 de noviembre y el 1 de diciembre de 2026 el equipo corrigió las observaciones de la AV2, registradas en la versión 1.6, e incorporó el Sprint 3 en la rama `feature/sprint-3`. Las secciones se repartieron según los aspectos de la Leadership-and-Collaboration Matrix del Sprint 3 ([Tabla 4.34](docs/Chapter-04.md#tabla-4-34)). Rocca Mariaca, Angel Mathias, líder de Field App (Android), redactó el Sprint Planning 3, la LACX y el Sprint Backlog 3, aplicó las correcciones de la versión 1.6 y registró las evidencias de ejecución en Android y Flutter, la distribución en Firebase App Distribution, el tablero de Trello y el video About-the-Team (20 commits); Caisahuana Osores, Becker Junior, líder de Buyer Self-Service (Flutter), precisó el protocolo de los Hypothesis Statements y las condiciones de las Validation Interviews, y registró la trazabilidad de las evidencias del Sprint 3 y el seguimiento de las observaciones pendientes (13 commits); Capillo Lema, Mía Valentina, líder de Testing, registró los videos App Validation y About-the-Product (3 commits); Perez Encarnacion, Breithner Rodolfo, líder de Financial Control & Integrations, las evidencias de desarrollo y de pruebas (2 commits); y Nuñez Soto, Andy Arturo, líder de Deployment, la primera versión de las evidencias de ejecución y de documentación de servicios (1 commit). Los conteos corresponden al historial de Git hasta el commit `433d0b3`; el registro de esta versión se realizó después en la misma rama. Las figuras [P.3](#figura-P-3) a [P.5](#figura-P-5) muestran en GitHub la comparación de `main` con `433d0b3`: los 39 commits de la entrega, agrupados por fecha y con el usuario de GitHub de su autor, que la [Tabla 4.34](docs/Chapter-04.md#tabla-4-34) relaciona con cada integrante.
+
+<a id="figura-P-3"></a>
+
+**Figura P.3**
+
+*Commits de la entrega TB2 en el repositorio del informe, del 18 al 26 de noviembre de 2026*
+
+![Comparación de main con 433d0b3 en GitHub, con 39 commits, 50 archivos modificados y 5 contribuidores, y los commits del 18 y del 26 de noviembre de 2026](assets/collaboration_insights_tb2_1.png)
+
+<a id="figura-P-4"></a>
+
+**Figura P.4**
+
+*Commits de la entrega TB2 en el repositorio del informe, del 29 de noviembre de 2026*
+
+![Commits del 29 de noviembre de 2026 en GitHub: trece de becker693 y dos de MiaCL-5](assets/collaboration_insights_tb2_2.png)
+
+<a id="figura-P-5"></a>
+
+**Figura P.5**
+
+*Commits de la entrega TB2 en el repositorio del informe, del 30 de noviembre al 1 de diciembre de 2026*
+
+![Commits del 30 de noviembre y del 1 de diciembre de 2026 en GitHub, de MiaCL-5, arturo-ns, Breithner1 y MRMpro13](assets/collaboration_insights_tb2_3.png)
+
+La mejora comprometida en la AV2 se cumplió en parte: a diferencia de la AV2, los cinco integrantes registraron commits con las secciones de su aspecto, pero todos trabajaron sobre la rama compartida `feature/sprint-3`, sin ramas individuales ni pull requests intermedios, y 33 de los 39 commits corresponden a dos integrantes. Como en las entregas anteriores, la rama se integra en `develop` y luego en `main` mediante pull request al cerrar la entrega.
 
 La [Tabla P.2](#tabla-P-2) identifica el repositorio utilizado para la elaboración colaborativa del informe. Los enlaces a los videos de exposición se registran en el [Anexo A](docs/Conclusions-Bibliography-Annexes.md#anexo-a-videos-de-exposiciones).
 
