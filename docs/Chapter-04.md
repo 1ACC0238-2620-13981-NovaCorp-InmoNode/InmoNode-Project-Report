@@ -2062,7 +2062,7 @@ En la gestión documental se implementó la lectura completa del contrato antes 
 
 La interfaz recibió ajustes para dispositivos móviles, incorporación de la tipografía Josefin Sans, integración del logotipo de InmoNode y traducción al español de los textos propios de Material. Finalmente, se incorporó la plataforma iOS, junto con la configuración de compilación sin firma para CI, los selectores de fotografías y comprobantes, y el retorno a la aplicación después de realizar una operación bancaria.
 
-Para los builds del Sprint 3 se registraron las versiones `0.3.0+3` y `0.3.1+4`, correspondientes a los commits [2c068ec](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/2c068ec) y [05ccd08](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/05ccd08).
+Para los builds del Sprint 3 se registraron las versiones `0.3.0+3` y `0.3.1+4`, correspondientes a los commits [2c068ec](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/2c068ec) y [05cc0d8](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/05cc0d8).
 
 La [Tabla 4.38](#tabla-4-38) presenta las principales integraciones registradas en el repositorio Flutter.
 
