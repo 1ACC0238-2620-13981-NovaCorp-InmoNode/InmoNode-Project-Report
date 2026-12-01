@@ -2144,11 +2144,11 @@ El workflow comprende tres etapas principales: la comprobación de que los escen
 
 También se ejecutó la etapa `Acceptance scenarios (BDD)`, que aparece con estado satisfactorio en el workflow. Esta etapa permite comprobar los escenarios de aceptación definidos para las funcionalidades del comprador. Sin embargo, la captura no muestra el número total de casos BDD ejecutados, por lo que no se especifica una cantidad adicional.
 
-La [Figura 4.39](#figura-4-39) muestra el resultado del workflow de Flutter CI, incluyendo el análisis estático, la ejecución de las pruebas unitarias y de widgets y la etapa de aceptación BDD.
+La [Figura 4.65](#figura-4-65) muestra el resultado del workflow de Flutter CI, incluyendo el análisis estático, la ejecución de las pruebas unitarias y de widgets y la etapa de aceptación BDD.
 
-<a id="figura-4-39"></a>
+<a id="figura-4-65"></a>
 
-**Figura 4.39**
+**Figura 4.65**
 
 *Resultados de análisis y pruebas automatizadas de InmoNode-Flutter en el Sprint 3*
 
@@ -2162,11 +2162,11 @@ La ejecución finalizada el 28 de noviembre de 2026 registró **649 pruebas ejec
 
 Dentro de las pruebas ejecutadas se encuentran las relacionadas con la configuración de seguridad, autenticación JWT y el contexto principal de la aplicación. El resultado permite comprobar que los Web Services mantienen su funcionamiento durante la incorporación de las nuevas funcionalidades financieras y las integraciones desarrolladas en el Sprint 3.
 
-La [Figura 4.40](#figura-4-40) presenta el resultado de la ejecución del backend, donde se observa el resumen de las pruebas y la finalización exitosa de la compilación.
+La [Figura 4.66](#figura-4-66) presenta el resultado de la ejecución del backend, donde se observa el resumen de las pruebas y la finalización exitosa de la compilación.
 
-<a id="figura-4-40"></a>
+<a id="figura-4-66"></a>
 
-**Figura 4.40**
+**Figura 4.66**
 
 *Resultados de compilación y pruebas automatizadas de InmoNode-Backend en el Sprint 3*
 
@@ -2195,7 +2195,7 @@ La [Tabla 4.40](#tabla-4-40) relaciona las tareas de testing con las evidencias 
 | InmoNode-Backend | T91 | Integration | Webhooks de pago, callbacks de firma electrónica y aprobación y rechazo de comprobantes. | 649 pruebas, 0 fallos, 0 errores y 4 omitidas en la suite completa. |
 | InmoNode-Mobile / InmoNode-Flutter / InmoNode-Backend | T92 | End-to-End | Recorrido completo de separación, sincronización, verificación, contrato, conformidad y pago de una cuota. | No se incluye evidencia de ejecución en las capturas. |
 
-Los resultados obtenidos demuestran que las suites de Flutter y Backend finalizaron correctamente en las ejecuciones mostradas. En Flutter se aprobaron las 304 pruebas unitarias y de widgets, mientras que en el backend se obtuvo una compilación exitosa con 649 pruebas registradas, sin fallos ni errores y con cuatro omitidas. Las evidencias de las Figuras 4.39 y 4.40 respaldan los resultados de integración continua del Sprint 3.
+Los resultados obtenidos demuestran que las suites de Flutter y Backend finalizaron correctamente en las ejecuciones mostradas. En Flutter se aprobaron las 304 pruebas unitarias y de widgets, mientras que en el backend se obtuvo una compilación exitosa con 649 pruebas registradas, sin fallos ni errores y con cuatro omitidas. Las evidencias de las Figuras 4.65 y 4.66 respaldan los resultados de integración continua del Sprint 3.
 
 ##### 4.2.3.6. Execution Evidence for Sprint Review
 
@@ -2340,7 +2340,7 @@ En esta sección se describen las entrevistas de validación desarrolladas con u
 
 #### 4.3.2. Registro de Entrevistas
 
-Para cada entrevista se registran los datos del participante, el enlace a su video individual y la duración de ese video, el tramo que ocupa dentro del video recopilatorio, un cuadro del video y el resumen de sus apreciaciones. El enlace al recopilatorio se encuentra al final de esta sección. Cinco entrevistas aparecen completas en el recopilatorio, por lo que su tramo dura lo mismo que su video individual. De la entrevista 3, en cambio, el recopilatorio incluye un extracto de 02:43, mientras que su video individual dura 04:55. Las figuras 4.65 a 4.70 muestran el cuadro inicial de cada video.
+Para cada entrevista se registran los datos del participante, el enlace a su video individual y la duración de ese video, el tramo que ocupa dentro del video recopilatorio, un cuadro del video y el resumen de sus apreciaciones. El enlace al recopilatorio se encuentra al final de esta sección. Cinco entrevistas aparecen completas en el recopilatorio, por lo que su tramo dura lo mismo que su video individual. De la entrevista 3, en cambio, el recopilatorio incluye un extracto de 02:43, mientras que su video individual dura 04:55. Las figuras 4.76 a 4.81 muestran el cuadro inicial de cada video.
 
 ##### Segmento 1: Agentes Comerciales de Campo
 
@@ -2352,9 +2352,9 @@ Para cada entrevista se registran los datos del participante, el enlace a su vid
   * **Duración del video individual:** 05:08
   * **Tramo en el video recopilatorio:** 00:00:00 a 00:05:08
 
-  <a id="figura-4-65"></a>
+  <a id="figura-4-76"></a>
 
-  **Figura 4.65**
+  **Figura 4.76**
 
   *Cuadro inicial del video de la entrevista 1*
 
@@ -2370,9 +2370,9 @@ Para cada entrevista se registran los datos del participante, el enlace a su vid
   * **Duración del video individual:** 05:41
   * **Tramo en el video recopilatorio:** 00:05:09 a 00:10:50
 
-  <a id="figura-4-66"></a>
+  <a id="figura-4-77"></a>
 
-  **Figura 4.66**
+  **Figura 4.77**
 
   *Cuadro inicial del video de la entrevista 2*
 
@@ -2388,9 +2388,9 @@ Para cada entrevista se registran los datos del participante, el enlace a su vid
   * **Duración del video individual:** 04:55
   * **Tramo en el video recopilatorio:** 00:10:50 a 00:13:33 (extracto de 02:43)
 
-  <a id="figura-4-67"></a>
+  <a id="figura-4-78"></a>
 
-  **Figura 4.67**
+  **Figura 4.78**
 
   *Cuadro inicial del video de la entrevista 3*
 
@@ -2411,9 +2411,9 @@ Las tres participantes de este segmento tienen 19 años, por debajo del rango de
   * **Duración del video individual:** 02:35
   * **Tramo en el video recopilatorio:** 00:13:33 a 00:16:08
 
-  <a id="figura-4-68"></a>
+  <a id="figura-4-79"></a>
 
-  **Figura 4.68**
+  **Figura 4.79**
 
   *Cuadro inicial del video de la entrevista 4*
 
@@ -2430,9 +2430,9 @@ Las tres participantes de este segmento tienen 19 años, por debajo del rango de
   * **Duración del video individual:** 02:06
   * **Tramo en el video recopilatorio:** 00:16:08 a 00:18:14
 
-  <a id="figura-4-69"></a>
+  <a id="figura-4-80"></a>
 
-  **Figura 4.69**
+  **Figura 4.80**
 
   *Cuadro inicial del video de la entrevista 5*
 
@@ -2449,9 +2449,9 @@ Las tres participantes de este segmento tienen 19 años, por debajo del rango de
   * **Duración del video individual:** 02:16
   * **Tramo en el video recopilatorio:** 00:18:15 a 00:20:31
 
-  <a id="figura-4-70"></a>
+  <a id="figura-4-81"></a>
 
-  **Figura 4.70**
+  **Figura 4.81**
 
   *Cuadro inicial del video de la entrevista 6*
 
@@ -2537,9 +2537,9 @@ La [Tabla 4.37](#tabla-4-37) resume los problemas encontrados, su severidad, la 
 * **Sesión de referencia:** Entrevista 4 (Segmento 2).
 * **Problema:** Durante la validación con los usuarios del Segmento 2 (Compradores e Inversionistas), se observó que la cabecera del detalle de proyectos muestra un icono genérico en lugar de fotografías reales o renders atractivos del entorno, reduciendo el impacto visual y la confianza inicial sobre la urbanización.
 
-<a id="figura-4-71"></a>
+<a id="figura-4-82"></a>
 
-**Figura 4.71**
+**Figura 4.82**
 
 *Cabecera del detalle de proyecto con un icono genérico (Problema #1)*
 
@@ -2555,9 +2555,9 @@ La [Tabla 4.37](#tabla-4-37) resume los problemas encontrados, su severidad, la 
 * **Sesión de referencia:** Entrevistas 4 y 6 (Segmento 2).
 * **Problema:** Los usuarios del Segmento 2 indicaron que tras obtener el cálculo exitoso en el simulador de cuotas, la interfaz no ofrece un botón directo de llamada a la acción para iniciar el proceso de separación del lote ni permite descargar el cronograma detallado en formato PDF para conservarlo como respaldo.
 
-<a id="figura-4-72"></a>
+<a id="figura-4-83"></a>
 
-**Figura 4.72**
+**Figura 4.83**
 
 *Cierre del cronograma de la simulación sin acción de reserva ni de descarga (Problema #2)*
 
