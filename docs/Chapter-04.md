@@ -2044,6 +2044,20 @@ Las tareas se asignan según la LACX ([Tabla 4.34](#tabla-4-34)): el líder de c
 
 </div>
 
+El tablero está disponible en [Trello: NovaCorp-InmoNode Sprint 3](https://trello.com/b/R3loQAcz/novacorp-inmonode-sprint-3) y la [Figura 4.65](#figura-4-65) muestra su estado al 2026-11-29.
+
+<a id="figura-4-65"></a>
+
+**Figura 4.65**
+
+*Tablero del Sprint 3 en Trello al 2026-11-29*
+
+<p align="center">
+<img src="../assets/sprint3.jpg" alt="Tablero del Sprint 3 en Trello con las columnas Sprint Info, To Do, In Process, To Review y Done; las 50 tareas están en Done" width="1000" style="max-width: 100%; height: auto;"/>
+</p>
+
+El tablero contiene la tarjeta del objetivo, con el alcance y la Definition of Done, las 35 historias con sus Story Points y su lista de criterios de aceptación, y las 50 tareas con su descripción y su estimación en horas. A la fecha de la captura las 50 tareas se encuentran en Done, y los criterios de aceptación de las 35 historias están marcados como cumplidos. La [Tabla 4.35](#tabla-4-35) conserva, en cambio, el estado de las tareas al cierre del Sprint Planning 3, cuando todas estaban en To Do.
+
 ##### 4.2.3.4. Development Evidence for Sprint Review
 
 Durante el Sprint 3 se implementaron nuevas funcionalidades en la aplicación Flutter y en los Web Services de InmoNode. En la aplicación se desarrollaron los flujos de autoservicio del comprador, la separación de lotes, la consulta y actualización de datos personales, la visualización de contratos, los comprobantes y el seguimiento financiero. También se incorporaron mejoras de interfaz, soporte para iOS, validaciones de documentos y pruebas de aceptación. En el backend se implementaron mejoras en el control financiero, la gestión de fotografías de proyectos, la paginación de registros, los pagos mediante Stripe y la firma electrónica de contratos. Esta sección relaciona los commits y pull requests de ambos repositorios con las funcionalidades desarrolladas durante el Sprint.
@@ -2144,11 +2158,11 @@ El workflow comprende tres etapas principales: la comprobación de que los escen
 
 También se ejecutó la etapa `Acceptance scenarios (BDD)`, que aparece con estado satisfactorio en el workflow. Esta etapa permite comprobar los escenarios de aceptación definidos para las funcionalidades del comprador. Sin embargo, la captura no muestra el número total de casos BDD ejecutados, por lo que no se especifica una cantidad adicional.
 
-La [Figura 4.65](#figura-4-65) muestra el resultado del workflow de Flutter CI, incluyendo el análisis estático, la ejecución de las pruebas unitarias y de widgets y la etapa de aceptación BDD.
+La [Figura 4.66](#figura-4-66) muestra el resultado del workflow de Flutter CI, incluyendo el análisis estático, la ejecución de las pruebas unitarias y de widgets y la etapa de aceptación BDD.
 
-<a id="figura-4-65"></a>
+<a id="figura-4-66"></a>
 
-**Figura 4.65**
+**Figura 4.66**
 
 *Resultados de análisis y pruebas automatizadas de InmoNode-Flutter en el Sprint 3*
 
@@ -2162,11 +2176,11 @@ La ejecución finalizada el 28 de noviembre de 2026 registró **649 pruebas ejec
 
 Dentro de las pruebas ejecutadas se encuentran las relacionadas con la configuración de seguridad, autenticación JWT y el contexto principal de la aplicación. El resultado permite comprobar que los Web Services mantienen su funcionamiento durante la incorporación de las nuevas funcionalidades financieras y las integraciones desarrolladas en el Sprint 3.
 
-La [Figura 4.66](#figura-4-66) presenta el resultado de la ejecución del backend, donde se observa el resumen de las pruebas y la finalización exitosa de la compilación.
+La [Figura 4.67](#figura-4-67) presenta el resultado de la ejecución del backend, donde se observa el resumen de las pruebas y la finalización exitosa de la compilación.
 
-<a id="figura-4-66"></a>
+<a id="figura-4-67"></a>
 
-**Figura 4.66**
+**Figura 4.67**
 
 *Resultados de compilación y pruebas automatizadas de InmoNode-Backend en el Sprint 3*
 
@@ -2188,14 +2202,14 @@ La [Tabla 4.40](#tabla-4-40) relaciona las tareas de testing con las evidencias 
 
 | Repository | Work Item | Type | Behavior Covered | Result |
 |:---|:---|:---|:---|:---|
-| InmoNode-Mobile | T87 | Physical Device Testing | Validación del flujo de campo, conectividad, separación y sincronización en Android. | Ejecución de la versión 1.2.0 en un HONOR RKY-LX3 con Android 14 (sección 4.2.3.6, Figuras 4.67 a 4.75). En esa ejecución no se envió la separación a producción. |
+| InmoNode-Mobile | T87 | Physical Device Testing | Validación del flujo de campo, conectividad, separación y sincronización en Android. | Ejecución de la versión 1.2.0 en un HONOR RKY-LX3 con Android 14 (sección 4.2.3.6, Figuras 4.68 a 4.76). En esa ejecución no se envió la separación a producción. |
 | InmoNode-Mobile | T88 | Unit / Instrumented | Pruebas de separación, sincronización, conflictos y migraciones de Room. | No se incluye evidencia de ejecución en las capturas. |
 | InmoNode-Flutter | T89 | Unit / Widget | ViewModels y casos de uso del autoservicio web del comprador. | 304 pruebas aprobadas. |
 | InmoNode-Flutter | T90 | Acceptance (BDD) | Escenarios de separación, comprobantes, contratos y estado de cuenta. | Etapa BDD satisfactoria; cantidad de casos no visible. |
 | InmoNode-Backend | T91 | Integration | Webhooks de pago, callbacks de firma electrónica y aprobación y rechazo de comprobantes. | 649 pruebas, 0 fallos, 0 errores y 4 omitidas en la suite completa. |
-| InmoNode-Mobile / InmoNode-Flutter / InmoNode-Backend | T92 | End-to-End | Recorrido completo de separación, sincronización, verificación, contrato, conformidad y pago de una cuota. | Recorrido web ejecutado con Flutter 0.3.1 en el HONOR RKY-LX3 contra Render: separación, comprobante, verificación, emisión del contrato, conformidad y estado de cuenta (sección 4.2.3.6, Figuras 4.76 a 4.93). No incluye la sincronización de campo ni el pago de una cuota. |
+| InmoNode-Mobile / InmoNode-Flutter / InmoNode-Backend | T92 | End-to-End | Recorrido completo de separación, sincronización, verificación, contrato, conformidad y pago de una cuota. | Recorrido web ejecutado con Flutter 0.3.1 en el HONOR RKY-LX3 contra Render: separación, comprobante, verificación, emisión del contrato, conformidad y estado de cuenta (sección 4.2.3.6, Figuras 4.77 a 4.94). No incluye la sincronización de campo ni el pago de una cuota. |
 
-Los resultados obtenidos demuestran que las suites de Flutter y Backend finalizaron correctamente en las ejecuciones mostradas. En Flutter se aprobaron las 304 pruebas unitarias y de widgets, mientras que en el backend se obtuvo una compilación exitosa con 649 pruebas registradas, sin fallos ni errores y con cuatro omitidas. Las evidencias de las Figuras 4.65 y 4.66 respaldan los resultados de integración continua del Sprint 3.
+Los resultados obtenidos demuestran que las suites de Flutter y Backend finalizaron correctamente en las ejecuciones mostradas. En Flutter se aprobaron las 304 pruebas unitarias y de widgets, mientras que en el backend se obtuvo una compilación exitosa con 649 pruebas registradas, sin fallos ni errores y con cuatro omitidas. Las evidencias de las Figuras 4.66 y 4.67 respaldan los resultados de integración continua del Sprint 3.
 
 ##### 4.2.3.6. Execution Evidence for Sprint Review
 
@@ -2204,29 +2218,29 @@ En el Sprint 3 se completaron las funcionalidades del Product Backlog de InmoNod
 
 | Producto | Flujo ejecutado | Historias | Resultado |
 |---|---|---|---|
-| Android (dispositivo físico) | Descarga del portafolio para trabajar sin conexión | US-02 | Se descargan 2 proyectos y 6 lotes con sus estados (Figura 4.67). |
-| Android (dispositivo físico) | Consulta del plano catastral con estados por color | US-03, US-05 | El plano de DEMO Expo – Jardines de Lurin muestra EXPO-A01 a EXPO-A03 como separados y EXPO-A04 y EXPO-A05 como disponibles. Sin conexión, el detalle del lote se consulta con los datos guardados en el dispositivo (Figuras 4.68 y 4.69). |
-| Android (dispositivo físico) | Separación de un lote sin conexión con condiciones de negociación | US-06, US-58 | Con el modo avión activo se registra la separación de EXPO-A04 con un monto inicial de S/ 500.00 y un descuento autorizado de S/ 2,000.00 (precio final de S/ 73,000.00), además de un bono y observaciones (Figuras 4.70 y 4.71). |
-| Android (dispositivo físico) | Extracción y revisión de los datos del voucher con ML Kit | US-09, US-10 | Sin conexión, ML Kit extrae del voucher de prueba el monto, la moneda, la fecha y el código de operación con una confianza de 84 %. Los campos quedan editables para que el agente los corrija (Figura 4.72). |
-| Android (dispositivo físico) | Captura opcional del documento de identidad | US-59 | El paso 4 del asistente permite fotografiar el documento del comprador u omitirlo (Figura 4.73). |
-| Android (dispositivo físico) | Vista previa del contrato preliminar | US-13, US-58 | El contrato se genera sin conexión con el precio de lista, el descuento, el precio final, el bono, las observaciones y el monto de separación (Figura 4.74). |
-| Android (dispositivo físico) | Cola de sincronización | US-11 | Sin conexión, la separación queda como borrador, su voucher figura pendiente de sincronizar y Sincronizar ahora queda deshabilitado (Figura 4.75). El borrador se descartó sin enviarlo para no crear datos en producción. El envío al recuperar la conexión se validó en el mismo dispositivo el 18 y el 19 de noviembre de 2026 (T50 y T59). |
+| Android (dispositivo físico) | Descarga del portafolio para trabajar sin conexión | US-02 | Se descargan 2 proyectos y 6 lotes con sus estados (Figura 4.68). |
+| Android (dispositivo físico) | Consulta del plano catastral con estados por color | US-03, US-05 | El plano de DEMO Expo – Jardines de Lurin muestra EXPO-A01 a EXPO-A03 como separados y EXPO-A04 y EXPO-A05 como disponibles. Sin conexión, el detalle del lote se consulta con los datos guardados en el dispositivo (Figuras 4.69 y 4.70). |
+| Android (dispositivo físico) | Separación de un lote sin conexión con condiciones de negociación | US-06, US-58 | Con el modo avión activo se registra la separación de EXPO-A04 con un monto inicial de S/ 500.00 y un descuento autorizado de S/ 2,000.00 (precio final de S/ 73,000.00), además de un bono y observaciones (Figuras 4.71 y 4.72). |
+| Android (dispositivo físico) | Extracción y revisión de los datos del voucher con ML Kit | US-09, US-10 | Sin conexión, ML Kit extrae del voucher de prueba el monto, la moneda, la fecha y el código de operación con una confianza de 84 %. Los campos quedan editables para que el agente los corrija (Figura 4.73). |
+| Android (dispositivo físico) | Captura opcional del documento de identidad | US-59 | El paso 4 del asistente permite fotografiar el documento del comprador u omitirlo (Figura 4.74). |
+| Android (dispositivo físico) | Vista previa del contrato preliminar | US-13, US-58 | El contrato se genera sin conexión con el precio de lista, el descuento, el precio final, el bono, las observaciones y el monto de separación (Figura 4.75). |
+| Android (dispositivo físico) | Cola de sincronización | US-11 | Sin conexión, la separación queda como borrador, su voucher figura pendiente de sincronizar y Sincronizar ahora queda deshabilitado (Figura 4.76). El borrador se descartó sin enviarlo para no crear datos en producción. El envío al recuperar la conexión se validó en el mismo dispositivo el 18 y el 19 de noviembre de 2026 (T50 y T59). |
 | Android (dispositivo físico) | Conflicto de disponibilidad | US-12 | Se validó en el mismo dispositivo el 19 de noviembre de 2026 (T60): la aplicación informa el lote perdido y permite reasignar la separación. No se volvió a capturar porque exige que otro comprador tome el lote en producción. |
-| Flutter en Android, comprador | Galería del proyecto y filtro de lotes | US-57, US-16 | La cabecera de DEMO Expo – Jardines de Lurin muestra la galería de 2 imágenes del proyecto en lugar del icono genérico. Con el filtro Estado: Disponible, la lista deja EXPO-A04 y EXPO-A05 y el plano marca los demás lotes como fuera del filtro (Figuras 4.76 y 4.77). |
-| Flutter en Android, comprador | Simulación, cronograma en PDF y separación del lote | US-17, US-18, US-19 | Con una cuota inicial de S/ 8,000.00 y 60 meses, la cuota mensual de EXPO-A05 es de S/ 1,579.37. Separar lote y Descargar cronograma en PDF aparecen antes del cronograma, y el PDF se guarda en el dispositivo. La solicitud reutiliza los datos del comprador registrados en su separación anterior y el lote queda bloqueado una hora con el código 71B7EBEC (Figuras 4.78 a 4.80). |
-| Flutter en Android, comprador | Carga del comprobante de la inicial | US-20 | Se registran el monto de S/ 8,000.00, el código y la fecha de operación y una imagen PNG; la separación pasa a Comprobante en verificación (Figuras 4.81 y 4.82). |
-| Flutter en Android, finanzas | Verificación del comprobante | US-54 | La cola muestra el comprobante sincronizado por un agente de campo y el enviado desde el portal web, este último con los datos del comprador. Se aprueba el de EXPO-A05 y la cola queda con 1 pendiente (Figuras 4.83 y 4.84). |
-| Flutter en Android, finanzas | Generación y emisión del contrato | US-21 | EXPO-A05 entra en Contratos por emitir con su inicial verificada. Se genera el PDF (4 KB), se revisa y se emite; la aplicación confirma que el contrato se enviará a firma electrónica (Figuras 4.85 a 4.87). |
-| Flutter en Android, comprador | Lectura del contrato y conformidad | US-21, US-22, US-25 | La separación figura como Pago verificado, con el comprobante Aprobado y el contrato emitido. El contrato se lee dentro de la aplicación y la casilla de conformidad se habilita al llegar al final; la conformidad queda registrada a las 22:56 (Figuras 4.88 a 4.90). |
-| Flutter en Android, comprador | Estado de cuenta, consolidación de lotes y certificado de no adeudo | US-23, US-26, US-27 | Mis lotes consolida los 2 lotes de la cuenta (S/ 18,000.00 invertidos y S/ 150,907.22 de saldo). El estado de cuenta de EXPO-A05 muestra 0 % pagado, un saldo de S/ 94,762.24 y 60 cuotas de S/ 1,579.37 desde el 30/12/2026. El certificado de no adeudo se rechaza e indica el monto que falta pagar (Figuras 4.91 a 4.93). |
+| Flutter en Android, comprador | Galería del proyecto y filtro de lotes | US-57, US-16 | La cabecera de DEMO Expo – Jardines de Lurin muestra la galería de 2 imágenes del proyecto en lugar del icono genérico. Con el filtro Estado: Disponible, la lista deja EXPO-A04 y EXPO-A05 y el plano marca los demás lotes como fuera del filtro (Figuras 4.77 y 4.78). |
+| Flutter en Android, comprador | Simulación, cronograma en PDF y separación del lote | US-17, US-18, US-19 | Con una cuota inicial de S/ 8,000.00 y 60 meses, la cuota mensual de EXPO-A05 es de S/ 1,579.37. Separar lote y Descargar cronograma en PDF aparecen antes del cronograma, y el PDF se guarda en el dispositivo. La solicitud reutiliza los datos del comprador registrados en su separación anterior y el lote queda bloqueado una hora con el código 71B7EBEC (Figuras 4.79 a 4.81). |
+| Flutter en Android, comprador | Carga del comprobante de la inicial | US-20 | Se registran el monto de S/ 8,000.00, el código y la fecha de operación y una imagen PNG; la separación pasa a Comprobante en verificación (Figuras 4.82 y 4.83). |
+| Flutter en Android, finanzas | Verificación del comprobante | US-54 | La cola muestra el comprobante sincronizado por un agente de campo y el enviado desde el portal web, este último con los datos del comprador. Se aprueba el de EXPO-A05 y la cola queda con 1 pendiente (Figuras 4.84 y 4.85). |
+| Flutter en Android, finanzas | Generación y emisión del contrato | US-21 | EXPO-A05 entra en Contratos por emitir con su inicial verificada. Se genera el PDF (4 KB), se revisa y se emite; la aplicación confirma que el contrato se enviará a firma electrónica (Figuras 4.86 a 4.88). |
+| Flutter en Android, comprador | Lectura del contrato y conformidad | US-21, US-22, US-25 | La separación figura como Pago verificado, con el comprobante Aprobado y el contrato emitido. El contrato se lee dentro de la aplicación y la casilla de conformidad se habilita al llegar al final; la conformidad queda registrada a las 22:56 (Figuras 4.89 a 4.91). |
+| Flutter en Android, comprador | Estado de cuenta, consolidación de lotes y certificado de no adeudo | US-23, US-26, US-27 | Mis lotes consolida los 2 lotes de la cuenta (S/ 18,000.00 invertidos y S/ 150,907.22 de saldo). El estado de cuenta de EXPO-A05 muestra 0 % pagado, un saldo de S/ 94,762.24 y 60 cuotas de S/ 1,579.37 desde el 30/12/2026. El certificado de no adeudo se rechaza e indica el monto que falta pagar (Figuras 4.92 a 4.94). |
 
-Las figuras 4.67 a 4.75 muestran la aplicación Android de campo en el orden del flujo del agente: preparación de la jornada, consulta del plano, separación sin conexión, revisión del voucher, contrato preliminar y cola de sincronización.
+Las figuras 4.68 a 4.76 muestran la aplicación Android de campo en el orden del flujo del agente: preparación de la jornada, consulta del plano, separación sin conexión, revisión del voucher, contrato preliminar y cola de sincronización.
 
 Preparación de la jornada: la aplicación descarga el portafolio asignado al agente para trabajar sin conexión (US-02).
 
-<a id="figura-4-67"></a>
+<a id="figura-4-68"></a>
 
-**Figura 4.67**
+**Figura 4.68**
 
 *Descarga del portafolio (US-02)*
 
@@ -2236,9 +2250,9 @@ Preparación de la jornada: la aplicación descarga el portafolio asignado al ag
 
 Plano del proyecto DEMO Expo – Jardines de Lurin con los lotes coloreados según su estado y la leyenda Disponible, Separado y Vendido (US-05).
 
-<a id="figura-4-68"></a>
+<a id="figura-4-69"></a>
 
-**Figura 4.68**
+**Figura 4.69**
 
 *Plano catastral con estados por color (US-05)*
 
@@ -2248,9 +2262,9 @@ Plano del proyecto DEMO Expo – Jardines de Lurin con los lotes coloreados seg�
 
 Con el modo avión activo, el banner «Modo sin conexión · Guardando en el dispositivo» indica que la aplicación trabaja con los datos locales. El detalle de EXPO-A04 muestra su área, sus medidas, su precio y las acciones Simular financiamiento y Separar lote (US-03 y US-05).
 
-<a id="figura-4-69"></a>
+<a id="figura-4-70"></a>
 
-**Figura 4.69**
+**Figura 4.70**
 
 *Detalle del lote sin conexión (US-03, US-05)*
 
@@ -2260,9 +2274,9 @@ Con el modo avión activo, el banner «Modo sin conexión · Guardando en el dis
 
 Paso 1 del asistente de separación: lote, prospecto registrado, monto inicial y descuento autorizado, con el precio final recalculado (US-06 y US-58).
 
-<a id="figura-4-70"></a>
+<a id="figura-4-71"></a>
 
-**Figura 4.70**
+**Figura 4.71**
 
 *Separación sin conexión: prospecto, monto inicial y descuento (US-06, US-58)*
 
@@ -2272,9 +2286,9 @@ Paso 1 del asistente de separación: lote, prospecto registrado, monto inicial y
 
 Bono o beneficio y observaciones de la negociación, que se guardan con el borrador en el dispositivo (US-58).
 
-<a id="figura-4-71"></a>
+<a id="figura-4-72"></a>
 
-**Figura 4.71**
+**Figura 4.72**
 
 *Condiciones de negociación (US-58)*
 
@@ -2284,9 +2298,9 @@ Bono o beneficio y observaciones de la negociación, que se guardan con el borra
 
 El voucher de prueba, cargado desde la galería, se procesa en el dispositivo sin conexión. El agente revisa y puede corregir el monto, la moneda, la fecha y el código de operación (US-09 y US-10).
 
-<a id="figura-4-72"></a>
+<a id="figura-4-73"></a>
 
-**Figura 4.72**
+**Figura 4.73**
 
 *Datos del voucher extraídos con ML Kit (US-09, US-10)*
 
@@ -2296,9 +2310,9 @@ El voucher de prueba, cargado desde la galería, se procesa en el dispositivo si
 
 Paso opcional para fotografiar el documento de identidad del comprador o continuar con Omitir (US-59).
 
-<a id="figura-4-73"></a>
+<a id="figura-4-74"></a>
 
-**Figura 4.73**
+**Figura 4.74**
 
 *Documento de identidad del comprador (US-59)*
 
@@ -2308,9 +2322,9 @@ Paso opcional para fotografiar el documento de identidad del comprador o continu
 
 Contrato preliminar generado en el dispositivo con el precio de lista, el descuento, el precio final, el bono, las observaciones y el monto de separación (US-13 y US-58).
 
-<a id="figura-4-74"></a>
+<a id="figura-4-75"></a>
 
-**Figura 4.74**
+**Figura 4.75**
 
 *Contrato preliminar sin conexión (US-13)*
 
@@ -2320,9 +2334,9 @@ Contrato preliminar generado en el dispositivo con el precio de lista, el descue
 
 Recorte de la pestaña Sincronizar: la separación de EXPO-A04 queda como borrador, su voucher figura pendiente de sincronizar y el botón Sincronizar ahora se deshabilita mientras no hay conexión (US-11).
 
-<a id="figura-4-75"></a>
+<a id="figura-4-76"></a>
 
-**Figura 4.75**
+**Figura 4.76**
 
 *Cola de sincronización sin conexión (US-11)*
 
@@ -2330,13 +2344,13 @@ Recorte de la pestaña Sincronizar: la separación de EXPO-A04 queda como borrad
   <img src="../assets/sprint3/android-sync-queue.jpeg" alt="Separación en borrador con voucher pendiente de sincronizar y botón Sincronizar ahora deshabilitado" width="300" style="max-width: 100%; height: auto;" />
 </p>
 
-Las figuras 4.76 a 4.93 muestran la aplicación Flutter en el mismo dispositivo, en el orden del recorrido: exploración y simulación, separación y comprobante del comprador, verificación y emisión del contrato en el back-office financiero, y conformidad y estado de cuenta del comprador.
+Las figuras 4.77 a 4.94 muestran la aplicación Flutter en el mismo dispositivo, en el orden del recorrido: exploración y simulación, separación y comprobante del comprador, verificación y emisión del contrato en el back-office financiero, y conformidad y estado de cuenta del comprador.
 
 Cabecera del detalle de DEMO Expo – Jardines de Lurin con la galería de imágenes del proyecto (1 de 2), sus condiciones de financiamiento y su disponibilidad (US-57).
 
-<a id="figura-4-76"></a>
+<a id="figura-4-77"></a>
 
-**Figura 4.76**
+**Figura 4.77**
 
 *Galería de imágenes del proyecto (US-57)*
 
@@ -2346,9 +2360,9 @@ Cabecera del detalle de DEMO Expo – Jardines de Lurin con la galería de imág
 
 Filtro de lotes por estado: con Disponible, la lista muestra EXPO-A04 y EXPO-A05 y el plano pinta en blanco los lotes que quedan fuera del filtro (US-16).
 
-<a id="figura-4-77"></a>
+<a id="figura-4-78"></a>
 
-**Figura 4.77**
+**Figura 4.78**
 
 *Filtro de lotes del proyecto (US-16)*
 
@@ -2358,9 +2372,9 @@ Filtro de lotes por estado: con Disponible, la lista muestra EXPO-A04 y EXPO-A05
 
 Resultado de la simulación de EXPO-A05, con una cuota mensual de S/ 1,579.37. Las acciones Separar lote y Descargar cronograma en PDF aparecen antes del cronograma; al descargarlo, la aplicación confirma que guardó el PDF en el dispositivo (US-17, US-18 y US-19).
 
-<a id="figura-4-78"></a>
+<a id="figura-4-79"></a>
 
-**Figura 4.78**
+**Figura 4.79**
 
 *Acciones de la simulación y cronograma guardado en PDF (US-18, US-19)*
 
@@ -2370,9 +2384,9 @@ Resultado de la simulación de EXPO-A05, con una cuota mensual de S/ 1,579.37. L
 
 Solicitud de separación de EXPO-A05 con la inicial de S/ 8,000.00 y el bloqueo de una hora. La aplicación precarga los datos del comprador y la foto de su documento, registrados en su separación anterior (US-19).
 
-<a id="figura-4-79"></a>
+<a id="figura-4-80"></a>
 
-**Figura 4.79**
+**Figura 4.80**
 
 *Solicitud de separación con los datos del comprador (US-19)*
 
@@ -2382,9 +2396,9 @@ Solicitud de separación de EXPO-A05 con la inicial de S/ 8,000.00 y el bloqueo 
 
 Separación registrada con el código 71B7EBEC: el lote queda bloqueado y el comprador debe adjuntar el comprobante antes de las 23:44 (US-19).
 
-<a id="figura-4-80"></a>
+<a id="figura-4-81"></a>
 
-**Figura 4.80**
+**Figura 4.81**
 
 *Lote separado a la espera del comprobante (US-19)*
 
@@ -2394,9 +2408,9 @@ Separación registrada con el código 71B7EBEC: el lote queda bloqueado y el com
 
 Carga del comprobante de la inicial: monto pagado, código y fecha de operación, y el archivo, que admite JPG, PNG o PDF de hasta 5 MB (US-20).
 
-<a id="figura-4-81"></a>
+<a id="figura-4-82"></a>
 
-**Figura 4.81**
+**Figura 4.82**
 
 *Carga del comprobante de pago (US-20)*
 
@@ -2406,9 +2420,9 @@ Carga del comprobante de la inicial: monto pagado, código y fecha de operación
 
 Tras el envío, la separación pasa a Comprobante en verificación y el comprobante figura En verificación (US-20).
 
-<a id="figura-4-82"></a>
+<a id="figura-4-83"></a>
 
-**Figura 4.82**
+**Figura 4.83**
 
 *Comprobante en verificación (US-20)*
 
@@ -2418,9 +2432,9 @@ Tras el envío, la separación pasa a Comprobante en verificación y el comproba
 
 Cola de verificación del administrador de finanzas con dos comprobantes pendientes: uno sincronizado por un agente de campo, con las condiciones de la negociación, y otro enviado desde el portal web (US-54).
 
-<a id="figura-4-83"></a>
+<a id="figura-4-84"></a>
 
-**Figura 4.83**
+**Figura 4.84**
 
 *Cola de verificación de comprobantes (US-54)*
 
@@ -2430,9 +2444,9 @@ Cola de verificación del administrador de finanzas con dos comprobantes pendien
 
 Comprobante de EXPO-A05 enviado desde el portal web, con los datos del comprador, la operación, la inicial de la separación y las acciones Ver comprobante, Ver documento de identidad, Aprobar y Rechazar (US-54).
 
-<a id="figura-4-84"></a>
+<a id="figura-4-85"></a>
 
-**Figura 4.84**
+**Figura 4.85**
 
 *Comprobante del portal web con los datos del comprador (US-54)*
 
@@ -2442,9 +2456,9 @@ Comprobante de EXPO-A05 enviado desde el portal web, con los datos del comprador
 
 Tras la aprobación, EXPO-A05 entra en Contratos por emitir con su inicial verificada a las 22:51 (US-21).
 
-<a id="figura-4-85"></a>
+<a id="figura-4-86"></a>
 
-**Figura 4.85**
+**Figura 4.86**
 
 *Contratos por emitir (US-21)*
 
@@ -2454,9 +2468,9 @@ Tras la aprobación, EXPO-A05 entra en Contratos por emitir con su inicial verif
 
 El PDF del contrato queda listo para revisarlo con Ver PDF antes de emitirlo (US-21).
 
-<a id="figura-4-86"></a>
+<a id="figura-4-87"></a>
 
-**Figura 4.86**
+**Figura 4.87**
 
 *Contrato generado antes de su emisión (US-21)*
 
@@ -2466,9 +2480,9 @@ El PDF del contrato queda listo para revisarlo con Ver PDF antes de emitirlo (US
 
 Contrato emitido: la cola queda con un contrato por emitir y la aplicación informa que el contrato de EXPO-A05 se enviará a firma electrónica (US-21).
 
-<a id="figura-4-87"></a>
+<a id="figura-4-88"></a>
 
-**Figura 4.87**
+**Figura 4.88**
 
 *Emisión del contrato (US-21)*
 
@@ -2478,9 +2492,9 @@ Contrato emitido: la cola queda con un contrato por emitir y la aplicación info
 
 Vista del comprador: la separación figura como Pago verificado, el comprobante como Aprobado y el contrato como emitido y pendiente de firma electrónica (US-21 y US-25).
 
-<a id="figura-4-88"></a>
+<a id="figura-4-89"></a>
 
-**Figura 4.88**
+**Figura 4.89**
 
 *Pago verificado y contrato emitido (US-21, US-25)*
 
@@ -2490,9 +2504,9 @@ Vista del comprador: la separación figura como Pago verificado, el comprobante 
 
 El contrato preliminar se lee dentro de la aplicación, con las partes, el lote, el precio, la separación, el financiamiento según la cotización N.° 13 y la cláusula de firma electrónica. La casilla de conformidad permanece deshabilitada hasta recorrer el contrato completo (US-21 y US-22).
 
-<a id="figura-4-89"></a>
+<a id="figura-4-90"></a>
 
-**Figura 4.89**
+**Figura 4.90**
 
 *Lectura del contrato dentro de la aplicación (US-21, US-22)*
 
@@ -2502,9 +2516,9 @@ El contrato preliminar se lee dentro de la aplicación, con las partes, el lote,
 
 Conformidad preliminar registrada el 30/11/2026 a las 22:56; la acción Leer y dar conformidad deja de mostrarse (US-22).
 
-<a id="figura-4-90"></a>
+<a id="figura-4-91"></a>
 
-**Figura 4.90**
+**Figura 4.91**
 
 *Conformidad registrada (US-22)*
 
@@ -2514,9 +2528,9 @@ Conformidad preliminar registrada el 30/11/2026 a las 22:56; la acción Leer y d
 
 Mis lotes consolida los dos lotes de la cuenta: S/ 18,000.00 invertidos, S/ 150,907.22 de saldo pendiente y el avance global de pago (US-27).
 
-<a id="figura-4-91"></a>
+<a id="figura-4-92"></a>
 
-**Figura 4.91**
+**Figura 4.92**
 
 *Consolidación de los lotes del comprador (US-27)*
 
@@ -2526,9 +2540,9 @@ Mis lotes consolida los dos lotes de la cuenta: S/ 18,000.00 invertidos, S/ 150,
 
 Estado de cuenta de EXPO-A05, abierto al emitirse el contrato: 0 % pagado, saldo de S/ 94,762.24 y cuotas de S/ 1,579.37 desde el 30/12/2026, cada una con su acción de pago (US-23).
 
-<a id="figura-4-92"></a>
+<a id="figura-4-93"></a>
 
-**Figura 4.92**
+**Figura 4.93**
 
 *Estado de cuenta y cuotas (US-23)*
 
@@ -2538,9 +2552,9 @@ Estado de cuenta de EXPO-A05, abierto al emitirse el contrato: 0 % pagado, saldo
 
 El certificado de no adeudo de EXPO-A05 se rechaza mientras quede saldo e indica el monto exacto que falta pagar (US-26).
 
-<a id="figura-4-93"></a>
+<a id="figura-4-94"></a>
 
-**Figura 4.93**
+**Figura 4.94**
 
 *Certificado de no adeudo con saldo pendiente (US-26)*
 
@@ -2548,7 +2562,7 @@ El certificado de no adeudo de EXPO-A05 se rechaza mientras quede saldo e indica
   <img src="../assets/sprint3/flutter-no-debt-refusal.jpeg" alt="Aviso Te falta pagar S/ 94,762.24, moras incluidas, para obtener el certificado de no adeudo" width="300" style="max-width: 100%; height: auto;" />
 </p>
 
-**Condiciones de ejecución.** Los Web Services corresponden al commit de la rama main desplegada en Render (https://inmonode-backend.onrender.com/api/v1). La aplicación Flutter corresponde a InmoNode-Flutter 0.3.1 (versionCode 4), compilada en modo release desde el commit [05cc0d8](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/05cc0d8), integrado en `main` con los pull requests #11 y #12. La aplicación Android corresponde a InmoNode-Mobile 1.2.0 (versionCode 3), compilada en modo release desde la rama `main` en el commit [ef41327](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/ef41327). Se instaló el 30 de noviembre de 2026 en un HONOR RKY-LX3 con Android 14 y se usó con la cuenta de agente de campo de producción. Las figuras 4.67 a 4.75 se capturaron ese día entre las 22:11 y las 22:17. El voucher es una imagen de prueba marcada «sin validez» y el borrador de la separación se descartó sin sincronizarlo. La aplicación Flutter se instaló el mismo día en ese dispositivo, y las figuras 4.76 a 4.93 se capturaron entre las 22:41 y las 22:57 con la cuenta de comprador de prueba y la cuenta de finanzas de producción. El comprobante de EXPO-A05 también es una imagen de prueba marcada «sin validez»; la separación, el comprobante, el contrato y la conformidad quedaron registrados en producción como datos de prueba, y no se pagó ninguna cuota. Los datos mostrados son datos de prueba.
+**Condiciones de ejecución.** Los Web Services corresponden al commit de la rama main desplegada en Render (https://inmonode-backend.onrender.com/api/v1). La aplicación Flutter corresponde a InmoNode-Flutter 0.3.1 (versionCode 4), compilada en modo release desde el commit [05cc0d8](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/05cc0d8), integrado en `main` con los pull requests #11 y #12. La aplicación Android corresponde a InmoNode-Mobile 1.2.0 (versionCode 3), compilada en modo release desde la rama `main` en el commit [ef41327](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/ef41327). Se instaló el 30 de noviembre de 2026 en un HONOR RKY-LX3 con Android 14 y se usó con la cuenta de agente de campo de producción. Las figuras 4.68 a 4.76 se capturaron ese día entre las 22:11 y las 22:17. El voucher es una imagen de prueba marcada «sin validez» y el borrador de la separación se descartó sin sincronizarlo. La aplicación Flutter se instaló el mismo día en ese dispositivo, y las figuras 4.77 a 4.94 se capturaron entre las 22:41 y las 22:57 con la cuenta de comprador de prueba y la cuenta de finanzas de producción. El comprobante de EXPO-A05 también es una imagen de prueba marcada «sin validez»; la separación, el comprobante, el contrato y la conformidad quedaron registrados en producción como datos de prueba, y no se pagó ninguna cuota. Los datos mostrados son datos de prueba.
 
 
 ##### 4.2.3.7. Services Documentation Evidence for Sprint Review
@@ -2630,11 +2644,11 @@ En el Sprint 3 se distribuyeron con Firebase App Distribution las dos aplicacion
 
 **Contenido de las releases.** Según sus notas, la versión 0.3.0 de InmoNode Portal incorpora, para el comprador, la separación de lotes con sus datos y la foto de su documento, la carga de comprobantes, la lectura y aceptación del contrato, el estado de cuenta, las alertas de cuotas, los recibos validados, el certificado de no adeudo, Mis lotes y el co-propietario; para el back-office, la verificación de comprobantes y los contratos por emitir. La versión 0.3.1 espera por sí sola la confirmación de la pasarela al pagar una cuota y deja de ofrecer un segundo pago; en la web, permite descargar contratos, comprobantes y fotos de documentos. La versión 1.2.1 de InmoNode Campo cambia el ícono de lanzador por uno oscuro, para distinguir la aplicación de campo del portal del comprador, y se instala sobre la 1.2.0 conservando la sesión y los datos sin conexión.
 
-La [Figura 4.94](#figura-4-94) muestra en la consola de Firebase la release 1.2.1 (4) de InmoNode Campo con su grupo de verificadores NovaCorp, y la [Figura 4.95](#figura-4-95) muestra las tres releases de InmoNode Portal. Ambas capturas se tomaron el 1 de diciembre de 2026; el correo de contacto del proyecto aparece difuminado.
+La [Figura 4.95](#figura-4-95) muestra en la consola de Firebase la release 1.2.1 (4) de InmoNode Campo con su grupo de verificadores NovaCorp, y la [Figura 4.96](#figura-4-96) muestra las tres releases de InmoNode Portal. Ambas capturas se tomaron el 1 de diciembre de 2026; el correo de contacto del proyecto aparece difuminado.
 
-<a id="figura-4-94"></a>
+<a id="figura-4-95"></a>
 
-**Figura 4.94**
+**Figura 4.95**
 
 *Release 1.2.1 de la aplicación de campo en Firebase App Distribution*
 
@@ -2642,9 +2656,9 @@ La [Figura 4.94](#figura-4-94) muestra en la consola de Firebase la release 1.2.
   <img src="../assets/sprint3/firebase-campo-release.jpeg" alt="Consola de Firebase App Distribution con la release 1.2.1 (4) de InmoNode Campo del 30 de noviembre de 2026, invitada, aceptada y descargada por el único verificador del grupo NovaCorp" width="1000" style="max-width: 100%; height: auto;" />
 </p>
 
-<a id="figura-4-95"></a>
+<a id="figura-4-96"></a>
 
-**Figura 4.95**
+**Figura 4.96**
 
 *Releases de la aplicación Flutter en Firebase App Distribution*
 
@@ -2707,7 +2721,7 @@ En esta sección se describen las entrevistas de validación desarrolladas con u
 
 #### 4.3.2. Registro de Entrevistas
 
-Para cada entrevista se registran los datos del participante, el enlace a su video individual y la duración de ese video, el tramo que ocupa dentro del video recopilatorio, un cuadro del video y el resumen de sus apreciaciones. El enlace al recopilatorio se encuentra al final de esta sección. Cinco entrevistas aparecen completas en el recopilatorio, por lo que su tramo dura lo mismo que su video individual. De la entrevista 3, en cambio, el recopilatorio incluye un extracto de 02:43, mientras que su video individual dura 04:55. Las figuras 4.96 a 4.101 muestran el cuadro inicial de cada video.
+Para cada entrevista se registran los datos del participante, el enlace a su video individual y la duración de ese video, el tramo que ocupa dentro del video recopilatorio, un cuadro del video y el resumen de sus apreciaciones. El enlace al recopilatorio se encuentra al final de esta sección. Cinco entrevistas aparecen completas en el recopilatorio, por lo que su tramo dura lo mismo que su video individual. De la entrevista 3, en cambio, el recopilatorio incluye un extracto de 02:43, mientras que su video individual dura 04:55. Las figuras 4.97 a 4.102 muestran el cuadro inicial de cada video.
 
 ##### Segmento 1: Agentes Comerciales de Campo
 
@@ -2719,9 +2733,9 @@ Para cada entrevista se registran los datos del participante, el enlace a su vid
   * **Duración del video individual:** 05:08
   * **Tramo en el video recopilatorio:** 00:00:00 a 00:05:08
 
-  <a id="figura-4-96"></a>
+  <a id="figura-4-97"></a>
 
-  **Figura 4.96**
+  **Figura 4.97**
 
   *Cuadro inicial del video de la entrevista 1*
 
@@ -2737,9 +2751,9 @@ Para cada entrevista se registran los datos del participante, el enlace a su vid
   * **Duración del video individual:** 05:41
   * **Tramo en el video recopilatorio:** 00:05:09 a 00:10:50
 
-  <a id="figura-4-97"></a>
+  <a id="figura-4-98"></a>
 
-  **Figura 4.97**
+  **Figura 4.98**
 
   *Cuadro inicial del video de la entrevista 2*
 
@@ -2755,9 +2769,9 @@ Para cada entrevista se registran los datos del participante, el enlace a su vid
   * **Duración del video individual:** 04:55
   * **Tramo en el video recopilatorio:** 00:10:50 a 00:13:33 (extracto de 02:43)
 
-  <a id="figura-4-98"></a>
+  <a id="figura-4-99"></a>
 
-  **Figura 4.98**
+  **Figura 4.99**
 
   *Cuadro inicial del video de la entrevista 3*
 
@@ -2778,9 +2792,9 @@ Las tres participantes de este segmento tienen 19 años, por debajo del rango de
   * **Duración del video individual:** 02:35
   * **Tramo en el video recopilatorio:** 00:13:33 a 00:16:08
 
-  <a id="figura-4-99"></a>
+  <a id="figura-4-100"></a>
 
-  **Figura 4.99**
+  **Figura 4.100**
 
   *Cuadro inicial del video de la entrevista 4*
 
@@ -2797,9 +2811,9 @@ Las tres participantes de este segmento tienen 19 años, por debajo del rango de
   * **Duración del video individual:** 02:06
   * **Tramo en el video recopilatorio:** 00:16:08 a 00:18:14
 
-  <a id="figura-4-100"></a>
+  <a id="figura-4-101"></a>
 
-  **Figura 4.100**
+  **Figura 4.101**
 
   *Cuadro inicial del video de la entrevista 5*
 
@@ -2816,9 +2830,9 @@ Las tres participantes de este segmento tienen 19 años, por debajo del rango de
   * **Duración del video individual:** 02:16
   * **Tramo en el video recopilatorio:** 00:18:15 a 00:20:31
 
-  <a id="figura-4-101"></a>
+  <a id="figura-4-102"></a>
 
-  **Figura 4.101**
+  **Figura 4.102**
 
   *Cuadro inicial del video de la entrevista 6*
 
@@ -2904,9 +2918,9 @@ La [Tabla 4.37](#tabla-4-37) resume los problemas encontrados, su severidad, la 
 * **Sesión de referencia:** Entrevista 4 (Segmento 2).
 * **Problema:** Durante la validación con los usuarios del Segmento 2 (Compradores e Inversionistas), se observó que la cabecera del detalle de proyectos muestra un icono genérico en lugar de fotografías reales o renders atractivos del entorno, reduciendo el impacto visual y la confianza inicial sobre la urbanización.
 
-<a id="figura-4-102"></a>
+<a id="figura-4-103"></a>
 
-**Figura 4.102**
+**Figura 4.103**
 
 *Cabecera del detalle de proyecto con un icono genérico (Problema #1)*
 
@@ -2922,9 +2936,9 @@ La [Tabla 4.37](#tabla-4-37) resume los problemas encontrados, su severidad, la 
 * **Sesión de referencia:** Entrevistas 4 y 6 (Segmento 2).
 * **Problema:** Los usuarios del Segmento 2 indicaron que tras obtener el cálculo exitoso en el simulador de cuotas, la interfaz no ofrece un botón directo de llamada a la acción para iniciar el proceso de separación del lote ni permite descargar el cronograma detallado en formato PDF para conservarlo como respaldo.
 
-<a id="figura-4-103"></a>
+<a id="figura-4-104"></a>
 
-**Figura 4.103**
+**Figura 4.104**
 
 *Cierre del cronograma de la simulación sin acción de reserva ni de descarga (Problema #2)*
 
