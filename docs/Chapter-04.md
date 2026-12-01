@@ -2548,8 +2548,6 @@ El certificado de no adeudo de EXPO-A05 se rechaza mientras quede saldo e indica
   <img src="../assets/sprint3/flutter-no-debt-refusal.jpeg" alt="Aviso Te falta pagar S/ 94,762.24, moras incluidas, para obtener el certificado de no adeudo" width="300" style="max-width: 100%; height: auto;" />
 </p>
 
-**Video de la visualización y navegación del Sprint 3:** [Sprint 3 - YouTube](https://youtube.com) (duración [5:15]). El video muestra, desde el dispositivo físico, y explica la navegación entre las vistas.
-
 **Condiciones de ejecución.** Los Web Services corresponden al commit de la rama main desplegada en Render (https://inmonode-backend.onrender.com/api/v1). La aplicación Flutter corresponde a InmoNode-Flutter 0.3.1 (versionCode 4), compilada en modo release desde el commit [05cc0d8](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/05cc0d8), integrado en `main` con los pull requests #11 y #12. La aplicación Android corresponde a InmoNode-Mobile 1.2.0 (versionCode 3), compilada en modo release desde la rama `main` en el commit [ef41327](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/ef41327). Se instaló el 30 de noviembre de 2026 en un HONOR RKY-LX3 con Android 14 y se usó con la cuenta de agente de campo de producción. Las figuras 4.67 a 4.75 se capturaron ese día entre las 22:11 y las 22:17. El voucher es una imagen de prueba marcada «sin validez» y el borrador de la separación se descartó sin sincronizarlo. La aplicación Flutter se instaló el mismo día en ese dispositivo, y las figuras 4.76 a 4.93 se capturaron entre las 22:41 y las 22:57 con la cuenta de comprador de prueba y la cuenta de finanzas de producción. El comprobante de EXPO-A05 también es una imagen de prueba marcada «sin validez»; la separación, el comprobante, el contrato y la conformidad quedaron registrados en producción como datos de prueba, y no se pagó ninguna cuota. Los datos mostrados son datos de prueba.
 
 
@@ -2613,13 +2611,48 @@ La respuesta 200 lista las reservas de la cuenta autenticada con el estado de ca
 
 ##### 4.2.3.8. Software Deployment Evidence for Sprint Review
 
+En el Sprint 3 se distribuyeron con Firebase App Distribution las dos aplicaciones Android del proyecto Firebase `inmonode`: la aplicación de campo del repositorio InmoNode-Mobile, registrada como «InmoNode Campo (Android)» (`com.novacorp.inmonode_app`), y la aplicación Flutter del comprador y del back-office, registrada como «InmoNode Portal (Flutter)» (`com.novacorp.inmonode`). Las releases se entregaron al grupo de testers NovaCorp, el mismo que recibió la versión 0.2.0 del Sprint 2 ([sección 4.2.2.8](#4228-software-deployment-evidence-for-sprint-review)). El 1 de diciembre de 2026 se consultó en modo de solo lectura la API de Firebase App Distribution del proyecto. La [Tabla 4.41](#tabla-4-41) resume las releases registradas y la evidencia disponible de las demás entregas del Sprint.
+
 **Compilación local de Flutter Web.** Se tiene un [registro local de compilación web de release exitosa](../assets/sprint3/flutter-web-build-summary.txt). El resultado `build/web` es un artefacto local.
+
+<a id="tabla-4-41"></a>
+
+**Tabla 4.41**
+
+*Entregas de despliegue del Sprint 3*
 
 | Entrega | Evidencia disponible |
 |:---|:---|
+| Aplicación de campo Android, T93 | Release `18uvcfage3gio` de InmoNode Campo: versión 1.2.1 (versionCode 4), compilada desde el commit [e40ac57](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/e40ac57) de `main`, que integra los pull requests [#28](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/pull/28), [#29](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/pull/29) y [#30](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/pull/30). Se cargó el 30 de noviembre de 2026 a las 23:35 (GMT-5) para el grupo NovaCorp. |
+| Flutter Android, T96 | Release `5gkmlhdcpcco0` de InmoNode Portal, versión 0.3.0 (build 3), cargada el 28 de noviembre de 2026 a las 18:32 (GMT-5), y release `10mcea6ul3rog`, versión 0.3.1 (build 4), cargada ese día a las 20:16, ambas para el grupo NovaCorp. La revisión incluye la configuración de FlutterFragmentActivity y los temas AppCompat que requiere Stripe. |
 | Flutter Web, T95 | Código de `feature/sprint-3` publicado en GitHub y compilación local exitosa. |
-| Flutter Android, T96 | Configuración de FlutterFragmentActivity y temas AppCompat para Stripe en la revisión de código. |
 | Integraciones, T94 | La interfaz utiliza los datos que devuelve el backend para pagos, firma y almacenamiento. |
+
+**Contenido de las releases.** Según sus notas, la versión 0.3.0 de InmoNode Portal incorpora, para el comprador, la separación de lotes con sus datos y la foto de su documento, la carga de comprobantes, la lectura y aceptación del contrato, el estado de cuenta, las alertas de cuotas, los recibos validados, el certificado de no adeudo, Mis lotes y el co-propietario; para el back-office, la verificación de comprobantes y los contratos por emitir. La versión 0.3.1 espera por sí sola la confirmación de la pasarela al pagar una cuota y deja de ofrecer un segundo pago; en la web, permite descargar contratos, comprobantes y fotos de documentos. La versión 1.2.1 de InmoNode Campo cambia el ícono de lanzador por uno oscuro, para distinguir la aplicación de campo del portal del comprador, y se instala sobre la 1.2.0 conservando la sesión y los datos sin conexión.
+
+La [Figura 4.94](#figura-4-94) muestra en la consola de Firebase la release 1.2.1 (4) de InmoNode Campo con su grupo de verificadores NovaCorp, y la [Figura 4.95](#figura-4-95) muestra las tres releases de InmoNode Portal. Ambas capturas se tomaron el 1 de diciembre de 2026; el correo de contacto del proyecto aparece difuminado.
+
+<a id="figura-4-94"></a>
+
+**Figura 4.94**
+
+*Release 1.2.1 de la aplicación de campo en Firebase App Distribution*
+
+<p align="center">
+  <img src="../assets/sprint3/firebase-campo-release.jpeg" alt="Consola de Firebase App Distribution con la release 1.2.1 (4) de InmoNode Campo del 30 de noviembre de 2026, invitada, aceptada y descargada por el único verificador del grupo NovaCorp" width="1000" style="max-width: 100%; height: auto;" />
+</p>
+
+<a id="figura-4-95"></a>
+
+**Figura 4.95**
+
+*Releases de la aplicación Flutter en Firebase App Distribution*
+
+<p align="center">
+  <img src="../assets/sprint3/firebase-portal-releases.jpeg" alt="Consola de Firebase App Distribution con las releases 0.3.1 (4), 0.3.0 (3) y 0.2.0 (2) de InmoNode Portal y sus contadores de invitación, aceptación y descarga" width="1000" style="max-width: 100%; height: auto;" />
+</p>
+
+**Alcance de la evidencia.** La consulta a la API acredita la publicación de cada release, su versión, su fecha de carga y su grupo de destino. El grupo NovaCorp tiene un verificador registrado y cuatro releases asignadas: la 0.2.0 del Sprint 2 y las tres de este Sprint. Según los contadores de la consola, ese verificador aceptó la invitación de las cuatro releases y descargó la 1.2.1 de InmoNode Campo y la 0.3.1 de InmoNode Portal; la 0.3.0 y la 0.2.0 no registran descargas. La recepción queda acreditada para un solo verificador. La versión 0.3.1 (build 4) de Flutter es la misma que se ejecutó en la [sección 4.2.3.6](#4236-execution-evidence-for-sprint-review). Las capturas de la aplicación de campo de esa sección se tomaron con la versión 1.2.0 (versionCode 3), que no figura en Firebase, porque la 1.2.1 se cargó después. Entre ambas versiones solo cambian el ícono de lanzador y el número de versión: la [comparación de los commits ef41327 y e40ac57](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/compare/ef41327...e40ac57) modifica únicamente los recursos del ícono, agrega un color para su fondo y actualiza `versionCode` y `versionName`. Por eso las pantallas de la sección 4.2.3.6 son las mismas en la versión 1.2.1.
 
 
 ##### 4.2.3.9. Team Collaboration Insights during Sprint
@@ -2674,7 +2707,7 @@ En esta sección se describen las entrevistas de validación desarrolladas con u
 
 #### 4.3.2. Registro de Entrevistas
 
-Para cada entrevista se registran los datos del participante, el enlace a su video individual y la duración de ese video, el tramo que ocupa dentro del video recopilatorio, un cuadro del video y el resumen de sus apreciaciones. El enlace al recopilatorio se encuentra al final de esta sección. Cinco entrevistas aparecen completas en el recopilatorio, por lo que su tramo dura lo mismo que su video individual. De la entrevista 3, en cambio, el recopilatorio incluye un extracto de 02:43, mientras que su video individual dura 04:55. Las figuras 4.94 a 4.99 muestran el cuadro inicial de cada video.
+Para cada entrevista se registran los datos del participante, el enlace a su video individual y la duración de ese video, el tramo que ocupa dentro del video recopilatorio, un cuadro del video y el resumen de sus apreciaciones. El enlace al recopilatorio se encuentra al final de esta sección. Cinco entrevistas aparecen completas en el recopilatorio, por lo que su tramo dura lo mismo que su video individual. De la entrevista 3, en cambio, el recopilatorio incluye un extracto de 02:43, mientras que su video individual dura 04:55. Las figuras 4.96 a 4.101 muestran el cuadro inicial de cada video.
 
 ##### Segmento 1: Agentes Comerciales de Campo
 
@@ -2686,9 +2719,9 @@ Para cada entrevista se registran los datos del participante, el enlace a su vid
   * **Duración del video individual:** 05:08
   * **Tramo en el video recopilatorio:** 00:00:00 a 00:05:08
 
-  <a id="figura-4-94"></a>
+  <a id="figura-4-96"></a>
 
-  **Figura 4.94**
+  **Figura 4.96**
 
   *Cuadro inicial del video de la entrevista 1*
 
@@ -2704,9 +2737,9 @@ Para cada entrevista se registran los datos del participante, el enlace a su vid
   * **Duración del video individual:** 05:41
   * **Tramo en el video recopilatorio:** 00:05:09 a 00:10:50
 
-  <a id="figura-4-95"></a>
+  <a id="figura-4-97"></a>
 
-  **Figura 4.95**
+  **Figura 4.97**
 
   *Cuadro inicial del video de la entrevista 2*
 
@@ -2722,9 +2755,9 @@ Para cada entrevista se registran los datos del participante, el enlace a su vid
   * **Duración del video individual:** 04:55
   * **Tramo en el video recopilatorio:** 00:10:50 a 00:13:33 (extracto de 02:43)
 
-  <a id="figura-4-96"></a>
+  <a id="figura-4-98"></a>
 
-  **Figura 4.96**
+  **Figura 4.98**
 
   *Cuadro inicial del video de la entrevista 3*
 
@@ -2745,9 +2778,9 @@ Las tres participantes de este segmento tienen 19 años, por debajo del rango de
   * **Duración del video individual:** 02:35
   * **Tramo en el video recopilatorio:** 00:13:33 a 00:16:08
 
-  <a id="figura-4-97"></a>
+  <a id="figura-4-99"></a>
 
-  **Figura 4.97**
+  **Figura 4.99**
 
   *Cuadro inicial del video de la entrevista 4*
 
@@ -2764,9 +2797,9 @@ Las tres participantes de este segmento tienen 19 años, por debajo del rango de
   * **Duración del video individual:** 02:06
   * **Tramo en el video recopilatorio:** 00:16:08 a 00:18:14
 
-  <a id="figura-4-98"></a>
+  <a id="figura-4-100"></a>
 
-  **Figura 4.98**
+  **Figura 4.100**
 
   *Cuadro inicial del video de la entrevista 5*
 
@@ -2783,9 +2816,9 @@ Las tres participantes de este segmento tienen 19 años, por debajo del rango de
   * **Duración del video individual:** 02:16
   * **Tramo en el video recopilatorio:** 00:18:15 a 00:20:31
 
-  <a id="figura-4-99"></a>
+  <a id="figura-4-101"></a>
 
-  **Figura 4.99**
+  **Figura 4.101**
 
   *Cuadro inicial del video de la entrevista 6*
 
@@ -2871,9 +2904,9 @@ La [Tabla 4.37](#tabla-4-37) resume los problemas encontrados, su severidad, la 
 * **Sesión de referencia:** Entrevista 4 (Segmento 2).
 * **Problema:** Durante la validación con los usuarios del Segmento 2 (Compradores e Inversionistas), se observó que la cabecera del detalle de proyectos muestra un icono genérico en lugar de fotografías reales o renders atractivos del entorno, reduciendo el impacto visual y la confianza inicial sobre la urbanización.
 
-<a id="figura-4-100"></a>
+<a id="figura-4-102"></a>
 
-**Figura 4.100**
+**Figura 4.102**
 
 *Cabecera del detalle de proyecto con un icono genérico (Problema #1)*
 
@@ -2889,9 +2922,9 @@ La [Tabla 4.37](#tabla-4-37) resume los problemas encontrados, su severidad, la 
 * **Sesión de referencia:** Entrevistas 4 y 6 (Segmento 2).
 * **Problema:** Los usuarios del Segmento 2 indicaron que tras obtener el cálculo exitoso en el simulador de cuotas, la interfaz no ofrece un botón directo de llamada a la acción para iniciar el proceso de separación del lote ni permite descargar el cronograma detallado en formato PDF para conservarlo como respaldo.
 
-<a id="figura-4-101"></a>
+<a id="figura-4-103"></a>
 
-**Figura 4.101**
+**Figura 4.103**
 
 *Cierre del cronograma de la simulación sin acción de reserva ni de descarga (Problema #2)*
 

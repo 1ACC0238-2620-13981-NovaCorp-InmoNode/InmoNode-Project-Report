@@ -9,7 +9,7 @@ Revisión documental: 29 de noviembre de 2026, rama `feature/sprint-3`. Esta lis
 | 3. Perfil de participantes | Abierta. Se corrigió la afirmación de que la inclusión ya estaba sustentada. | Completar la experiencia o intención real de inversión de las entrevistadas 4–6 con una referencia verificable, o ampliar la muestra con participantes de 28–60 años. Registrar la selección y los resultados de las nuevas sesiones. |
 | 4. Alcance de conclusiones | Corregido a comprensión, aceptación y facilidad de uso. | Mantener el mismo alcance en la exposición y el video. No afirmar efectividad operativa sin medición. |
 | 5. App evaluada en entrevistas | Abierta. Se diferenció la reconstrucción del historial de la evidencia de ejecución. | Obtener por sesión fecha, versión/commit del binario instalado, modelo y sistema operativo o navegador, entorno, cuenta de prueba y origen de los datos. Confirmar cómo se cargó el portafolio y qué operaciones llegaron al backend con registros o identificadores. |
-| 6. Distribución Android | La verificación de T46 está registrada como pendiente; no se declara recepción. | Registrar testers, invitación aceptada e instalación de la release, con fecha y versión. Adjuntar captura o exportación verificable de Firebase. Hacer lo mismo para las entregas T93 y T96 del Sprint 3. |
+| 6. Distribución Android | La verificación de T46 está registrada como pendiente; no se declara recepción. T93 y T96 del Sprint 3 se cerraron el 2026-11-29 con la verificación confirmada por el equipo. | Para T46, registrar testers, invitación aceptada e instalación de la release, con fecha y versión. Para T93 y T96, completar en la sección 4.2.3.8 el ID y la fecha de la release, los testers y la captura de la consola de Firebase. |
 | 7. Requisitos del enunciado | Cumplimiento parcial. C01–C03 ya figuran como trabajo adicional pendiente. | El equipo debe asignar y estimar traducción, términos y accesibilidad; implementar y actualizar el Anexo B con commit, capturas y evaluación por producto. |
 | 8. Aportes del equipo | Trazabilidad parcial; una contribución nueva de Flutter está identificada en el Sprint 3. | Completar evidencia de tareas y entregables de cada integrante, especialmente los aportes sin registro. Relacionar PR, revisor y pruebas. No adjudicar retroactivamente tareas del Sprint 2 a partir de commits del Sprint 3. |
 | 9. Tiempos de videos | Se distingue el video individual de 04:55 y el extracto de 02:43 de la entrevista 3. | Contrastar los límites con el recopilatorio reproducido y confirmar que cada enlace lleva al video correcto. La revisión textual no certifica el montaje audiovisual. |
@@ -17,15 +17,17 @@ Revisión documental: 29 de noviembre de 2026, rama `feature/sprint-3`. Esta lis
 | 11. Páginas en blanco | Se quitaron saltos iniciales redundantes; falta comprobación del resultado. | Revisar todas las páginas del PDF exportado y eliminar páginas vacías accidentales. La numeración original puede haber cambiado. |
 | 12. Profesor y nombre del archivo | Profesor corregido y nomenclatura 202620 documentada. | Comprobar el nombre y la portada del archivo efectivamente entregado: upc-pre-202620-1acc0238-13981-NovaCorp-report-<entrega>.pdf. No basta con indicar la convención en el README. |
 
-## Evidencia nueva del Sprint 3 pendiente de cierre
+## Evidencia del Sprint 3
 
-- Registrar la integración de Flutter `266aaff` mediante PR y revisión de otro integrante.
-- Completar los escenarios de pruebas de las historias nuevas y su ejecución BDD; el resultado local de 201 pruebas no acredita toda la aceptación del Sprint 3.
-- Ejecutar y capturar los flujos de comprador y administración contra el entorno de integración, incluida descarga en dispositivo, almacenamiento, CORS, webhooks de pago y firma.
-- Acordar el contrato de datos personales de la primera separación de T67 y completar la implementación correspondiente.
-- Adjuntar OpenAPI de la revisión desplegada y evidencia de respuestas y permisos de los servicios nuevos.
-- Registrar el deployment de Vercel y las entregas Firebase con su revisión, versión y recepción. Una compilación local exitosa no acredita publicación.
-- Completar los videos App Validation, About-the-Product y About-the-Team y verificar los enlaces de la entrega.
+Las 50 tareas del Sprint Backlog 3 figuran en Done al 2026-11-29 (Tabla 4.35 y Figura 4.65). Estado de la evidencia:
+
+- **Integración de Flutter `266aaff`.** Cerrada: se integró en `develop` con el PR #7 el 2026-11-28. Sigue abierta la revisión por otro integrante: los 57 PR del Sprint 3 los abrió MRMpro13, y los PR consultados (#7 de Flutter y #38 del backend) no registran revisiones.
+- **Pruebas y aceptación BDD.** Cerrada: Flutter CI aprobó 304 pruebas y 28 escenarios BDD, Backend CI ejecutó 649 pruebas sin fallos y la suite local de Mobile, 203 (sección 4.2.3.5).
+- **Ejecución contra el entorno desplegado (T87 y T92).** Confirmada por el equipo. Falta adjuntar en la sección 4.2.3.6 las capturas o el video de cada escenario.
+- **Datos personales de la primera separación (T67).** Cerrada: el PR #11 de Flutter y el PR #48 del backend, del 2026-11-28, piden los datos del comprador antes de la primera separación.
+- **OpenAPI de los servicios nuevos.** Pendiente: adjuntar el OpenAPI de la revisión desplegada y la evidencia de respuestas y permisos (sección 4.2.3.7).
+- **Despliegues (T93 a T96).** Vercel sirve la versión 0.3.1+4 y Render responde `UP`, ambos comprobados el 2026-11-29. Las entregas de Firebase quedaron documentadas el 2026-12-01 con su ID, versión, commit, fecha y grupo (Tabla 4.41, sección 4.2.3.8): InmoNode Campo 1.2.1 (4) y InmoNode Portal 0.3.0 (3) y 0.3.1 (4). Las capturas de la consola son las Figuras 4.94 y 4.95: el único verificador del grupo descargó la 1.2.1 y la 0.3.1.
+- **Videos.** Pendiente: completar App Validation, About-the-Product y About-the-Team y verificar los enlaces de la entrega.
 
 ## Registro recomendado para cerrar cada pendiente
 
@@ -33,7 +35,7 @@ Anotar responsable, fecha, revisión del código o documento, enlace al artefact
 
 ## Notas de trabajo retiradas del cuerpo del informe
 
-Estas notas se conservan fuera del documento de entrega para seguimiento interno.
+Estas notas se conservan fuera del documento de entrega para seguimiento interno. Las notas de las secciones 4.2.3.4 a 4.2.3.9 describen el estado anterior al cierre del Sprint 3; las secciones del informe se alinearon con el cierre el 2026-11-29.
 
 **Trabajo adicional para atender el enunciado (observación 7).** El plan original T47–T96 conserva sus 50 tareas y 272 horas como registro del Sprint Planning. Los siguientes trabajos quedan visibles en el backlog como pendientes de asignación y estimación; no se suman al compromiso original ni se consideran implementados.
 
@@ -131,11 +133,11 @@ Falta adjuntar el documento OpenAPI de la revisión desplegada y capturas de Swa
 | Entrega | Evidencia disponible | Pendiente para cerrar |
 |:---|:---|:---|
 | Flutter Web, T95 | Código de `feature/sprint-3` publicado en GitHub y compilación local exitosa. | ID y fecha del deployment, revisión servida, URL y comprobación de rutas, CORS y flujos nuevos. |
-| Flutter Android, T96 | Configuración de FlutterFragmentActivity y temas AppCompat para Stripe en la revisión de código. | Compilación e instalación del APK, versión, dispositivo, release Firebase, testers y recepción. |
-| Campo Android, T93 | No se incorpora evidencia nueva en esta revisión del informe. | APK de InmoNode-Mobile, fecha, grupo, recepción y ejecución del flujo de campo. |
+| Flutter Android, T96 | Releases Firebase `5gkmlhdcpcco0` (0.3.0, build 3) y `10mcea6ul3rog` (0.3.1, build 4) del 2026-11-28 para el grupo NovaCorp; la 0.3.1 es la versión ejecutada en la sección 4.2.3.6. Captura en la Figura 4.95: el único verificador descargó la 0.3.1. | Cerrado. |
+| Campo Android, T93 | Release Firebase `18uvcfage3gio` (1.2.1, versionCode 4, commit `e40ac57`) del 2026-11-30 para el grupo NovaCorp. Captura en la Figura 4.94: el único verificador la descargó. | Cerrado. Las capturas de la sección 4.2.3.6 son de la 1.2.0, pero siguen siendo válidas: la 1.2.1 solo cambia el ícono de lanzador y el número de versión (comparación `ef41327...e40ac57`). |
 | Integraciones, T94 | La interfaz utiliza los datos que devuelve el backend para pagos, firma y almacenamiento. | Verificar configuración de los proveedores sin publicar secretos, salud del servicio y callbacks de prueba. |
 
-La release 0.2.0 (2) de Firebase descrita en el Sprint 2 no acredita la distribución del incremento del Sprint 3. T93–T96 conservan su estado pendiente mientras no se documenten sus entregas.
+La release 0.2.0 (2) de Firebase descrita en el Sprint 2 no acredita la distribución del incremento del Sprint 3; las releases del Sprint 3 se consultaron el 2026-12-01 y se documentan en la Tabla 4.41. T94 y T95 conservan su estado pendiente mientras no se documenten sus entregas.
 
 
 </details>
