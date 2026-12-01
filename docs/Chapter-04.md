@@ -2193,13 +2193,13 @@ La [Tabla 4.40](#tabla-4-40) relaciona las tareas de testing con las evidencias 
 | InmoNode-Flutter | T89 | Unit / Widget | ViewModels y casos de uso del autoservicio web del comprador. | 304 pruebas aprobadas. |
 | InmoNode-Flutter | T90 | Acceptance (BDD) | Escenarios de separación, comprobantes, contratos y estado de cuenta. | Etapa BDD satisfactoria; cantidad de casos no visible. |
 | InmoNode-Backend | T91 | Integration | Webhooks de pago, callbacks de firma electrónica y aprobación y rechazo de comprobantes. | 649 pruebas, 0 fallos, 0 errores y 4 omitidas en la suite completa. |
-| InmoNode-Mobile / InmoNode-Flutter / InmoNode-Backend | T92 | End-to-End | Recorrido completo de separación, sincronización, verificación, contrato, conformidad y pago de una cuota. | No se incluye evidencia de ejecución en las capturas. |
+| InmoNode-Mobile / InmoNode-Flutter / InmoNode-Backend | T92 | End-to-End | Recorrido completo de separación, sincronización, verificación, contrato, conformidad y pago de una cuota. | Recorrido web ejecutado con Flutter 0.3.1 en el HONOR RKY-LX3 contra Render: separación, comprobante, verificación, emisión del contrato, conformidad y estado de cuenta (sección 4.2.3.6, Figuras 4.76 a 4.93). No incluye la sincronización de campo ni el pago de una cuota. |
 
 Los resultados obtenidos demuestran que las suites de Flutter y Backend finalizaron correctamente en las ejecuciones mostradas. En Flutter se aprobaron las 304 pruebas unitarias y de widgets, mientras que en el backend se obtuvo una compilación exitosa con 649 pruebas registradas, sin fallos ni errores y con cuatro omitidas. Las evidencias de las Figuras 4.65 y 4.66 respaldan los resultados de integración continua del Sprint 3.
 
 ##### 4.2.3.6. Execution Evidence for Sprint Review
 
-En el Sprint 3 se completaron las funcionalidades del Product Backlog de InmoNode. En la aplicación Android de campo (InmoNode-Mobile 1.2.0), ejecutada en un dispositivo físico HONOR RKY-LX3 con Android 14, se recorrió el flujo del agente comercial: descarga del portafolio, consulta del plano catastral con los lotes coloreados según su estado, separación de un lote sin conexión con condiciones de negociación, extracción de los datos del voucher con ML Kit Text Recognition (feature de aprendizaje autónomo, US-09) y su revisión, captura opcional del documento de identidad, vista previa del contrato preliminar y cola de sincronización. La sincronización con los Web Services desplegados en Render y el aviso de conflicto cuando otro comprador toma el lote se validaron antes en el mismo dispositivo (tareas T50, T59 y T60). En la aplicación Flutter, para Android y Web, se implementó el autoservicio del comprador e inversionista: separación del lote desde la simulación de financiamiento, carga del comprobante de pago, revisión y conformidad del contrato, y consulta del estado de cuenta, además de la cola de verificación de comprobantes del back-office.
+En el Sprint 3 se completaron las funcionalidades del Product Backlog de InmoNode. En la aplicación Android de campo (InmoNode-Mobile 1.2.0), ejecutada en un dispositivo físico HONOR RKY-LX3 con Android 14, se recorrió el flujo del agente comercial: descarga del portafolio, consulta del plano catastral con los lotes coloreados según su estado, separación de un lote sin conexión con condiciones de negociación, extracción de los datos del voucher con ML Kit Text Recognition (feature de aprendizaje autónomo, US-09) y su revisión, captura opcional del documento de identidad, vista previa del contrato preliminar y cola de sincronización. La sincronización con los Web Services desplegados en Render y el aviso de conflicto cuando otro comprador toma el lote se validaron antes en el mismo dispositivo (tareas T50, T59 y T60). La aplicación Flutter (InmoNode-Flutter 0.3.1), que implementa para Android y Web el autoservicio del comprador e inversionista y el back-office financiero, se ejecutó en el mismo dispositivo contra los Web Services desplegados en Render y siguió el recorrido del objetivo del Sprint: el comprador explora el proyecto, simula el financiamiento, descarga el cronograma en PDF, separa el lote EXPO-A05 y adjunta el comprobante de la inicial; el administrador de finanzas aprueba el comprobante y emite el contrato; y el comprador lee el contrato, registra su conformidad y consulta su estado de cuenta.
 
 
 | Producto | Flujo ejecutado | Historias | Resultado |
@@ -2212,10 +2212,13 @@ En el Sprint 3 se completaron las funcionalidades del Product Backlog de InmoNod
 | Android (dispositivo físico) | Vista previa del contrato preliminar | US-13, US-58 | El contrato se genera sin conexión con el precio de lista, el descuento, el precio final, el bono, las observaciones y el monto de separación (Figura 4.74). |
 | Android (dispositivo físico) | Cola de sincronización | US-11 | Sin conexión, la separación queda como borrador, su voucher figura pendiente de sincronizar y Sincronizar ahora queda deshabilitado (Figura 4.75). El borrador se descartó sin enviarlo para no crear datos en producción. El envío al recuperar la conexión se validó en el mismo dispositivo el 18 y el 19 de noviembre de 2026 (T50 y T59). |
 | Android (dispositivo físico) | Conflicto de disponibilidad | US-12 | Se validó en el mismo dispositivo el 19 de noviembre de 2026 (T60): la aplicación informa el lote perdido y permite reasignar la separación. No se volvió a capturar porque exige que otro comprador tome el lote en producción. |
-| Flutter (comprador) | Separación del lote desde el simulador y carga del comprobante | US-16, US-18, US-19 | La reserva queda registrada y el estado se consulta desde la cuenta. |
-| Flutter (comprador) | Revisión del contrato y conformidad | US-21, US-22 | La conformidad queda registrada. |
-| Flutter (comprador) | Estado de cuenta y cronograma de cuotas | US-23 | Se muestran saldo y cuotas. |
-| Flutter (back-office) | Aprobación o rechazo de comprobantes | US-54 | La decisión se refleja en el estado de la reserva. |
+| Flutter en Android, comprador | Galería del proyecto y filtro de lotes | US-57, US-16 | La cabecera de DEMO Expo – Jardines de Lurin muestra la galería de 2 imágenes del proyecto en lugar del icono genérico. Con el filtro Estado: Disponible, la lista deja EXPO-A04 y EXPO-A05 y el plano marca los demás lotes como fuera del filtro (Figuras 4.76 y 4.77). |
+| Flutter en Android, comprador | Simulación, cronograma en PDF y separación del lote | US-17, US-18, US-19 | Con una cuota inicial de S/ 8,000.00 y 60 meses, la cuota mensual de EXPO-A05 es de S/ 1,579.37. Separar lote y Descargar cronograma en PDF aparecen antes del cronograma, y el PDF se guarda en el dispositivo. La solicitud reutiliza los datos del comprador registrados en su separación anterior y el lote queda bloqueado una hora con el código 71B7EBEC (Figuras 4.78 a 4.80). |
+| Flutter en Android, comprador | Carga del comprobante de la inicial | US-20 | Se registran el monto de S/ 8,000.00, el código y la fecha de operación y una imagen PNG; la separación pasa a Comprobante en verificación (Figuras 4.81 y 4.82). |
+| Flutter en Android, finanzas | Verificación del comprobante | US-54 | La cola muestra el comprobante sincronizado por un agente de campo y el enviado desde el portal web, este último con los datos del comprador. Se aprueba el de EXPO-A05 y la cola queda con 1 pendiente (Figuras 4.83 y 4.84). |
+| Flutter en Android, finanzas | Generación y emisión del contrato | US-21 | EXPO-A05 entra en Contratos por emitir con su inicial verificada. Se genera el PDF (4 KB), se revisa y se emite; la aplicación confirma que el contrato se enviará a firma electrónica (Figuras 4.85 a 4.87). |
+| Flutter en Android, comprador | Lectura del contrato y conformidad | US-21, US-22, US-25 | La separación figura como Pago verificado, con el comprobante Aprobado y el contrato emitido. El contrato se lee dentro de la aplicación y la casilla de conformidad se habilita al llegar al final; la conformidad queda registrada a las 22:56 (Figuras 4.88 a 4.90). |
+| Flutter en Android, comprador | Estado de cuenta, consolidación de lotes y certificado de no adeudo | US-23, US-26, US-27 | Mis lotes consolida los 2 lotes de la cuenta (S/ 18,000.00 invertidos y S/ 150,907.22 de saldo). El estado de cuenta de EXPO-A05 muestra 0 % pagado, un saldo de S/ 94,762.24 y 60 cuotas de S/ 1,579.37 desde el 30/12/2026. El certificado de no adeudo se rechaza e indica el monto que falta pagar (Figuras 4.91 a 4.93). |
 
 Las figuras 4.67 a 4.75 muestran la aplicación Android de campo en el orden del flujo del agente: preparación de la jornada, consulta del plano, separación sin conexión, revisión del voucher, contrato preliminar y cola de sincronización.
 
@@ -2327,9 +2330,227 @@ Recorte de la pestaña Sincronizar: la separación de EXPO-A04 queda como borrad
   <img src="../assets/sprint3/android-sync-queue.jpeg" alt="Separación en borrador con voucher pendiente de sincronizar y botón Sincronizar ahora deshabilitado" width="300" style="max-width: 100%; height: auto;" />
 </p>
 
+Las figuras 4.76 a 4.93 muestran la aplicación Flutter en el mismo dispositivo, en el orden del recorrido: exploración y simulación, separación y comprobante del comprador, verificación y emisión del contrato en el back-office financiero, y conformidad y estado de cuenta del comprador.
+
+Cabecera del detalle de DEMO Expo – Jardines de Lurin con la galería de imágenes del proyecto (1 de 2), sus condiciones de financiamiento y su disponibilidad (US-57).
+
+<a id="figura-4-76"></a>
+
+**Figura 4.76**
+
+*Galería de imágenes del proyecto (US-57)*
+
+<p align="center">
+  <img src="../assets/sprint3/flutter-project-gallery.jpeg" alt="Detalle del proyecto DEMO Expo con la primera de dos imágenes de la galería en la cabecera" width="300" style="max-width: 100%; height: auto;" />
+</p>
+
+Filtro de lotes por estado: con Disponible, la lista muestra EXPO-A04 y EXPO-A05 y el plano pinta en blanco los lotes que quedan fuera del filtro (US-16).
+
+<a id="figura-4-77"></a>
+
+**Figura 4.77**
+
+*Filtro de lotes del proyecto (US-16)*
+
+<p align="center">
+  <img src="../assets/sprint3/flutter-lot-filter.jpeg" alt="Filtro Estado Disponible con EXPO-A04 y EXPO-A05 en la lista y tres lotes fuera del filtro en el plano" width="300" style="max-width: 100%; height: auto;" />
+</p>
+
+Resultado de la simulación de EXPO-A05, con una cuota mensual de S/ 1,579.37. Las acciones Separar lote y Descargar cronograma en PDF aparecen antes del cronograma; al descargarlo, la aplicación confirma que guardó el PDF en el dispositivo (US-17, US-18 y US-19).
+
+<a id="figura-4-78"></a>
+
+**Figura 4.78**
+
+*Acciones de la simulación y cronograma guardado en PDF (US-18, US-19)*
+
+<p align="center">
+  <img src="../assets/sprint3/flutter-schedule-pdf.jpeg" alt="Resultado de la simulación con los botones Separar lote y Descargar cronograma en PDF y el aviso Cronograma guardado en PDF" width="300" style="max-width: 100%; height: auto;" />
+</p>
+
+Solicitud de separación de EXPO-A05 con la inicial de S/ 8,000.00 y el bloqueo de una hora. La aplicación precarga los datos del comprador y la foto de su documento, registrados en su separación anterior (US-19).
+
+<a id="figura-4-79"></a>
+
+**Figura 4.79**
+
+*Solicitud de separación con los datos del comprador (US-19)*
+
+<p align="center">
+  <img src="../assets/sprint3/flutter-separation-request.jpeg" alt="Pantalla Separar lote EXPO-A05 con RUC, razón social, teléfono y foto del documento ya registrados" width="300" style="max-width: 100%; height: auto;" />
+</p>
+
+Separación registrada con el código 71B7EBEC: el lote queda bloqueado y el comprador debe adjuntar el comprobante antes de las 23:44 (US-19).
+
+<a id="figura-4-80"></a>
+
+**Figura 4.80**
+
+*Lote separado a la espera del comprobante (US-19)*
+
+<p align="center">
+  <img src="../assets/sprint3/flutter-separation-blocked.jpeg" alt="Mi separación con el estado Lote separado adjunta tu comprobante y el plazo de una hora" width="300" style="max-width: 100%; height: auto;" />
+</p>
+
+Carga del comprobante de la inicial: monto pagado, código y fecha de operación, y el archivo, que admite JPG, PNG o PDF de hasta 5 MB (US-20).
+
+<a id="figura-4-81"></a>
+
+**Figura 4.81**
+
+*Carga del comprobante de pago (US-20)*
+
+<p align="center">
+  <img src="../assets/sprint3/flutter-voucher-form.jpeg" alt="Formulario Adjuntar comprobante con S/ 8,000.00, el código de operación, la fecha y el archivo voucher-prueba.png" width="300" style="max-width: 100%; height: auto;" />
+</p>
+
+Tras el envío, la separación pasa a Comprobante en verificación y el comprobante figura En verificación (US-20).
+
+<a id="figura-4-82"></a>
+
+**Figura 4.82**
+
+*Comprobante en verificación (US-20)*
+
+<p align="center">
+  <img src="../assets/sprint3/flutter-voucher-in-verification.jpeg" alt="Mi separación con el comprobante de S/ 8,000.00 en verificación y el aviso Comprobante enviado a verificación" width="300" style="max-width: 100%; height: auto;" />
+</p>
+
+Cola de verificación del administrador de finanzas con dos comprobantes pendientes: uno sincronizado por un agente de campo, con las condiciones de la negociación, y otro enviado desde el portal web (US-54).
+
+<a id="figura-4-83"></a>
+
+**Figura 4.83**
+
+*Cola de verificación de comprobantes (US-54)*
+
+<p align="center">
+  <img src="../assets/sprint3/flutter-verification-queue.jpeg" alt="Verificación de comprobantes con dos pendientes, el primero de EXPO-A03 registrado por un agente de campo" width="300" style="max-width: 100%; height: auto;" />
+</p>
+
+Comprobante de EXPO-A05 enviado desde el portal web, con los datos del comprador, la operación, la inicial de la separación y las acciones Ver comprobante, Ver documento de identidad, Aprobar y Rechazar (US-54).
+
+<a id="figura-4-84"></a>
+
+**Figura 4.84**
+
+*Comprobante del portal web con los datos del comprador (US-54)*
+
+<p align="center">
+  <img src="../assets/sprint3/flutter-verification-web-voucher.jpeg" alt="Tarjeta del comprobante de EXPO-A05 con comprador, RUC, teléfono, operación y botones Aprobar y Rechazar" width="300" style="max-width: 100%; height: auto;" />
+</p>
+
+Tras la aprobación, EXPO-A05 entra en Contratos por emitir con su inicial verificada a las 22:51 (US-21).
+
+<a id="figura-4-85"></a>
+
+**Figura 4.85**
+
+*Contratos por emitir (US-21)*
+
+<p align="center">
+  <img src="../assets/sprint3/flutter-contracts-queue.jpeg" alt="Contratos por emitir con EXPO-A02 y EXPO-A05 y el botón Generar contrato" width="300" style="max-width: 100%; height: auto;" />
+</p>
+
+El PDF del contrato queda listo para revisarlo con Ver PDF antes de emitirlo (US-21).
+
+<a id="figura-4-86"></a>
+
+**Figura 4.86**
+
+*Contrato generado antes de su emisión (US-21)*
+
+<p align="center">
+  <img src="../assets/sprint3/flutter-contract-pdf-ready.jpeg" alt="Tarjeta de EXPO-A05 con el PDF listo de 4 KB y los botones Ver PDF, Emitir contrato y Generar de nuevo" width="300" style="max-width: 100%; height: auto;" />
+</p>
+
+Contrato emitido: la cola queda con un contrato por emitir y la aplicación informa que el contrato de EXPO-A05 se enviará a firma electrónica (US-21).
+
+<a id="figura-4-87"></a>
+
+**Figura 4.87**
+
+*Emisión del contrato (US-21)*
+
+<p align="center">
+  <img src="../assets/sprint3/flutter-contract-issued.jpeg" alt="Contratos por emitir con un pendiente y el aviso Contrato del lote EXPO-A05 emitido" width="300" style="max-width: 100%; height: auto;" />
+</p>
+
+Vista del comprador: la separación figura como Pago verificado, el comprobante como Aprobado y el contrato como emitido y pendiente de firma electrónica (US-21 y US-25).
+
+<a id="figura-4-88"></a>
+
+**Figura 4.88**
+
+*Pago verificado y contrato emitido (US-21, US-25)*
+
+<p align="center">
+  <img src="../assets/sprint3/flutter-reservation-verified.jpeg" alt="Mi separación con Pago verificado, el comprobante Aprobado y el contrato emitido el 30/11/2026 a las 22:53" width="300" style="max-width: 100%; height: auto;" />
+</p>
+
+El contrato preliminar se lee dentro de la aplicación, con las partes, el lote, el precio, la separación, el financiamiento según la cotización N.° 13 y la cláusula de firma electrónica. La casilla de conformidad permanece deshabilitada hasta recorrer el contrato completo (US-21 y US-22).
+
+<a id="figura-4-89"></a>
+
+**Figura 4.89**
+
+*Lectura del contrato dentro de la aplicación (US-21, US-22)*
+
+<p align="center">
+  <img src="../assets/sprint3/flutter-contract-reading.jpeg" alt="Contrato preliminar de compraventa de EXPO-A05 con la casilla de conformidad deshabilitada" width="300" style="max-width: 100%; height: auto;" />
+</p>
+
+Conformidad preliminar registrada el 30/11/2026 a las 22:56; la acción Leer y dar conformidad deja de mostrarse (US-22).
+
+<a id="figura-4-90"></a>
+
+**Figura 4.90**
+
+*Conformidad registrada (US-22)*
+
+<p align="center">
+  <img src="../assets/sprint3/flutter-contract-acknowledged.jpeg" alt="Mi separación con la conformidad registrada el 30/11/2026 a las 22:56" width="300" style="max-width: 100%; height: auto;" />
+</p>
+
+Mis lotes consolida los dos lotes de la cuenta: S/ 18,000.00 invertidos, S/ 150,907.22 de saldo pendiente y el avance global de pago (US-27).
+
+<a id="figura-4-91"></a>
+
+**Figura 4.91**
+
+*Consolidación de los lotes del comprador (US-27)*
+
+<p align="center">
+  <img src="../assets/sprint3/flutter-my-lots.jpeg" alt="Mis lotes con el anillo de avance de 10.7 por ciento y los totales de los 2 lotes" width="300" style="max-width: 100%; height: auto;" />
+</p>
+
+Estado de cuenta de EXPO-A05, abierto al emitirse el contrato: 0 % pagado, saldo de S/ 94,762.24 y cuotas de S/ 1,579.37 desde el 30/12/2026, cada una con su acción de pago (US-23).
+
+<a id="figura-4-92"></a>
+
+**Figura 4.92**
+
+*Estado de cuenta y cuotas (US-23)*
+
+<p align="center">
+  <img src="../assets/sprint3/flutter-account-statement.jpeg" alt="Estado de cuenta con 0 por ciento pagado, saldo de S/ 94,762.24 y las primeras cuatro cuotas pendientes" width="300" style="max-width: 100%; height: auto;" />
+</p>
+
+El certificado de no adeudo de EXPO-A05 se rechaza mientras quede saldo e indica el monto exacto que falta pagar (US-26).
+
+<a id="figura-4-93"></a>
+
+**Figura 4.93**
+
+*Certificado de no adeudo con saldo pendiente (US-26)*
+
+<p align="center">
+  <img src="../assets/sprint3/flutter-no-debt-refusal.jpeg" alt="Aviso Te falta pagar S/ 94,762.24, moras incluidas, para obtener el certificado de no adeudo" width="300" style="max-width: 100%; height: auto;" />
+</p>
+
 **Video de la visualización y navegación del Sprint 3:** [Sprint 3 - YouTube](https://youtube.com) (duración [5:15]). El video muestra, desde el dispositivo físico, y explica la navegación entre las vistas.
 
-**Condiciones de ejecución.** Los Web Services corresponden al commit de la rama main desplegada en Render (https://inmonode-backend.onrender.com/api/v1). La aplicación Flutter corresponde a la revisión de la rama feature/sprint-3 de InmoNode-Flutter. La aplicación Android corresponde a InmoNode-Mobile 1.2.0 (versionCode 3), compilada en modo release desde la rama `main` en el commit [ef41327](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/ef41327). Se instaló el 30 de noviembre de 2026 en un HONOR RKY-LX3 con Android 14 y se usó con la cuenta de agente de campo de producción. Las figuras 4.67 a 4.75 se capturaron ese día entre las 22:11 y las 22:17. El voucher es una imagen de prueba marcada «sin validez» y el borrador de la separación se descartó sin sincronizarlo. Los datos mostrados son datos de prueba.
+**Condiciones de ejecución.** Los Web Services corresponden al commit de la rama main desplegada en Render (https://inmonode-backend.onrender.com/api/v1). La aplicación Flutter corresponde a InmoNode-Flutter 0.3.1 (versionCode 4), compilada en modo release desde el commit [05cc0d8](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/05cc0d8), integrado en `main` con los pull requests #11 y #12. La aplicación Android corresponde a InmoNode-Mobile 1.2.0 (versionCode 3), compilada en modo release desde la rama `main` en el commit [ef41327](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/ef41327). Se instaló el 30 de noviembre de 2026 en un HONOR RKY-LX3 con Android 14 y se usó con la cuenta de agente de campo de producción. Las figuras 4.67 a 4.75 se capturaron ese día entre las 22:11 y las 22:17. El voucher es una imagen de prueba marcada «sin validez» y el borrador de la separación se descartó sin sincronizarlo. La aplicación Flutter se instaló el mismo día en ese dispositivo, y las figuras 4.76 a 4.93 se capturaron entre las 22:41 y las 22:57 con la cuenta de comprador de prueba y la cuenta de finanzas de producción. El comprobante de EXPO-A05 también es una imagen de prueba marcada «sin validez»; la separación, el comprobante, el contrato y la conformidad quedaron registrados en producción como datos de prueba, y no se pagó ninguna cuota. Los datos mostrados son datos de prueba.
 
 
 ##### 4.2.3.7. Services Documentation Evidence for Sprint Review
