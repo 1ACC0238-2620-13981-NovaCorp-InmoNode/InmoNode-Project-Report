@@ -92,6 +92,7 @@ El video About-the-Team resume el proceso de trabajo de NovaCorp a lo largo del 
 </p>
 
 - **Enlace OneDrive:** [upc-pre-202602-1acc0238-13981-NovaCorp- about-the-team-TB2.mp4](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231e515_upc_edu_pe/IQDU-NJOjfwFQIEF_Q6kYy5tAZAlgsu5gRXzUEolfklrr4k?e=kYeViC)
+- **Enlace YouTube:** [https://youtu.be/PrGwxDg-5yI](https://youtu.be/PrGwxDg-5yI)
 - **Duración:** 09:04
 
 <div style="break-before: page; page-break-before: always;"></div>
