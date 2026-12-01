@@ -2188,7 +2188,7 @@ La [Tabla 4.40](#tabla-4-40) relaciona las tareas de testing con las evidencias 
 
 | Repository | Work Item | Type | Behavior Covered | Result |
 |:---|:---|:---|:---|:---|
-| InmoNode-Mobile | T87 | Physical Device Testing | Validación del flujo de campo, conectividad, separación y sincronización en Android. | No se incluye evidencia de ejecución en las capturas. |
+| InmoNode-Mobile | T87 | Physical Device Testing | Validación del flujo de campo, conectividad, separación y sincronización en Android. | Ejecución de la versión 1.2.0 en un HONOR RKY-LX3 con Android 14 (sección 4.2.3.6, Figuras 4.67 a 4.75). En esa ejecución no se envió la separación a producción. |
 | InmoNode-Mobile | T88 | Unit / Instrumented | Pruebas de separación, sincronización, conflictos y migraciones de Room. | No se incluye evidencia de ejecución en las capturas. |
 | InmoNode-Flutter | T89 | Unit / Widget | ViewModels y casos de uso del autoservicio web del comprador. | 304 pruebas aprobadas. |
 | InmoNode-Flutter | T90 | Acceptance (BDD) | Escenarios de separación, comprobantes, contratos y estado de cuenta. | Etapa BDD satisfactoria; cantidad de casos no visible. |
@@ -2199,24 +2199,137 @@ Los resultados obtenidos demuestran que las suites de Flutter y Backend finaliza
 
 ##### 4.2.3.6. Execution Evidence for Sprint Review
 
-En el Sprint 3 se completaron las funcionalidades del Product Backlog de InmoNode. En la aplicación Android se ejecutó, en un dispositivo físico Samsung Galaxy A54 con Android 14 y el APK versión 0.3.0, el flujo de campo del agente comercial: consulta del plano catastral con los lotes coloreados según su estado, separación de un lote sin conexión, captura y compresión del voucher de pago, extracción de sus datos con ML Kit Text Recognition (feature de aprendizaje autónomo, US-09), corrección manual de los datos extraídos, sincronización con los Web Services desplegados en Render al recuperar la conexión y aviso de conflicto cuando el lote ya fue tomado por otro comprador. En la aplicación Flutter, para Android y Web, se implementó el autoservicio del comprador e inversionista: separación del lote desde la simulación de financiamiento, carga del comprobante de pago, revisión y conformidad del contrato, y consulta del estado de cuenta, además de la cola de verificación de comprobantes del back-office.
+En el Sprint 3 se completaron las funcionalidades del Product Backlog de InmoNode. En la aplicación Android de campo (InmoNode-Mobile 1.2.0), ejecutada en un dispositivo físico HONOR RKY-LX3 con Android 14, se recorrió el flujo del agente comercial: descarga del portafolio, consulta del plano catastral con los lotes coloreados según su estado, separación de un lote sin conexión con condiciones de negociación, extracción de los datos del voucher con ML Kit Text Recognition (feature de aprendizaje autónomo, US-09) y su revisión, captura opcional del documento de identidad, vista previa del contrato preliminar y cola de sincronización. La sincronización con los Web Services desplegados en Render y el aviso de conflicto cuando otro comprador toma el lote se validaron antes en el mismo dispositivo (tareas T50, T59 y T60). En la aplicación Flutter, para Android y Web, se implementó el autoservicio del comprador e inversionista: separación del lote desde la simulación de financiamiento, carga del comprobante de pago, revisión y conformidad del contrato, y consulta del estado de cuenta, además de la cola de verificación de comprobantes del back-office.
 
 
 | Producto | Flujo ejecutado | Historias | Resultado |
 |---|---|---|---|
-| Android (dispositivo físico) | Consulta del plano catastral con estados por color | US-05 | El plano muestra los lotes del catálogo descargado. |
-| Android (dispositivo físico) | Separación de un lote sin conexión | US-08, US-11 | La reserva queda en el dispositivo y pendiente de sincronizar. |
-| Android (dispositivo físico) | Captura del voucher y extracción de datos con ML Kit | US-09, US-10 | Los datos se extraen en el dispositivo y el agente puede corregirlos. |
-| Android (dispositivo físico) | Sincronización con los Web Services | US-11 | Al volver la conexión, la reserva pasa a sincronizada. |
-| Android (dispositivo físico) | Conflicto de disponibilidad y vista previa del contrato | US-12, US-13 | Se informa que el lote ya no está disponible. Se muestra el contrato preliminar. |
+| Android (dispositivo físico) | Descarga del portafolio para trabajar sin conexión | US-02 | Se descargan 2 proyectos y 6 lotes con sus estados (Figura 4.67). |
+| Android (dispositivo físico) | Consulta del plano catastral con estados por color | US-03, US-05 | El plano de DEMO Expo – Jardines de Lurin muestra EXPO-A01 a EXPO-A03 como separados y EXPO-A04 y EXPO-A05 como disponibles. Sin conexión, el detalle del lote se consulta con los datos guardados en el dispositivo (Figuras 4.68 y 4.69). |
+| Android (dispositivo físico) | Separación de un lote sin conexión con condiciones de negociación | US-06, US-58 | Con el modo avión activo se registra la separación de EXPO-A04 con un monto inicial de S/ 500.00 y un descuento autorizado de S/ 2,000.00 (precio final de S/ 73,000.00), además de un bono y observaciones (Figuras 4.70 y 4.71). |
+| Android (dispositivo físico) | Extracción y revisión de los datos del voucher con ML Kit | US-09, US-10 | Sin conexión, ML Kit extrae del voucher de prueba el monto, la moneda, la fecha y el código de operación con una confianza de 84 %. Los campos quedan editables para que el agente los corrija (Figura 4.72). |
+| Android (dispositivo físico) | Captura opcional del documento de identidad | US-59 | El paso 4 del asistente permite fotografiar el documento del comprador u omitirlo (Figura 4.73). |
+| Android (dispositivo físico) | Vista previa del contrato preliminar | US-13, US-58 | El contrato se genera sin conexión con el precio de lista, el descuento, el precio final, el bono, las observaciones y el monto de separación (Figura 4.74). |
+| Android (dispositivo físico) | Cola de sincronización | US-11 | Sin conexión, la separación queda como borrador, su voucher figura pendiente de sincronizar y Sincronizar ahora queda deshabilitado (Figura 4.75). El borrador se descartó sin enviarlo para no crear datos en producción. El envío al recuperar la conexión se validó en el mismo dispositivo el 18 y el 19 de noviembre de 2026 (T50 y T59). |
+| Android (dispositivo físico) | Conflicto de disponibilidad | US-12 | Se validó en el mismo dispositivo el 19 de noviembre de 2026 (T60): la aplicación informa el lote perdido y permite reasignar la separación. No se volvió a capturar porque exige que otro comprador tome el lote en producción. |
 | Flutter (comprador) | Separación del lote desde el simulador y carga del comprobante | US-16, US-18, US-19 | La reserva queda registrada y el estado se consulta desde la cuenta. |
 | Flutter (comprador) | Revisión del contrato y conformidad | US-21, US-22 | La conformidad queda registrada. |
 | Flutter (comprador) | Estado de cuenta y cronograma de cuotas | US-23 | Se muestran saldo y cuotas. |
 | Flutter (back-office) | Aprobación o rechazo de comprobantes | US-54 | La decisión se refleja en el estado de la reserva. |
 
+Las figuras 4.67 a 4.75 muestran la aplicación Android de campo en el orden del flujo del agente: preparación de la jornada, consulta del plano, separación sin conexión, revisión del voucher, contrato preliminar y cola de sincronización.
+
+Preparación de la jornada: la aplicación descarga el portafolio asignado al agente para trabajar sin conexión (US-02).
+
+<a id="figura-4-67"></a>
+
+**Figura 4.67**
+
+*Descarga del portafolio (US-02)*
+
+<p align="center">
+  <img src="../assets/sprint3/android-portfolio.jpeg" alt="Pantalla Preparando jornada con 2 proyectos asignados y 6 lotes descargados" width="300" style="max-width: 100%; height: auto;" />
+</p>
+
+Plano del proyecto DEMO Expo – Jardines de Lurin con los lotes coloreados según su estado y la leyenda Disponible, Separado y Vendido (US-05).
+
+<a id="figura-4-68"></a>
+
+**Figura 4.68**
+
+*Plano catastral con estados por color (US-05)*
+
+<p align="center">
+  <img src="../assets/sprint3/android-map.jpeg" alt="Mapa catastral con tres lotes separados en amarillo y dos disponibles en verde" width="300" style="max-width: 100%; height: auto;" />
+</p>
+
+Con el modo avión activo, el banner «Modo sin conexión · Guardando en el dispositivo» indica que la aplicación trabaja con los datos locales. El detalle de EXPO-A04 muestra su área, sus medidas, su precio y las acciones Simular financiamiento y Separar lote (US-03 y US-05).
+
+<a id="figura-4-69"></a>
+
+**Figura 4.69**
+
+*Detalle del lote sin conexión (US-03, US-05)*
+
+<p align="center">
+  <img src="../assets/sprint3/android-lot-offline.jpeg" alt="Detalle del lote EXPO-A04 disponible con el banner de modo sin conexión" width="300" style="max-width: 100%; height: auto;" />
+</p>
+
+Paso 1 del asistente de separación: lote, prospecto registrado, monto inicial y descuento autorizado, con el precio final recalculado (US-06 y US-58).
+
+<a id="figura-4-70"></a>
+
+**Figura 4.70**
+
+*Separación sin conexión: prospecto, monto inicial y descuento (US-06, US-58)*
+
+<p align="center">
+  <img src="../assets/sprint3/android-separation-step1.jpeg" alt="Paso 1 de la separación del lote EXPO-A04 con monto inicial de 500 y precio final de S/ 73,000.00" width="300" style="max-width: 100%; height: auto;" />
+</p>
+
+Bono o beneficio y observaciones de la negociación, que se guardan con el borrador en el dispositivo (US-58).
+
+<a id="figura-4-71"></a>
+
+**Figura 4.71**
+
+*Condiciones de negociación (US-58)*
+
+<p align="center">
+  <img src="../assets/sprint3/android-negotiation-terms.jpeg" alt="Condiciones de negociación con descuento autorizado, bono y observaciones" width="300" style="max-width: 100%; height: auto;" />
+</p>
+
+El voucher de prueba, cargado desde la galería, se procesa en el dispositivo sin conexión. El agente revisa y puede corregir el monto, la moneda, la fecha y el código de operación (US-09 y US-10).
+
+<a id="figura-4-72"></a>
+
+**Figura 4.72**
+
+*Datos del voucher extraídos con ML Kit (US-09, US-10)*
+
+<p align="center">
+  <img src="../assets/sprint3/android-voucher-ocr.jpeg" alt="Datos OCR del voucher de prueba con confianza de 84 por ciento y campos editables" width="300" style="max-width: 100%; height: auto;" />
+</p>
+
+Paso opcional para fotografiar el documento de identidad del comprador o continuar con Omitir (US-59).
+
+<a id="figura-4-73"></a>
+
+**Figura 4.73**
+
+*Documento de identidad del comprador (US-59)*
+
+<p align="center">
+  <img src="../assets/sprint3/android-identity-document.jpeg" alt="Paso 4 de 5 opcional para capturar el documento de identidad del comprador" width="300" style="max-width: 100%; height: auto;" />
+</p>
+
+Contrato preliminar generado en el dispositivo con el precio de lista, el descuento, el precio final, el bono, las observaciones y el monto de separación (US-13 y US-58).
+
+<a id="figura-4-74"></a>
+
+**Figura 4.74**
+
+*Contrato preliminar sin conexión (US-13)*
+
+<p align="center">
+  <img src="../assets/sprint3/android-contract-preview.jpeg" alt="Contrato preliminar de separación del lote EXPO-A04 generado sin conexión" width="300" style="max-width: 100%; height: auto;" />
+</p>
+
+Recorte de la pestaña Sincronizar: la separación de EXPO-A04 queda como borrador, su voucher figura pendiente de sincronizar y el botón Sincronizar ahora se deshabilita mientras no hay conexión (US-11).
+
+<a id="figura-4-75"></a>
+
+**Figura 4.75**
+
+*Cola de sincronización sin conexión (US-11)*
+
+<p align="center">
+  <img src="../assets/sprint3/android-sync-queue.jpeg" alt="Separación en borrador con voucher pendiente de sincronizar y botón Sincronizar ahora deshabilitado" width="300" style="max-width: 100%; height: auto;" />
+</p>
+
 **Video de la visualización y navegación del Sprint 3:** [Sprint 3 - YouTube](https://youtube.com) (duración [5:15]). El video muestra, desde el dispositivo físico, y explica la navegación entre las vistas.
 
-**Condiciones de ejecución.** Los Web Services corresponden al commit de la rama main desplegada en Render (https://inmonode-backend.onrender.com/api/v1). La aplicación Flutter corresponde a la revisión de la rama feature/sprint-3 de InmoNode-Flutter. La aplicación Android corresponde a la revisión de InmoNode-Mobile. Los datos mostrados son datos de prueba.
+**Condiciones de ejecución.** Los Web Services corresponden al commit de la rama main desplegada en Render (https://inmonode-backend.onrender.com/api/v1). La aplicación Flutter corresponde a la revisión de la rama feature/sprint-3 de InmoNode-Flutter. La aplicación Android corresponde a InmoNode-Mobile 1.2.0 (versionCode 3), compilada en modo release desde la rama `main` en el commit [ef41327](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/ef41327). Se instaló el 30 de noviembre de 2026 en un HONOR RKY-LX3 con Android 14 y se usó con la cuenta de agente de campo de producción. Las figuras 4.67 a 4.75 se capturaron ese día entre las 22:11 y las 22:17. El voucher es una imagen de prueba marcada «sin validez» y el borrador de la separación se descartó sin sincronizarlo. Los datos mostrados son datos de prueba.
 
 
 ##### 4.2.3.7. Services Documentation Evidence for Sprint Review
