@@ -2453,7 +2453,7 @@ En esta sección se describen las entrevistas de validación desarrolladas con u
 
 #### 4.3.2. Registro de Entrevistas
 
-Para cada entrevista se registran los datos del participante, el enlace a su video individual y la duración de ese video, el tramo que ocupa dentro del video recopilatorio, un cuadro del video y el resumen de sus apreciaciones. El enlace al recopilatorio se encuentra al final de esta sección. Cinco entrevistas aparecen completas en el recopilatorio, por lo que su tramo dura lo mismo que su video individual. De la entrevista 3, en cambio, el recopilatorio incluye un extracto de 02:43, mientras que su video individual dura 04:55. Las figuras 4.76 a 4.81 muestran el cuadro inicial de cada video.
+Para cada entrevista se registran los datos del participante, el enlace a su video individual y la duración de ese video, el tramo que ocupa dentro del video recopilatorio, un cuadro del video y el resumen de sus apreciaciones. El enlace al recopilatorio se encuentra al final de esta sección. Cinco entrevistas aparecen completas en el recopilatorio, por lo que su tramo dura lo mismo que su video individual. De la entrevista 3, en cambio, el recopilatorio incluye un extracto de 02:43, mientras que su video individual dura 04:55. Las figuras 4.94 a 4.99 muestran el cuadro inicial de cada video.
 
 ##### Segmento 1: Agentes Comerciales de Campo
 
@@ -2465,9 +2465,9 @@ Para cada entrevista se registran los datos del participante, el enlace a su vid
   * **Duración del video individual:** 05:08
   * **Tramo en el video recopilatorio:** 00:00:00 a 00:05:08
 
-  <a id="figura-4-76"></a>
+  <a id="figura-4-94"></a>
 
-  **Figura 4.76**
+  **Figura 4.94**
 
   *Cuadro inicial del video de la entrevista 1*
 
@@ -2483,9 +2483,9 @@ Para cada entrevista se registran los datos del participante, el enlace a su vid
   * **Duración del video individual:** 05:41
   * **Tramo en el video recopilatorio:** 00:05:09 a 00:10:50
 
-  <a id="figura-4-77"></a>
+  <a id="figura-4-95"></a>
 
-  **Figura 4.77**
+  **Figura 4.95**
 
   *Cuadro inicial del video de la entrevista 2*
 
@@ -2501,9 +2501,9 @@ Para cada entrevista se registran los datos del participante, el enlace a su vid
   * **Duración del video individual:** 04:55
   * **Tramo en el video recopilatorio:** 00:10:50 a 00:13:33 (extracto de 02:43)
 
-  <a id="figura-4-78"></a>
+  <a id="figura-4-96"></a>
 
-  **Figura 4.78**
+  **Figura 4.96**
 
   *Cuadro inicial del video de la entrevista 3*
 
@@ -2524,9 +2524,9 @@ Las tres participantes de este segmento tienen 19 años, por debajo del rango de
   * **Duración del video individual:** 02:35
   * **Tramo en el video recopilatorio:** 00:13:33 a 00:16:08
 
-  <a id="figura-4-79"></a>
+  <a id="figura-4-97"></a>
 
-  **Figura 4.79**
+  **Figura 4.97**
 
   *Cuadro inicial del video de la entrevista 4*
 
@@ -2543,9 +2543,9 @@ Las tres participantes de este segmento tienen 19 años, por debajo del rango de
   * **Duración del video individual:** 02:06
   * **Tramo en el video recopilatorio:** 00:16:08 a 00:18:14
 
-  <a id="figura-4-80"></a>
+  <a id="figura-4-98"></a>
 
-  **Figura 4.80**
+  **Figura 4.98**
 
   *Cuadro inicial del video de la entrevista 5*
 
@@ -2562,9 +2562,9 @@ Las tres participantes de este segmento tienen 19 años, por debajo del rango de
   * **Duración del video individual:** 02:16
   * **Tramo en el video recopilatorio:** 00:18:15 a 00:20:31
 
-  <a id="figura-4-81"></a>
+  <a id="figura-4-99"></a>
 
-  **Figura 4.81**
+  **Figura 4.99**
 
   *Cuadro inicial del video de la entrevista 6*
 
@@ -2650,9 +2650,9 @@ La [Tabla 4.37](#tabla-4-37) resume los problemas encontrados, su severidad, la 
 * **Sesión de referencia:** Entrevista 4 (Segmento 2).
 * **Problema:** Durante la validación con los usuarios del Segmento 2 (Compradores e Inversionistas), se observó que la cabecera del detalle de proyectos muestra un icono genérico en lugar de fotografías reales o renders atractivos del entorno, reduciendo el impacto visual y la confianza inicial sobre la urbanización.
 
-<a id="figura-4-82"></a>
+<a id="figura-4-100"></a>
 
-**Figura 4.82**
+**Figura 4.100**
 
 *Cabecera del detalle de proyecto con un icono genérico (Problema #1)*
 
@@ -2668,9 +2668,9 @@ La [Tabla 4.37](#tabla-4-37) resume los problemas encontrados, su severidad, la 
 * **Sesión de referencia:** Entrevistas 4 y 6 (Segmento 2).
 * **Problema:** Los usuarios del Segmento 2 indicaron que tras obtener el cálculo exitoso en el simulador de cuotas, la interfaz no ofrece un botón directo de llamada a la acción para iniciar el proceso de separación del lote ni permite descargar el cronograma detallado en formato PDF para conservarlo como respaldo.
 
-<a id="figura-4-83"></a>
+<a id="figura-4-101"></a>
 
-**Figura 4.83**
+**Figura 4.101**
 
 *Cierre del cronograma de la simulación sin acción de reserva ni de descarga (Problema #2)*
 

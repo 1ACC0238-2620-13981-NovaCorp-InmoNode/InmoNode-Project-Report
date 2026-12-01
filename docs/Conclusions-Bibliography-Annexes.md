@@ -37,7 +37,7 @@
 
 El video App Validation consolida las sesiones de validación realizadas con representantes de los segmentos objetivo, quienes interactuaron con las aplicaciones móviles de InmoNode y manifestaron sus observaciones respecto a los flujos evaluados. A través de los registros audiovisuales, se presentan las interacciones de los agentes comerciales de campo y los compradores e inversionistas con las funcionalidades principales de la solución, permitiendo evidenciar sus apreciaciones, fortalezas identificadas y oportunidades de mejora.
 
-**Figura 4.84**
+**Figura 4.102**
 
 <p align="center">
   <img src="../assets/videos/app-validation.png" alt="Captura representativa del video App Validation de InmoNode" width="600" style="max-width: 100%; height: auto;" />
@@ -57,7 +57,7 @@ A partir de la revisión de las entrevistas de validación y la experiencia de u
 <a id="video-about-the-team"></a>
 El video About-the-Product presenta InmoNode como una solución digital orientada a facilitar la gestión comercial inmobiliaria y la experiencia de compradores e inversionistas. A través de una presentación audiovisual breve, se expone el modelo de negocio, las principales funcionalidades de los productos digitales y los beneficios que estos ofrecen a los segmentos objetivo. Asimismo, se incorporan testimonios de participantes de las entrevistas de validación, que permiten reforzar la propuesta de valor desde la perspectiva de los usuarios.
 
-**Figura 4.85**
+**Figura 4.103**
 
 <p align="center">
   <img src="../assets/videos/about-the-product.png" alt="Captura representativa del video About-the-Product de InmoNode" width="600" style="max-width: 100%; height: auto;" />
