@@ -2136,11 +2136,66 @@ La evidencia presentada en esta sección corresponde a los repositorios InmoNode
 
 ##### 4.2.3.5. Testing Suite Evidence for Sprint Review
 
-**Verificación local del incremento Flutter.** El registro local conservado para la revisión `266aaff` termina con **201 pruebas aprobadas**. El [extracto del resultado](../assets/sprint3/flutter-test-summary.txt) permite revisar el conteo y su procedencia; no corresponde a una ejecución de GitHub Actions ni a una prueba contra producción.
+Durante el Sprint 3 se ampliaron las pruebas automatizadas para verificar las funcionalidades del autoservicio del comprador y las operaciones financieras de InmoNode. Las pruebas de la aplicación Flutter cubren la separación de lotes, los mensajes y estados del comprador, la descarga del cronograma en PDF, las fechas de vencimiento, los comprobantes, los co-propietarios, las fotografías de los proyectos y la gestión de contratos. En el backend se ejecutaron pruebas de integración relacionadas con los pagos, la firma electrónica y la verificación de comprobantes. Esta sección presenta los resultados obtenidos en los workflows de integración continua de ambos repositorios.
 
-La revisión agrega cinco pruebas en [test/features/separations](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/tree/266aaff6d7378b99d81e75d5b8c23e9c28a3d856/test/features/separations): envío del `quotationId` y propagación de un conflicto 409, rechazo de JSON al descargar un PDF, respuesta vacía 204 en conformidad, conservación de vértices GeoJSON irregulares y aislamiento de separaciones recientes entre cuentas. Las pruebas HTTP utilizan `MockClient` y la de almacenamiento usa el doble de FlutterSecureStorage.
+**Aplicación Flutter.** En [InmoNode-Flutter](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter) se ejecutaron las pruebas automatizadas mediante el workflow `Analysis and tests` de GitHub Actions.
 
-Este resultado corresponde a pruebas automatizadas locales con dobles de servicios y almacenamiento. Su alcance no incluye una ejecución de extremo a extremo contra producción.
+El workflow comprende tres etapas principales: la comprobación de que los escenarios de aceptación coincidan con sus archivos `.feature`, el análisis estático del código y la ejecución de las pruebas unitarias y de widgets. En la ejecución mostrada, las tres etapas finalizaron correctamente. La suite de pruebas unitarias y de widgets, ejecutada mediante `flutter test --exclude-tags acceptance`, registró **304 pruebas aprobadas**, sin fallos visibles en el resultado.
+
+También se ejecutó la etapa `Acceptance scenarios (BDD)`, que aparece con estado satisfactorio en el workflow. Esta etapa permite comprobar los escenarios de aceptación definidos para las funcionalidades del comprador. Sin embargo, la captura no muestra el número total de casos BDD ejecutados, por lo que no se especifica una cantidad adicional.
+
+La [Figura 4.39](#figura-4-39) muestra el resultado del workflow de Flutter CI, incluyendo el análisis estático, la ejecución de las pruebas unitarias y de widgets y la etapa de aceptación BDD.
+
+<a id="figura-4-39"></a>
+
+**Figura 4.39**
+
+*Resultados de análisis y pruebas automatizadas de InmoNode-Flutter en el Sprint 3*
+
+<p align="center">
+<img src="../assets/sprint3/sprint3-flutter-ci-tests.jpeg" alt="Ejecución de Analysis and tests de Flutter CI con 304 pruebas unitarias y de widgets aprobadas y las etapas de análisis y BDD satisfactorias" width="1000" style="max-width: 100%; height: auto;"/>
+</p>
+
+**Web Services (Backend).** En [InmoNode-Backend](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend) se ejecutó el workflow `Build and tests` de GitHub Actions, encargado de compilar el proyecto y ejecutar su suite automatizada.
+
+La ejecución finalizada el 28 de noviembre de 2026 registró **649 pruebas ejecutadas, 0 fallos, 0 errores y 4 pruebas omitidas**. El proceso terminó con el mensaje `BUILD SUCCESS`, confirmando que la compilación y las pruebas del backend finalizaron correctamente.
+
+Dentro de las pruebas ejecutadas se encuentran las relacionadas con la configuración de seguridad, autenticación JWT y el contexto principal de la aplicación. El resultado permite comprobar que los Web Services mantienen su funcionamiento durante la incorporación de las nuevas funcionalidades financieras y las integraciones desarrolladas en el Sprint 3.
+
+La [Figura 4.40](#figura-4-40) presenta el resultado de la ejecución del backend, donde se observa el resumen de las pruebas y la finalización exitosa de la compilación.
+
+<a id="figura-4-40"></a>
+
+**Figura 4.40**
+
+*Resultados de compilación y pruebas automatizadas de InmoNode-Backend en el Sprint 3*
+
+<p align="center">
+<img src="../assets/sprint3/sprint3-backend-ci-tests.jpeg" alt="Ejecución de Backend CI con 649 pruebas, cero fallos, cero errores, cuatro omitidas y BUILD SUCCESS" width="1000" style="max-width: 100%; height: auto;"/>
+</p>
+
+**Relación de las pruebas con el Sprint Backlog 3**
+
+El Sprint Backlog 3 contempla las tareas de testing T87 a T92, distribuidas entre las aplicaciones y los Web Services. Estas tareas permiten verificar el comportamiento de las funcionalidades implementadas y la integración entre los diferentes componentes de InmoNode.
+
+La [Tabla 4.40](#tabla-4-40) relaciona las tareas de testing con las evidencias obtenidas durante la ejecución del Sprint.
+
+<a id="tabla-4-40"></a>
+
+**Tabla 4.40**
+
+*Resultados y evidencias de testing del Sprint 3*
+
+| Repository | Work Item | Type | Behavior Covered | Result |
+|:---|:---|:---|:---|:---|
+| InmoNode-Mobile | T87 | Physical Device Testing | Validación del flujo de campo, conectividad, separación y sincronización en Android. | No se incluye evidencia de ejecución en las capturas. |
+| InmoNode-Mobile | T88 | Unit / Instrumented | Pruebas de separación, sincronización, conflictos y migraciones de Room. | No se incluye evidencia de ejecución en las capturas. |
+| InmoNode-Flutter | T89 | Unit / Widget | ViewModels y casos de uso del autoservicio web del comprador. | 304 pruebas aprobadas. |
+| InmoNode-Flutter | T90 | Acceptance (BDD) | Escenarios de separación, comprobantes, contratos y estado de cuenta. | Etapa BDD satisfactoria; cantidad de casos no visible. |
+| InmoNode-Backend | T91 | Integration | Webhooks de pago, callbacks de firma electrónica y aprobación y rechazo de comprobantes. | 649 pruebas, 0 fallos, 0 errores y 4 omitidas en la suite completa. |
+| InmoNode-Mobile / InmoNode-Flutter / InmoNode-Backend | T92 | End-to-End | Recorrido completo de separación, sincronización, verificación, contrato, conformidad y pago de una cuota. | No se incluye evidencia de ejecución en las capturas. |
+
+Los resultados obtenidos demuestran que las suites de Flutter y Backend finalizaron correctamente en las ejecuciones mostradas. En Flutter se aprobaron las 304 pruebas unitarias y de widgets, mientras que en el backend se obtuvo una compilación exitosa con 649 pruebas registradas, sin fallos ni errores y con cuatro omitidas. Las evidencias de las Figuras 4.39 y 4.40 respaldan los resultados de integración continua del Sprint 3.
 
 ##### 4.2.3.6. Execution Evidence for Sprint Review
 
