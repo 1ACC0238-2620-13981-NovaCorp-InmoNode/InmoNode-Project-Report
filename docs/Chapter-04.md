@@ -1905,7 +1905,7 @@ El Sprint 3 completa las funcionalidades del Product Backlog. Lleva a la aplicac
 
 ##### 4.2.3.1. Sprint Planning 3
 
-En el Sprint Planning 3 el equipo seleccionó del Product Backlog ([Tabla 2.63](Chapter-02.md#tabla-2-63)) las 35 historias pendientes, que suman 184 Story Points. Como el TB2 exige presentar la aplicación con todas las funcionalidades del Product Backlog, el Sprint incorpora, además del flujo de campo, las historias antes agrupadas en el Release 2. También incorpora las correcciones de la evaluación según heurísticas del Sprint 2 ([Tabla 4.37](#tabla-4-37)): las nuevas historias US-57, US-58 y US-59 atienden los problemas #1, #4 y #5, y los escenarios añadidos a US-19 y US-05 atienden los problemas #2 y #3, de severidad 3.
+En el Sprint Planning 3 el equipo seleccionó del Product Backlog ([Tabla 2.63](Chapter-02.md#tabla-2-63)) las 35 historias pendientes, que suman 184 Story Points. Como el TB2 exige presentar la aplicación con todas las funcionalidades del Product Backlog, el Sprint incorpora, además del flujo de campo, las historias antes agrupadas en el Release 2. También incorpora las correcciones de la evaluación según heurísticas del Sprint 2 ([Tabla 4.45](#tabla-4-45)): las nuevas historias US-57, US-58 y US-59 atienden los problemas #1, #4 y #5, y los escenarios añadidos a US-19 y US-05 atienden los problemas #2 y #3, de severidad 3.
 
 El trabajo se reparte entre tres repositorios, que consumen o exponen los Web Services desplegados en `https://inmonode-backend.onrender.com/api/v1`:
 - En [InmoNode-Mobile](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile), el código del flujo de campo se incorporó durante el Sprint 1, fuera de su alcance y sin validación en el dispositivo. El Sprint lo integra con los Web Services, completa sus pruebas, lo valida en un dispositivo Android físico y agrega las condiciones de negociación y el documento de identidad en la separación (US-58 y US-59).
@@ -2060,7 +2060,7 @@ El tablero contiene la tarjeta del objetivo, con el alcance y la Definition of D
 
 ##### 4.2.3.4. Development Evidence for Sprint Review
 
-Durante el Sprint 3 se implementaron nuevas funcionalidades en la aplicación Flutter y en los Web Services de InmoNode. En la aplicación se desarrollaron los flujos de autoservicio del comprador, la separación de lotes, la consulta y actualización de datos personales, la visualización de contratos, los comprobantes y el seguimiento financiero. También se incorporaron mejoras de interfaz, soporte para iOS, validaciones de documentos y pruebas de aceptación. En el backend se implementaron mejoras en el control financiero, la gestión de fotografías de proyectos, la paginación de registros, los pagos mediante Stripe y la firma electrónica de contratos. Esta sección relaciona los commits y pull requests de ambos repositorios con las funcionalidades desarrolladas durante el Sprint.
+Durante el Sprint 3 se implementaron nuevas funcionalidades en la aplicación Flutter y en los Web Services de InmoNode, y se integró con ellos el flujo de campo de la aplicación Android. En la aplicación Flutter se desarrollaron los flujos de autoservicio del comprador, la separación de lotes, la consulta y actualización de datos personales, la visualización de contratos, los comprobantes y el seguimiento financiero. También se incorporaron mejoras de interfaz, soporte para iOS, validaciones de documentos y pruebas de aceptación. En el backend se implementaron mejoras en el control financiero, la gestión de fotografías de proyectos, la paginación de registros, los pagos mediante Stripe y la firma electrónica de contratos. Esta sección relaciona los commits y pull requests de los tres repositorios con las funcionalidades desarrolladas durante el Sprint.
 
 **Aplicación móvil y web (Flutter)**
 
@@ -2078,28 +2078,40 @@ La interfaz recibió ajustes para dispositivos móviles, incorporación de la ti
 
 Para los builds del Sprint 3 se registraron las versiones `0.3.0+3` y `0.3.1+4`, correspondientes a los commits [2c068ec](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/2c068ec) y [05cc0d8](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/05cc0d8).
 
-La [Tabla 4.38](#tabla-4-38) presenta las principales integraciones registradas en el repositorio Flutter.
+La [Tabla 4.36](#tabla-4-36) presenta las principales integraciones registradas en el repositorio Flutter.
 
-<a id="tabla-4-38"></a>
+<a id="tabla-4-36"></a>
 
-**Tabla 4.38**
+**Tabla 4.36**
 
 *Commits de integración de la aplicación Flutter en el Sprint 3*
 
 | Repository | Branch | Commit Id | Commit Message | Committed on (Date) |
 |:---|:---|:---|:---|:---|
-| InmoNode-Flutter | feature/sprint-3 → main | [61e2206](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/61e2206) | Merge pull request #7 | 2026-11-28 |
+| InmoNode-Flutter | feature/sprint-3 → develop | [61e2206](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/61e2206) | Merge pull request #7 | 2026-11-28 |
 | InmoNode-Flutter | develop → main | [d314221](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/d314221) | Merge pull request #8 | 2026-11-28 |
-| InmoNode-Flutter | chore/release-0.3.0 → main | [69e423d](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/69e423d) | Merge pull request #9 | 2026-11-28 |
+| InmoNode-Flutter | chore/release-0.3.0 → develop | [69e423d](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/69e423d) | Merge pull request #9 | 2026-11-28 |
 | InmoNode-Flutter | develop → main | [a2b1aca](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/a2b1aca) | Merge pull request #10 | 2026-11-28 |
-| InmoNode-Flutter | fix/sprint-3-feedback → main | [31d545e](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/31d545e) | Merge pull request #11 | 2026-11-28 |
+| InmoNode-Flutter | fix/sprint-3-feedback → develop | [31d545e](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/31d545e) | Merge pull request #11 | 2026-11-28 |
 | InmoNode-Flutter | develop → main | [a1821ef](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/a1821ef) | Merge pull request #12 | 2026-11-28 |
+
+La [Figura 4.66](#figura-4-66) muestra en GitHub los seis pull requests integrados durante el Sprint, cada uno con sus verificaciones de GitHub Actions aprobadas.
+
+<a id="figura-4-66"></a>
+
+**Figura 4.66**
+
+*Pull requests integrados en InmoNode-Flutter del 18 al 29 de noviembre de 2026*
+
+<p align="center">
+  <img src="../assets/sprint3/dev-flutter-prs.png" alt="Lista de GitHub con los pull requests #7 a #12 de InmoNode-Flutter integrados y sus verificaciones aprobadas" width="1000" style="max-width: 100%; height: auto;" />
+</p>
 
 **Backend**
 
 La revisión del backend corresponde a la rama `main` del repositorio [InmoNode-Backend](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend), cuyo último commit visible en las evidencias es [493dbbc](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/493dbbc), correspondiente a la integración del pull request #49, realizada el 28 de noviembre de 2026.
 
-Durante el Sprint se integraron los pull requests #32 al #49, con las funcionalidades relacionadas con las fotografías de los proyectos, la paginación de los registros financieros, los pagos de cuotas, la firma electrónica y la verificación de comprobantes.
+Durante el Sprint se integraron los pull requests #21 al #49: 16 en `develop`, con las funcionalidades y las correcciones, y 13 de `develop` a `main`, que publican cada entrega en Render. Los primeros corrigen las cuentas de producción del agente de campo (#21 y #23, T47) y agregan las condiciones de negociación de la separación de campo (#25, T52), el documento de identidad del comprador (#27, T55), la generación asíncrona de los PDF de cotizaciones y contratos (#29, T84) y el cronograma legible de la cotización (#31). Los siguientes incorporan las funcionalidades relacionadas con las fotografías de los proyectos, la paginación de los registros financieros, los pagos de cuotas, la firma electrónica y la verificación de comprobantes.
 
 En la gestión de proyectos se implementó la carga, almacenamiento y registro de fotografías, permitiendo posteriormente consultar las imágenes para mostrarlas en la galería de cada proyecto. También se incorporó la paginación de los comprobantes de pago y de la bandeja de verificación financiera, además de una implementación compartida para responder las consultas paginadas.
 
@@ -2111,63 +2123,148 @@ Adicionalmente, se implementaron ajustes para ejecutar la revisión diaria de cu
 
 Los pull requests integrados incluyen el [#33](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/pull/33), para la cuenta de acceso del personal financiero; el [#35](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/pull/35), para la paginación de registros financieros; el [#36](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/pull/36), para las fotografías de los proyectos; el [#38](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/pull/38), para los pagos de cuotas; el [#39](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/pull/39), para la firma electrónica; el [#40](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/pull/40), para las pruebas de integración financieras; el [#44](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/pull/44), para la cláusula de firma electrónica; el [#46](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/pull/46), para las mejoras del back-office financiero; y el [#48](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/pull/48), para los datos del comprador.
 
-La [Tabla 4.39](#tabla-4-39) presenta las integraciones registradas en el repositorio backend.
+La [Tabla 4.37](#tabla-4-37) presenta las integraciones registradas en el repositorio backend.
 
-<a id="tabla-4-39"></a>
+<a id="tabla-4-37"></a>
 
-**Tabla 4.39**
+**Tabla 4.37**
 
 *Commits de integración del backend en el Sprint 3*
 
 | Repository | Branch | Commit Id | Commit Message | Committed on (Date) |
 |:---|:---|:---|:---|:---|
+| InmoNode-Backend | fix/T47-prod-field-agent-account → develop | [8012bb5](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/8012bb5) | Merge pull request #21 | 2026-11-18 |
+| InmoNode-Backend | develop → main | [c081981](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/c081981) | Merge pull request #22 | 2026-11-18 |
+| InmoNode-Backend | fix/T47-prod-field-agent-password → develop | [894d75f](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/894d75f) | Merge pull request #23 | 2026-11-18 |
+| InmoNode-Backend | develop → main | [588cf88](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/588cf88) | Merge pull request #24 | 2026-11-18 |
+| InmoNode-Backend | feature/T52-negotiation-terms → develop | [93476c5](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/93476c5) | Merge pull request #25 | 2026-11-21 |
+| InmoNode-Backend | develop → main | [d16c26f](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/d16c26f) | Merge pull request #26 | 2026-11-21 |
+| InmoNode-Backend | feature/T55-identity-document → develop | [94247e3](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/94247e3) | Merge pull request #27 | 2026-11-21 |
+| InmoNode-Backend | develop → main | [00545ef](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/00545ef) | Merge pull request #28 | 2026-11-21 |
+| InmoNode-Backend | feature/T84-async-documents → develop | [e6c7b62](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/e6c7b62) | Merge pull request #29 | 2026-11-21 |
+| InmoNode-Backend | develop → main | [27618b4](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/27618b4) | Merge pull request #30 | 2026-11-21 |
+| InmoNode-Backend | fix/quotation-pdf-table → develop | [989e567](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/989e567) | Merge pull request #31 | 2026-11-21 |
 | InmoNode-Backend | develop → main | [a68ee69](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/a68ee69) | Merge pull request #32 | 2026-11-21 |
-| InmoNode-Backend | fix/prod-finance-staff-account → main | [3a28c73](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/3a28c73) | Merge pull request #33 | 2026-11-21 |
+| InmoNode-Backend | fix/prod-finance-staff-account → develop | [aa28c73](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/aa28c73) | Merge pull request #33 | 2026-11-21 |
 | InmoNode-Backend | develop → main | [9dab364](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/9dab364) | Merge pull request #34 | 2026-11-21 |
-| InmoNode-Backend | feature/T86-paginate-financial-records → main | [627334f](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/627334f) | Merge pull request #35 | 2026-11-22 |
-| InmoNode-Backend | feature/T64-project-images → main | [65286b3](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/65286b3) | Merge pull request #36 | 2026-11-22 |
+| InmoNode-Backend | feature/T86-paginate-financial-records → develop | [627334f](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/627334f) | Merge pull request #35 | 2026-11-22 |
+| InmoNode-Backend | feature/T64-project-images → develop | [65286b3](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/65286b3) | Merge pull request #36 | 2026-11-22 |
 | InmoNode-Backend | develop → main | [f75973f](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/f75973f) | Merge pull request #37 | 2026-11-22 |
-| InmoNode-Backend | feature/T79-installment-payments → main | [da3b7e4](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/da3b7e4) | Merge pull request #38 | 2026-11-25 |
-| InmoNode-Backend | feature/T82-contract-signature → main | [0e8272f](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/0e8272f) | Merge pull request #39 | 2026-11-25 |
-| InmoNode-Backend | feature/T91-integration-tests → main | [a34ca7b](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/a34ca7b) | Merge pull request #40 | 2026-11-25 |
+| InmoNode-Backend | feature/T79-installment-payments → develop | [da3b7e4](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/da3b7e4) | Merge pull request #38 | 2026-11-25 |
+| InmoNode-Backend | feature/T82-contract-signature → develop | [0e8272f](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/0e8272f) | Merge pull request #39 | 2026-11-25 |
+| InmoNode-Backend | feature/T91-integration-tests → develop | [a34ca7b](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/a34ca7b) | Merge pull request #40 | 2026-11-25 |
 | InmoNode-Backend | develop → main | [69b83f5](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/69b83f5) | Merge pull request #41 | 2026-11-25 |
 | InmoNode-Backend | develop → main | [70262c5](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/70262c5) | Merge pull request #43 | 2026-11-25 |
-| InmoNode-Backend | feature/e-signature-clause → main | [dec608e](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/dec608e) | Merge pull request #44 | 2026-11-25 |
+| InmoNode-Backend | feature/e-signature-clause → develop | [dec608e](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/dec608e) | Merge pull request #44 | 2026-11-25 |
 | InmoNode-Backend | develop → main | [8554c1d](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/8554c1d) | Merge pull request #45 | 2026-11-25 |
-| InmoNode-Backend | fix/finance-back-office-gaps → main | [dbef357](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/dbef357) | Merge pull request #46 | 2026-11-27 |
+| InmoNode-Backend | fix/finance-back-office-gaps → develop | [dbef357](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/dbef357) | Merge pull request #46 | 2026-11-27 |
 | InmoNode-Backend | develop → main | [cbd4e98](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/cbd4e98) | Merge pull request #47 | 2026-11-27 |
-| InmoNode-Backend | feature/US-19-buyer-profile → main | [b953865](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/b953865) | Merge pull request #48 | 2026-11-28 |
+| InmoNode-Backend | feature/US-19-buyer-profile → develop | [b953865](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/b953865) | Merge pull request #48 | 2026-11-28 |
 | InmoNode-Backend | develop → main | [493dbbc](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/493dbbc) | Merge pull request #49 | 2026-11-28 |
 
 Los commits individuales que complementan estas integraciones incluyen [90485c5](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/90485c5), para subir y registrar las fotografías de los proyectos; [89c3379](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/89c3379), para mostrar la galería en la página del proyecto; [92c954c](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/92c954c), para paginar los comprobantes de pago; [6520bcc](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/6520bcc), para paginar la bandeja de verificación; [eb721ee](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/eb721ee), para cobrar cuotas mediante Stripe; [d4cb581](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/d4cb581), para enviar contratos a firma y vender el lote una vez firmado; y [f7d8902](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/f7d8902), para agregar la cláusula de firma electrónica.
 
 El historial también registra el pull request #42 como una corrección relacionada con la revisión diaria de cuotas, mediante el commit [3d452bf](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/3d452bf).
 
-La revisión de las verificaciones de GitHub muestra que algunos pull requests del backend presentaron verificaciones fallidas: #35, #38 y #39 registran 0/1. En cambio, el pull request #40 muestra 2/2 verificaciones completadas. Por ello, la integración de los cambios queda registrada, pero no se puede afirmar que todas las verificaciones automatizadas del backend terminaron satisfactoriamente.
+La [Figura 4.67](#figura-4-67) muestra los 16 pull requests integrados en `develop`, cada uno con la verificación `Build and tests` de GitHub Actions aprobada (1/1).
 
-La evidencia presentada en esta sección corresponde a los repositorios InmoNode-Flutter e InmoNode-Backend. El repositorio InmoNode-Mobile también forma parte del alcance del Sprint 3, pero sus commits y validaciones deben documentarse con su propio historial.
+<a id="figura-4-67"></a>
+
+**Figura 4.67**
+
+*Pull requests integrados en la rama develop de InmoNode-Backend del 18 al 29 de noviembre de 2026*
+
+<p align="center">
+  <img src="../assets/sprint3/dev-backend-prs.png" alt="Lista de GitHub con los 16 pull requests de InmoNode-Backend integrados en develop, del #21 al #48, con la verificación Build and tests aprobada" width="640" style="max-width: 100%; height: auto;" />
+</p>
+
+**Aplicación Android de campo (InmoNode-Mobile)**
+
+La revisión de la aplicación corresponde a la rama `main` del repositorio [InmoNode-Mobile](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile), en el commit [e40ac57](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/e40ac57), que integró el pull request #30 con la versión 1.2.1 el 30 de noviembre de 2026. El código del flujo de campo se incorporó durante el Sprint 1. En el Sprint 3 se integraron los pull requests #6 al #30: 23 en `develop`, con las funcionalidades, las correcciones y las pruebas, y 2 de `develop` a `main`, que publican las versiones 1.2.0 (#27) y 1.2.1 (#30).
+
+Las integraciones preparan la compilación de release firmada (#6, T47); mantienen el aviso de modo sin conexión y la sesión del agente tras expirar el token de acceso (#7 y #10, US-03); descartan el voucher de un borrador cancelado (#8, US-06); agregan a la separación las condiciones de negociación (#9, US-58) y la captura del documento de identidad del comprador (#22, T54); envían los registros de campo en segundo plano con reintentos (#11, US-11) y avisan al agente de los conflictos de disponibilidad (#12, US-12); miden la compresión del voucher en el dispositivo (#13, US-08), leen los campos del voucher por fila y con los formatos peruanos más comunes (#14, US-09) y señalan el campo por corregir (#15, US-10); y generan sin conexión el contrato preliminar en PDF (#16, US-13). Además, dibujan en el plano los lotes de polígonos irregulares (#20, T49), descartan el voucher ilegible una vez confirmado su reemplazo (#21, T58), automatizan las pruebas del flujo de campo (#23, T88), documentan el spike de SQLCipher para la base de datos de campo (#24, T62) y alinean la interfaz con la guía de estilos y los mockups (#25). La versión 1.2.1 solo cambia el ícono de la aplicación (#28 y #29).
+
+La [Tabla 4.38](#tabla-4-38) presenta las integraciones registradas en el repositorio de la aplicación Android.
+
+<a id="tabla-4-38"></a>
+
+**Tabla 4.38**
+
+*Commits de integración de la aplicación Android en el Sprint 3*
+
+| Repository | Branch | Commit Id | Commit Message | Committed on (Date) |
+|:---|:---|:---|:---|:---|
+| InmoNode-Mobile | chore/T47-release-setup → develop | [a5dfb28](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/a5dfb28) | Merge pull request #6 | 2026-11-18 |
+| InmoNode-Mobile | fix/US-03-connectivity-state → develop | [f3f7ec6](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/f3f7ec6) | Merge pull request #7 | 2026-11-18 |
+| InmoNode-Mobile | fix/US-06-discard-draft-voucher → develop | [5e9dbad](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/5e9dbad) | Merge pull request #8 | 2026-11-18 |
+| InmoNode-Mobile | feature/US-58-negotiation-terms → develop | [1aef209](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/1aef209) | Merge pull request #9 | 2026-11-18 |
+| InmoNode-Mobile | fix/US-03-session-expiry → develop | [bd06dda](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/bd06dda) | Merge pull request #10 | 2026-11-18 |
+| InmoNode-Mobile | feature/US-11-background-sync → develop | [5559551](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/5559551) | Merge pull request #11 | 2026-11-18 |
+| InmoNode-Mobile | feature/US-12-lot-conflicts → develop | [1a35874](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/1a35874) | Merge pull request #12 | 2026-11-19 |
+| InmoNode-Mobile | feature/US-08-compression-check → develop | [5b3c976](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/5b3c976) | Merge pull request #13 | 2026-11-19 |
+| InmoNode-Mobile | feature/US-09-ocr-precision → develop | [c85ff03](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/c85ff03) | Merge pull request #14 | 2026-11-19 |
+| InmoNode-Mobile | feature/US-10-manual-correction → develop | [f15310b](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/f15310b) | Merge pull request #15 | 2026-11-19 |
+| InmoNode-Mobile | feature/US-13-contract-preview → develop | [e7f8ac3](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/e7f8ac3) | Merge pull request #16 | 2026-11-19 |
+| InmoNode-Mobile | fix/field-app-follow-ups → develop | [6b511e3](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/6b511e3) | Merge pull request #17 | 2026-11-19 |
+| InmoNode-Mobile | fix/field-app-ui-nits → develop | [87e1382](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/87e1382) | Merge pull request #18 | 2026-11-20 |
+| InmoNode-Mobile | fix/sync-summary-and-hold-dates → develop | [eb39b75](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/eb39b75) | Merge pull request #19 | 2026-11-20 |
+| InmoNode-Mobile | fix/T49-irregular-plan-lots → develop | [a42045f](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/a42045f) | Merge pull request #20 | 2026-11-21 |
+| InmoNode-Mobile | fix/T58-superseded-voucher → develop | [3b89b2e](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/3b89b2e) | Merge pull request #21 | 2026-11-21 |
+| InmoNode-Mobile | feature/T54-identity-document → develop | [9f34175](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/9f34175) | Merge pull request #22 | 2026-11-21 |
+| InmoNode-Mobile | feature/T88-field-flow-tests → develop | [90f5ee3](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/90f5ee3) | Merge pull request #23 | 2026-11-21 |
+| InmoNode-Mobile | spike/T62-sqlcipher → develop | [e5158be](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/e5158be) | Merge pull request #24 | 2026-11-21 |
+| InmoNode-Mobile | fix/ui-ux-review → develop | [966be2f](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/966be2f) | Merge pull request #25 | 2026-11-21 |
+| InmoNode-Mobile | chore/release-1.2.0 → develop | [81d990a](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/81d990a) | Merge pull request #26 | 2026-11-21 |
+| InmoNode-Mobile | develop → main | [ef41327](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/ef41327) | Merge pull request #27 | 2026-11-21 |
+| InmoNode-Mobile | fix/field-app-launcher-icon → develop | [9979029](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/9979029) | Merge pull request #28 | 2026-11-30 |
+| InmoNode-Mobile | chore/release-1.2.1 → develop | [006578a](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/006578a) | Merge pull request #29 | 2026-11-30 |
+| InmoNode-Mobile | develop → main | [e40ac57](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/e40ac57) | Merge pull request #30 | 2026-11-30 |
+
+La [Figura 4.68](#figura-4-68) muestra los 21 pull requests integrados en `develop` hasta la versión 1.2.0.
+
+<a id="figura-4-68"></a>
+
+**Figura 4.68**
+
+*Pull requests integrados en la rama develop de InmoNode-Mobile del 18 al 29 de noviembre de 2026*
+
+<p align="center">
+  <img src="../assets/sprint3/dev-mobile-prs.png" alt="Lista de GitHub con los 21 pull requests de InmoNode-Mobile integrados en develop, del #6 al #26" width="640" style="max-width: 100%; height: auto;" />
+</p>
 
 
 ##### 4.2.3.5. Testing Suite Evidence for Sprint Review
 
-Durante el Sprint 3 se ampliaron las pruebas automatizadas para verificar las funcionalidades del autoservicio del comprador y las operaciones financieras de InmoNode. Las pruebas de la aplicación Flutter cubren la separación de lotes, los mensajes y estados del comprador, la descarga del cronograma en PDF, las fechas de vencimiento, los comprobantes, los co-propietarios, las fotografías de los proyectos y la gestión de contratos. En el backend se ejecutaron pruebas de integración relacionadas con los pagos, la firma electrónica y la verificación de comprobantes. Esta sección presenta los resultados obtenidos en los workflows de integración continua de ambos repositorios.
+Durante el Sprint 3 se ampliaron las pruebas automatizadas para verificar las funcionalidades del autoservicio del comprador y las operaciones financieras de InmoNode. Las pruebas de la aplicación Flutter cubren la separación de lotes, los mensajes y estados del comprador, la descarga del cronograma en PDF, las fechas de vencimiento, los comprobantes, los co-propietarios, las fotografías de los proyectos y la gestión de contratos. En el backend se ejecutaron pruebas de integración relacionadas con los pagos, la firma electrónica y la verificación de comprobantes, y en la aplicación Android, las pruebas unitarias del flujo de campo. Esta sección presenta los resultados obtenidos en los workflows de integración continua de Flutter y del backend y en la ejecución local de la suite de la aplicación Android.
 
 **Aplicación Flutter.** En [InmoNode-Flutter](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter) se ejecutaron las pruebas automatizadas mediante el workflow `Analysis and tests` de GitHub Actions.
 
 El workflow comprende tres etapas principales: la comprobación de que los escenarios de aceptación coincidan con sus archivos `.feature`, el análisis estático del código y la ejecución de las pruebas unitarias y de widgets. En la ejecución mostrada, las tres etapas finalizaron correctamente. La suite de pruebas unitarias y de widgets, ejecutada mediante `flutter test --exclude-tags acceptance`, registró **304 pruebas aprobadas**, sin fallos visibles en el resultado.
 
-También se ejecutó la etapa `Acceptance scenarios (BDD)`, que aparece con estado satisfactorio en el workflow. Esta etapa permite comprobar los escenarios de aceptación definidos para las funcionalidades del comprador. Sin embargo, la captura no muestra el número total de casos BDD ejecutados, por lo que no se especifica una cantidad adicional.
+También se ejecutó la etapa `Acceptance scenarios (BDD)`, que comprueba los escenarios de aceptación definidos para las funcionalidades del comprador y del back-office del catálogo. En la ejecución [46210304051](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/actions/runs/46210304051), sobre el commit `a1821ef` de `main`, se aprobaron los **28 escenarios**, sin fallos, de las historias US-14, US-15, US-17, de US-19 a US-23 y de US-51 a US-53.
 
-La [Figura 4.66](#figura-4-66) muestra el resultado del workflow de Flutter CI, incluyendo el análisis estático, la ejecución de las pruebas unitarias y de widgets y la etapa de aceptación BDD.
+La [Figura 4.69](#figura-4-69) muestra el resultado del workflow de Flutter CI, incluyendo el análisis estático, la ejecución de las pruebas unitarias y de widgets y la etapa de aceptación BDD.
 
-<a id="figura-4-66"></a>
+<a id="figura-4-69"></a>
 
-**Figura 4.66**
+**Figura 4.69**
 
 *Resultados de análisis y pruebas automatizadas de InmoNode-Flutter en el Sprint 3*
 
 <p align="center">
 <img src="../assets/sprint3/sprint3-flutter-ci-tests.jpeg" alt="Ejecución de Analysis and tests de Flutter CI con 304 pruebas unitarias y de widgets aprobadas y las etapas de análisis y BDD satisfactorias" width="1000" style="max-width: 100%; height: auto;"/>
+</p>
+
+La [Figura 4.70](#figura-4-70) muestra el resumen de la etapa de aceptación, con la historia, el feature, el escenario, el resultado y el tiempo de cada escenario.
+
+<a id="figura-4-70"></a>
+
+**Figura 4.70**
+
+*Resultados de los escenarios de aceptación BDD de InmoNode-Flutter en el Sprint 3*
+
+<p align="center">
+  <img src="../assets/sprint3/testing-flutter-ci-acceptance.png" alt="Resumen Acceptance results (BDD) de Flutter CI con 28 escenarios aprobados y ninguno fallido" width="1000" style="max-width: 100%; height: auto;" />
 </p>
 
 **Web Services (Backend).** En [InmoNode-Backend](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend) se ejecutó el workflow `Build and tests` de GitHub Actions, encargado de compilar el proyecto y ejecutar su suite automatizada.
@@ -2176,11 +2273,11 @@ La ejecución finalizada el 28 de noviembre de 2026 registró **649 pruebas ejec
 
 Dentro de las pruebas ejecutadas se encuentran las relacionadas con la configuración de seguridad, autenticación JWT y el contexto principal de la aplicación. El resultado permite comprobar que los Web Services mantienen su funcionamiento durante la incorporación de las nuevas funcionalidades financieras y las integraciones desarrolladas en el Sprint 3.
 
-La [Figura 4.67](#figura-4-67) presenta el resultado de la ejecución del backend, donde se observa el resumen de las pruebas y la finalización exitosa de la compilación.
+La [Figura 4.71](#figura-4-71) presenta el resultado de la ejecución del backend, donde se observa el resumen de las pruebas y la finalización exitosa de la compilación.
 
-<a id="figura-4-67"></a>
+<a id="figura-4-71"></a>
 
-**Figura 4.67**
+**Figura 4.71**
 
 *Resultados de compilación y pruebas automatizadas de InmoNode-Backend en el Sprint 3*
 
@@ -2188,28 +2285,40 @@ La [Figura 4.67](#figura-4-67) presenta el resultado de la ejecución del backen
 <img src="../assets/sprint3/sprint3-backend-ci-tests.jpeg" alt="Ejecución de Backend CI con 649 pruebas, cero fallos, cero errores, cuatro omitidas y BUILD SUCCESS" width="1000" style="max-width: 100%; height: auto;"/>
 </p>
 
+**Aplicación Android de campo.** En [InmoNode-Mobile](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile) se ejecutó localmente la suite de pruebas unitarias con la tarea `:app:testDebugUnitTest` de Gradle. El reporte se generó el 29 de noviembre de 2026, cuando la última revisión del repositorio era la de la versión 1.2.0 ([ef41327](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/ef41327)), y registra **203 pruebas, 0 fallos y 0 omitidas**. Las pruebas cubren la detección de conectividad, la separación y su cancelación, la sincronización y sus conflictos, las condiciones de negociación, el contrato preliminar, el inicio de sesión y la sesión del agente, y la lectura OCR, la corrección y el documento de identidad del voucher. La versión 1.2.1 solo cambia el ícono de la aplicación, por lo que no modifica estas pruebas.
+
+<a id="figura-4-72"></a>
+
+**Figura 4.72**
+
+*Resultados de las pruebas unitarias de InmoNode-Mobile en el Sprint 3*
+
+<p align="center">
+  <img src="../assets/sprint3/testing-mobile-unit.png" alt="Reporte de Gradle de app:testDebugUnitTest con 203 pruebas, 0 fallos, 0 omitidas y 100 por ciento de éxito" width="800" style="max-width: 100%; height: auto;" />
+</p>
+
 **Relación de las pruebas con el Sprint Backlog 3**
 
 El Sprint Backlog 3 contempla las tareas de testing T87 a T92, distribuidas entre las aplicaciones y los Web Services. Estas tareas permiten verificar el comportamiento de las funcionalidades implementadas y la integración entre los diferentes componentes de InmoNode.
 
-La [Tabla 4.40](#tabla-4-40) relaciona las tareas de testing con las evidencias obtenidas durante la ejecución del Sprint.
+La [Tabla 4.39](#tabla-4-39) relaciona las tareas de testing con las evidencias obtenidas durante la ejecución del Sprint.
 
-<a id="tabla-4-40"></a>
+<a id="tabla-4-39"></a>
 
-**Tabla 4.40**
+**Tabla 4.39**
 
 *Resultados y evidencias de testing del Sprint 3*
 
 | Repository | Work Item | Type | Behavior Covered | Result |
 |:---|:---|:---|:---|:---|
-| InmoNode-Mobile | T87 | Physical Device Testing | Validación del flujo de campo, conectividad, separación y sincronización en Android. | Ejecución de la versión 1.2.0 en un HONOR RKY-LX3 con Android 14 (sección 4.2.3.6, Figuras 4.68 a 4.76). En esa ejecución no se envió la separación a producción. |
-| InmoNode-Mobile | T88 | Unit / Instrumented | Pruebas de separación, sincronización, conflictos y migraciones de Room. | No se incluye evidencia de ejecución en las capturas. |
+| InmoNode-Mobile | T87 | Physical Device Testing | Validación del flujo de campo, conectividad, separación y sincronización en Android. | Ejecución de la versión 1.2.0 en un HONOR RKY-LX3 con Android 14 (sección 4.2.3.6, Figuras 4.73 a 4.81). En esa ejecución no se envió la separación a producción. |
+| InmoNode-Mobile | T88 | Unit / Instrumented | Pruebas de separación, sincronización, conflictos y migraciones de Room. | 203 pruebas unitarias, 0 fallos y 0 omitidas en la ejecución local de `:app:testDebugUnitTest` ([Figura 4.72](#figura-4-72)). Las pruebas instrumentadas no tienen evidencia de ejecución. |
 | InmoNode-Flutter | T89 | Unit / Widget | ViewModels y casos de uso del autoservicio web del comprador. | 304 pruebas aprobadas. |
-| InmoNode-Flutter | T90 | Acceptance (BDD) | Escenarios de separación, comprobantes, contratos y estado de cuenta. | Etapa BDD satisfactoria; cantidad de casos no visible. |
+| InmoNode-Flutter | T90 | Acceptance (BDD) | Escenarios de separación, comprobantes, contratos y estado de cuenta. | 28 escenarios BDD aprobados y 0 fallidos ([Figura 4.70](#figura-4-70)). |
 | InmoNode-Backend | T91 | Integration | Webhooks de pago, callbacks de firma electrónica y aprobación y rechazo de comprobantes. | 649 pruebas, 0 fallos, 0 errores y 4 omitidas en la suite completa. |
-| InmoNode-Mobile / InmoNode-Flutter / InmoNode-Backend | T92 | End-to-End | Recorrido completo de separación, sincronización, verificación, contrato, conformidad y pago de una cuota. | Recorrido web ejecutado con Flutter 0.3.1 en el HONOR RKY-LX3 contra Render: separación, comprobante, verificación, emisión del contrato, conformidad y estado de cuenta (sección 4.2.3.6, Figuras 4.77 a 4.94). No incluye la sincronización de campo ni el pago de una cuota. |
+| InmoNode-Mobile / InmoNode-Flutter / InmoNode-Backend | T92 | End-to-End | Recorrido completo de separación, sincronización, verificación, contrato, conformidad y pago de una cuota. | Recorrido web ejecutado con Flutter 0.3.1 en el HONOR RKY-LX3 contra Render: separación, comprobante, verificación, emisión del contrato, conformidad y estado de cuenta (sección 4.2.3.6, Figuras 4.82 a 4.99). No incluye la sincronización de campo ni el pago de una cuota. |
 
-Los resultados obtenidos demuestran que las suites de Flutter y Backend finalizaron correctamente en las ejecuciones mostradas. En Flutter se aprobaron las 304 pruebas unitarias y de widgets, mientras que en el backend se obtuvo una compilación exitosa con 649 pruebas registradas, sin fallos ni errores y con cuatro omitidas. Las evidencias de las Figuras 4.66 y 4.67 respaldan los resultados de integración continua del Sprint 3.
+Los resultados muestran que las suites de las tres aplicaciones terminaron sin fallos en las ejecuciones presentadas. En Flutter se aprobaron las 304 pruebas unitarias y de widgets y los 28 escenarios BDD; en el backend se obtuvo una compilación exitosa con 649 pruebas registradas, sin fallos ni errores y con cuatro omitidas; y en la aplicación Android se aprobaron las 203 pruebas unitarias. Las figuras [4.69](#figura-4-69) a [4.72](#figura-4-72) respaldan estos resultados.
 
 ##### 4.2.3.6. Execution Evidence for Sprint Review
 
@@ -2218,29 +2327,29 @@ En el Sprint 3 se completaron las funcionalidades del Product Backlog de InmoNod
 
 | Producto | Flujo ejecutado | Historias | Resultado |
 |---|---|---|---|
-| Android (dispositivo físico) | Descarga del portafolio para trabajar sin conexión | US-02 | Se descargan 2 proyectos y 6 lotes con sus estados (Figura 4.68). |
-| Android (dispositivo físico) | Consulta del plano catastral con estados por color | US-03, US-05 | El plano de DEMO Expo – Jardines de Lurin muestra EXPO-A01 a EXPO-A03 como separados y EXPO-A04 y EXPO-A05 como disponibles. Sin conexión, el detalle del lote se consulta con los datos guardados en el dispositivo (Figuras 4.69 y 4.70). |
-| Android (dispositivo físico) | Separación de un lote sin conexión con condiciones de negociación | US-06, US-58 | Con el modo avión activo se registra la separación de EXPO-A04 con un monto inicial de S/ 500.00 y un descuento autorizado de S/ 2,000.00 (precio final de S/ 73,000.00), además de un bono y observaciones (Figuras 4.71 y 4.72). |
-| Android (dispositivo físico) | Extracción y revisión de los datos del voucher con ML Kit | US-09, US-10 | Sin conexión, ML Kit extrae del voucher de prueba el monto, la moneda, la fecha y el código de operación con una confianza de 84 %. Los campos quedan editables para que el agente los corrija (Figura 4.73). |
-| Android (dispositivo físico) | Captura opcional del documento de identidad | US-59 | El paso 4 del asistente permite fotografiar el documento del comprador u omitirlo (Figura 4.74). |
-| Android (dispositivo físico) | Vista previa del contrato preliminar | US-13, US-58 | El contrato se genera sin conexión con el precio de lista, el descuento, el precio final, el bono, las observaciones y el monto de separación (Figura 4.75). |
-| Android (dispositivo físico) | Cola de sincronización | US-11 | Sin conexión, la separación queda como borrador, su voucher figura pendiente de sincronizar y Sincronizar ahora queda deshabilitado (Figura 4.76). El borrador se descartó sin enviarlo para no crear datos en producción. El envío al recuperar la conexión se validó en el mismo dispositivo el 18 y el 19 de noviembre de 2026 (T50 y T59). |
+| Android (dispositivo físico) | Descarga del portafolio para trabajar sin conexión | US-02 | Se descargan 2 proyectos y 6 lotes con sus estados (Figura 4.73). |
+| Android (dispositivo físico) | Consulta del plano catastral con estados por color | US-03, US-05 | El plano de DEMO Expo – Jardines de Lurin muestra EXPO-A01 a EXPO-A03 como separados y EXPO-A04 y EXPO-A05 como disponibles. Sin conexión, el detalle del lote se consulta con los datos guardados en el dispositivo (Figuras 4.74 y 4.75). |
+| Android (dispositivo físico) | Separación de un lote sin conexión con condiciones de negociación | US-06, US-58 | Con el modo avión activo se registra la separación de EXPO-A04 con un monto inicial de S/ 500.00 y un descuento autorizado de S/ 2,000.00 (precio final de S/ 73,000.00), además de un bono y observaciones (Figuras 4.76 y 4.77). |
+| Android (dispositivo físico) | Extracción y revisión de los datos del voucher con ML Kit | US-09, US-10 | Sin conexión, ML Kit extrae del voucher de prueba el monto, la moneda, la fecha y el código de operación con una confianza de 84 %. Los campos quedan editables para que el agente los corrija (Figura 4.78). |
+| Android (dispositivo físico) | Captura opcional del documento de identidad | US-59 | El paso 4 del asistente permite fotografiar el documento del comprador u omitirlo (Figura 4.79). |
+| Android (dispositivo físico) | Vista previa del contrato preliminar | US-13, US-58 | El contrato se genera sin conexión con el precio de lista, el descuento, el precio final, el bono, las observaciones y el monto de separación (Figura 4.80). |
+| Android (dispositivo físico) | Cola de sincronización | US-11 | Sin conexión, la separación queda como borrador, su voucher figura pendiente de sincronizar y Sincronizar ahora queda deshabilitado (Figura 4.81). El borrador se descartó sin enviarlo para no crear datos en producción. El envío al recuperar la conexión se validó en el mismo dispositivo el 18 y el 19 de noviembre de 2026 (T50 y T59). |
 | Android (dispositivo físico) | Conflicto de disponibilidad | US-12 | Se validó en el mismo dispositivo el 19 de noviembre de 2026 (T60): la aplicación informa el lote perdido y permite reasignar la separación. No se volvió a capturar porque exige que otro comprador tome el lote en producción. |
-| Flutter en Android, comprador | Galería del proyecto y filtro de lotes | US-57, US-16 | La cabecera de DEMO Expo – Jardines de Lurin muestra la galería de 2 imágenes del proyecto en lugar del icono genérico. Con el filtro Estado: Disponible, la lista deja EXPO-A04 y EXPO-A05 y el plano marca los demás lotes como fuera del filtro (Figuras 4.77 y 4.78). |
-| Flutter en Android, comprador | Simulación, cronograma en PDF y separación del lote | US-17, US-18, US-19 | Con una cuota inicial de S/ 8,000.00 y 60 meses, la cuota mensual de EXPO-A05 es de S/ 1,579.37. Separar lote y Descargar cronograma en PDF aparecen antes del cronograma, y el PDF se guarda en el dispositivo. La solicitud reutiliza los datos del comprador registrados en su separación anterior y el lote queda bloqueado una hora con el código 71B7EBEC (Figuras 4.79 a 4.81). |
-| Flutter en Android, comprador | Carga del comprobante de la inicial | US-20 | Se registran el monto de S/ 8,000.00, el código y la fecha de operación y una imagen PNG; la separación pasa a Comprobante en verificación (Figuras 4.82 y 4.83). |
-| Flutter en Android, finanzas | Verificación del comprobante | US-54 | La cola muestra el comprobante sincronizado por un agente de campo y el enviado desde el portal web, este último con los datos del comprador. Se aprueba el de EXPO-A05 y la cola queda con 1 pendiente (Figuras 4.84 y 4.85). |
-| Flutter en Android, finanzas | Generación y emisión del contrato | US-21 | EXPO-A05 entra en Contratos por emitir con su inicial verificada. Se genera el PDF (4 KB), se revisa y se emite; la aplicación confirma que el contrato se enviará a firma electrónica (Figuras 4.86 a 4.88). |
-| Flutter en Android, comprador | Lectura del contrato y conformidad | US-21, US-22, US-25 | La separación figura como Pago verificado, con el comprobante Aprobado y el contrato emitido. El contrato se lee dentro de la aplicación y la casilla de conformidad se habilita al llegar al final; la conformidad queda registrada a las 22:56 (Figuras 4.89 a 4.91). |
-| Flutter en Android, comprador | Estado de cuenta, consolidación de lotes y certificado de no adeudo | US-23, US-26, US-27 | Mis lotes consolida los 2 lotes de la cuenta (S/ 18,000.00 invertidos y S/ 150,907.22 de saldo). El estado de cuenta de EXPO-A05 muestra 0 % pagado, un saldo de S/ 94,762.24 y 60 cuotas de S/ 1,579.37 desde el 30/12/2026. El certificado de no adeudo se rechaza e indica el monto que falta pagar (Figuras 4.92 a 4.94). |
+| Flutter en Android, comprador | Galería del proyecto y filtro de lotes | US-57, US-16 | La cabecera de DEMO Expo – Jardines de Lurin muestra la galería de 2 imágenes del proyecto en lugar del icono genérico. Con el filtro Estado: Disponible, la lista deja EXPO-A04 y EXPO-A05 y el plano marca los demás lotes como fuera del filtro (Figuras 4.82 y 4.83). |
+| Flutter en Android, comprador | Simulación, cronograma en PDF y separación del lote | US-17, US-18, US-19 | Con una cuota inicial de S/ 8,000.00 y 60 meses, la cuota mensual de EXPO-A05 es de S/ 1,579.37. Separar lote y Descargar cronograma en PDF aparecen antes del cronograma, y el PDF se guarda en el dispositivo. La solicitud reutiliza los datos del comprador registrados en su separación anterior y el lote queda bloqueado una hora con el código 71B7EBEC (Figuras 4.84 a 4.86). |
+| Flutter en Android, comprador | Carga del comprobante de la inicial | US-20 | Se registran el monto de S/ 8,000.00, el código y la fecha de operación y una imagen PNG; la separación pasa a Comprobante en verificación (Figuras 4.87 y 4.88). |
+| Flutter en Android, finanzas | Verificación del comprobante | US-54 | La cola muestra el comprobante sincronizado por un agente de campo y el enviado desde el portal web, este último con los datos del comprador. Se aprueba el de EXPO-A05 y la cola queda con 1 pendiente (Figuras 4.89 y 4.90). |
+| Flutter en Android, finanzas | Generación y emisión del contrato | US-21 | EXPO-A05 entra en Contratos por emitir con su inicial verificada. Se genera el PDF (4 KB), se revisa y se emite; la aplicación confirma que el contrato se enviará a firma electrónica (Figuras 4.91 a 4.93). |
+| Flutter en Android, comprador | Lectura del contrato y conformidad | US-21, US-22, US-25 | La separación figura como Pago verificado, con el comprobante Aprobado y el contrato emitido. El contrato se lee dentro de la aplicación y la casilla de conformidad se habilita al llegar al final; la conformidad queda registrada a las 22:56 (Figuras 4.94 a 4.96). |
+| Flutter en Android, comprador | Estado de cuenta, consolidación de lotes y certificado de no adeudo | US-23, US-26, US-27 | Mis lotes consolida los 2 lotes de la cuenta (S/ 18,000.00 invertidos y S/ 150,907.22 de saldo). El estado de cuenta de EXPO-A05 muestra 0 % pagado, un saldo de S/ 94,762.24 y 60 cuotas de S/ 1,579.37 desde el 30/12/2026. El certificado de no adeudo se rechaza e indica el monto que falta pagar (Figuras 4.97 a 4.99). |
 
-Las figuras 4.68 a 4.76 muestran la aplicación Android de campo en el orden del flujo del agente: preparación de la jornada, consulta del plano, separación sin conexión, revisión del voucher, contrato preliminar y cola de sincronización.
+Las figuras 4.73 a 4.81 muestran la aplicación Android de campo en el orden del flujo del agente: preparación de la jornada, consulta del plano, separación sin conexión, revisión del voucher, contrato preliminar y cola de sincronización.
 
 Preparación de la jornada: la aplicación descarga el portafolio asignado al agente para trabajar sin conexión (US-02).
 
-<a id="figura-4-68"></a>
+<a id="figura-4-73"></a>
 
-**Figura 4.68**
+**Figura 4.73**
 
 *Descarga del portafolio (US-02)*
 
@@ -2250,9 +2359,9 @@ Preparación de la jornada: la aplicación descarga el portafolio asignado al ag
 
 Plano del proyecto DEMO Expo – Jardines de Lurin con los lotes coloreados según su estado y la leyenda Disponible, Separado y Vendido (US-05).
 
-<a id="figura-4-69"></a>
+<a id="figura-4-74"></a>
 
-**Figura 4.69**
+**Figura 4.74**
 
 *Plano catastral con estados por color (US-05)*
 
@@ -2262,9 +2371,9 @@ Plano del proyecto DEMO Expo – Jardines de Lurin con los lotes coloreados seg�
 
 Con el modo avión activo, el banner «Modo sin conexión · Guardando en el dispositivo» indica que la aplicación trabaja con los datos locales. El detalle de EXPO-A04 muestra su área, sus medidas, su precio y las acciones Simular financiamiento y Separar lote (US-03 y US-05).
 
-<a id="figura-4-70"></a>
+<a id="figura-4-75"></a>
 
-**Figura 4.70**
+**Figura 4.75**
 
 *Detalle del lote sin conexión (US-03, US-05)*
 
@@ -2274,9 +2383,9 @@ Con el modo avión activo, el banner «Modo sin conexión · Guardando en el dis
 
 Paso 1 del asistente de separación: lote, prospecto registrado, monto inicial y descuento autorizado, con el precio final recalculado (US-06 y US-58).
 
-<a id="figura-4-71"></a>
+<a id="figura-4-76"></a>
 
-**Figura 4.71**
+**Figura 4.76**
 
 *Separación sin conexión: prospecto, monto inicial y descuento (US-06, US-58)*
 
@@ -2286,9 +2395,9 @@ Paso 1 del asistente de separación: lote, prospecto registrado, monto inicial y
 
 Bono o beneficio y observaciones de la negociación, que se guardan con el borrador en el dispositivo (US-58).
 
-<a id="figura-4-72"></a>
+<a id="figura-4-77"></a>
 
-**Figura 4.72**
+**Figura 4.77**
 
 *Condiciones de negociación (US-58)*
 
@@ -2298,9 +2407,9 @@ Bono o beneficio y observaciones de la negociación, que se guardan con el borra
 
 El voucher de prueba, cargado desde la galería, se procesa en el dispositivo sin conexión. El agente revisa y puede corregir el monto, la moneda, la fecha y el código de operación (US-09 y US-10).
 
-<a id="figura-4-73"></a>
+<a id="figura-4-78"></a>
 
-**Figura 4.73**
+**Figura 4.78**
 
 *Datos del voucher extraídos con ML Kit (US-09, US-10)*
 
@@ -2310,9 +2419,9 @@ El voucher de prueba, cargado desde la galería, se procesa en el dispositivo si
 
 Paso opcional para fotografiar el documento de identidad del comprador o continuar con Omitir (US-59).
 
-<a id="figura-4-74"></a>
+<a id="figura-4-79"></a>
 
-**Figura 4.74**
+**Figura 4.79**
 
 *Documento de identidad del comprador (US-59)*
 
@@ -2322,9 +2431,9 @@ Paso opcional para fotografiar el documento de identidad del comprador o continu
 
 Contrato preliminar generado en el dispositivo con el precio de lista, el descuento, el precio final, el bono, las observaciones y el monto de separación (US-13 y US-58).
 
-<a id="figura-4-75"></a>
+<a id="figura-4-80"></a>
 
-**Figura 4.75**
+**Figura 4.80**
 
 *Contrato preliminar sin conexión (US-13)*
 
@@ -2334,9 +2443,9 @@ Contrato preliminar generado en el dispositivo con el precio de lista, el descue
 
 Recorte de la pestaña Sincronizar: la separación de EXPO-A04 queda como borrador, su voucher figura pendiente de sincronizar y el botón Sincronizar ahora se deshabilita mientras no hay conexión (US-11).
 
-<a id="figura-4-76"></a>
+<a id="figura-4-81"></a>
 
-**Figura 4.76**
+**Figura 4.81**
 
 *Cola de sincronización sin conexión (US-11)*
 
@@ -2344,13 +2453,13 @@ Recorte de la pestaña Sincronizar: la separación de EXPO-A04 queda como borrad
   <img src="../assets/sprint3/android-sync-queue.jpeg" alt="Separación en borrador con voucher pendiente de sincronizar y botón Sincronizar ahora deshabilitado" width="300" style="max-width: 100%; height: auto;" />
 </p>
 
-Las figuras 4.77 a 4.94 muestran la aplicación Flutter en el mismo dispositivo, en el orden del recorrido: exploración y simulación, separación y comprobante del comprador, verificación y emisión del contrato en el back-office financiero, y conformidad y estado de cuenta del comprador.
+Las figuras 4.82 a 4.99 muestran la aplicación Flutter en el mismo dispositivo, en el orden del recorrido: exploración y simulación, separación y comprobante del comprador, verificación y emisión del contrato en el back-office financiero, y conformidad y estado de cuenta del comprador.
 
 Cabecera del detalle de DEMO Expo – Jardines de Lurin con la galería de imágenes del proyecto (1 de 2), sus condiciones de financiamiento y su disponibilidad (US-57).
 
-<a id="figura-4-77"></a>
+<a id="figura-4-82"></a>
 
-**Figura 4.77**
+**Figura 4.82**
 
 *Galería de imágenes del proyecto (US-57)*
 
@@ -2360,9 +2469,9 @@ Cabecera del detalle de DEMO Expo – Jardines de Lurin con la galería de imág
 
 Filtro de lotes por estado: con Disponible, la lista muestra EXPO-A04 y EXPO-A05 y el plano pinta en blanco los lotes que quedan fuera del filtro (US-16).
 
-<a id="figura-4-78"></a>
+<a id="figura-4-83"></a>
 
-**Figura 4.78**
+**Figura 4.83**
 
 *Filtro de lotes del proyecto (US-16)*
 
@@ -2372,9 +2481,9 @@ Filtro de lotes por estado: con Disponible, la lista muestra EXPO-A04 y EXPO-A05
 
 Resultado de la simulación de EXPO-A05, con una cuota mensual de S/ 1,579.37. Las acciones Separar lote y Descargar cronograma en PDF aparecen antes del cronograma; al descargarlo, la aplicación confirma que guardó el PDF en el dispositivo (US-17, US-18 y US-19).
 
-<a id="figura-4-79"></a>
+<a id="figura-4-84"></a>
 
-**Figura 4.79**
+**Figura 4.84**
 
 *Acciones de la simulación y cronograma guardado en PDF (US-18, US-19)*
 
@@ -2384,9 +2493,9 @@ Resultado de la simulación de EXPO-A05, con una cuota mensual de S/ 1,579.37. L
 
 Solicitud de separación de EXPO-A05 con la inicial de S/ 8,000.00 y el bloqueo de una hora. La aplicación precarga los datos del comprador y la foto de su documento, registrados en su separación anterior (US-19).
 
-<a id="figura-4-80"></a>
+<a id="figura-4-85"></a>
 
-**Figura 4.80**
+**Figura 4.85**
 
 *Solicitud de separación con los datos del comprador (US-19)*
 
@@ -2396,9 +2505,9 @@ Solicitud de separación de EXPO-A05 con la inicial de S/ 8,000.00 y el bloqueo 
 
 Separación registrada con el código 71B7EBEC: el lote queda bloqueado y el comprador debe adjuntar el comprobante antes de las 23:44 (US-19).
 
-<a id="figura-4-81"></a>
+<a id="figura-4-86"></a>
 
-**Figura 4.81**
+**Figura 4.86**
 
 *Lote separado a la espera del comprobante (US-19)*
 
@@ -2408,9 +2517,9 @@ Separación registrada con el código 71B7EBEC: el lote queda bloqueado y el com
 
 Carga del comprobante de la inicial: monto pagado, código y fecha de operación, y el archivo, que admite JPG, PNG o PDF de hasta 5 MB (US-20).
 
-<a id="figura-4-82"></a>
+<a id="figura-4-87"></a>
 
-**Figura 4.82**
+**Figura 4.87**
 
 *Carga del comprobante de pago (US-20)*
 
@@ -2420,9 +2529,9 @@ Carga del comprobante de la inicial: monto pagado, código y fecha de operación
 
 Tras el envío, la separación pasa a Comprobante en verificación y el comprobante figura En verificación (US-20).
 
-<a id="figura-4-83"></a>
+<a id="figura-4-88"></a>
 
-**Figura 4.83**
+**Figura 4.88**
 
 *Comprobante en verificación (US-20)*
 
@@ -2432,9 +2541,9 @@ Tras el envío, la separación pasa a Comprobante en verificación y el comproba
 
 Cola de verificación del administrador de finanzas con dos comprobantes pendientes: uno sincronizado por un agente de campo, con las condiciones de la negociación, y otro enviado desde el portal web (US-54).
 
-<a id="figura-4-84"></a>
+<a id="figura-4-89"></a>
 
-**Figura 4.84**
+**Figura 4.89**
 
 *Cola de verificación de comprobantes (US-54)*
 
@@ -2444,9 +2553,9 @@ Cola de verificación del administrador de finanzas con dos comprobantes pendien
 
 Comprobante de EXPO-A05 enviado desde el portal web, con los datos del comprador, la operación, la inicial de la separación y las acciones Ver comprobante, Ver documento de identidad, Aprobar y Rechazar (US-54).
 
-<a id="figura-4-85"></a>
+<a id="figura-4-90"></a>
 
-**Figura 4.85**
+**Figura 4.90**
 
 *Comprobante del portal web con los datos del comprador (US-54)*
 
@@ -2456,9 +2565,9 @@ Comprobante de EXPO-A05 enviado desde el portal web, con los datos del comprador
 
 Tras la aprobación, EXPO-A05 entra en Contratos por emitir con su inicial verificada a las 22:51 (US-21).
 
-<a id="figura-4-86"></a>
+<a id="figura-4-91"></a>
 
-**Figura 4.86**
+**Figura 4.91**
 
 *Contratos por emitir (US-21)*
 
@@ -2468,9 +2577,9 @@ Tras la aprobación, EXPO-A05 entra en Contratos por emitir con su inicial verif
 
 El PDF del contrato queda listo para revisarlo con Ver PDF antes de emitirlo (US-21).
 
-<a id="figura-4-87"></a>
+<a id="figura-4-92"></a>
 
-**Figura 4.87**
+**Figura 4.92**
 
 *Contrato generado antes de su emisión (US-21)*
 
@@ -2480,9 +2589,9 @@ El PDF del contrato queda listo para revisarlo con Ver PDF antes de emitirlo (US
 
 Contrato emitido: la cola queda con un contrato por emitir y la aplicación informa que el contrato de EXPO-A05 se enviará a firma electrónica (US-21).
 
-<a id="figura-4-88"></a>
+<a id="figura-4-93"></a>
 
-**Figura 4.88**
+**Figura 4.93**
 
 *Emisión del contrato (US-21)*
 
@@ -2492,9 +2601,9 @@ Contrato emitido: la cola queda con un contrato por emitir y la aplicación info
 
 Vista del comprador: la separación figura como Pago verificado, el comprobante como Aprobado y el contrato como emitido y pendiente de firma electrónica (US-21 y US-25).
 
-<a id="figura-4-89"></a>
+<a id="figura-4-94"></a>
 
-**Figura 4.89**
+**Figura 4.94**
 
 *Pago verificado y contrato emitido (US-21, US-25)*
 
@@ -2504,9 +2613,9 @@ Vista del comprador: la separación figura como Pago verificado, el comprobante 
 
 El contrato preliminar se lee dentro de la aplicación, con las partes, el lote, el precio, la separación, el financiamiento según la cotización N.° 13 y la cláusula de firma electrónica. La casilla de conformidad permanece deshabilitada hasta recorrer el contrato completo (US-21 y US-22).
 
-<a id="figura-4-90"></a>
+<a id="figura-4-95"></a>
 
-**Figura 4.90**
+**Figura 4.95**
 
 *Lectura del contrato dentro de la aplicación (US-21, US-22)*
 
@@ -2516,9 +2625,9 @@ El contrato preliminar se lee dentro de la aplicación, con las partes, el lote,
 
 Conformidad preliminar registrada el 30/11/2026 a las 22:56; la acción Leer y dar conformidad deja de mostrarse (US-22).
 
-<a id="figura-4-91"></a>
+<a id="figura-4-96"></a>
 
-**Figura 4.91**
+**Figura 4.96**
 
 *Conformidad registrada (US-22)*
 
@@ -2528,9 +2637,9 @@ Conformidad preliminar registrada el 30/11/2026 a las 22:56; la acción Leer y d
 
 Mis lotes consolida los dos lotes de la cuenta: S/ 18,000.00 invertidos, S/ 150,907.22 de saldo pendiente y el avance global de pago (US-27).
 
-<a id="figura-4-92"></a>
+<a id="figura-4-97"></a>
 
-**Figura 4.92**
+**Figura 4.97**
 
 *Consolidación de los lotes del comprador (US-27)*
 
@@ -2540,9 +2649,9 @@ Mis lotes consolida los dos lotes de la cuenta: S/ 18,000.00 invertidos, S/ 150,
 
 Estado de cuenta de EXPO-A05, abierto al emitirse el contrato: 0 % pagado, saldo de S/ 94,762.24 y cuotas de S/ 1,579.37 desde el 30/12/2026, cada una con su acción de pago (US-23).
 
-<a id="figura-4-93"></a>
+<a id="figura-4-98"></a>
 
-**Figura 4.93**
+**Figura 4.98**
 
 *Estado de cuenta y cuotas (US-23)*
 
@@ -2552,9 +2661,9 @@ Estado de cuenta de EXPO-A05, abierto al emitirse el contrato: 0 % pagado, saldo
 
 El certificado de no adeudo de EXPO-A05 se rechaza mientras quede saldo e indica el monto exacto que falta pagar (US-26).
 
-<a id="figura-4-94"></a>
+<a id="figura-4-99"></a>
 
-**Figura 4.94**
+**Figura 4.99**
 
 *Certificado de no adeudo con saldo pendiente (US-26)*
 
@@ -2562,65 +2671,123 @@ El certificado de no adeudo de EXPO-A05 se rechaza mientras quede saldo e indica
   <img src="../assets/sprint3/flutter-no-debt-refusal.jpeg" alt="Aviso Te falta pagar S/ 94,762.24, moras incluidas, para obtener el certificado de no adeudo" width="300" style="max-width: 100%; height: auto;" />
 </p>
 
-**Condiciones de ejecución.** Los Web Services corresponden al commit de la rama main desplegada en Render (https://inmonode-backend.onrender.com/api/v1). La aplicación Flutter corresponde a InmoNode-Flutter 0.3.1 (versionCode 4), compilada en modo release desde el commit [05cc0d8](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/05cc0d8), integrado en `main` con los pull requests #11 y #12. La aplicación Android corresponde a InmoNode-Mobile 1.2.0 (versionCode 3), compilada en modo release desde la rama `main` en el commit [ef41327](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/ef41327). Se instaló el 30 de noviembre de 2026 en un HONOR RKY-LX3 con Android 14 y se usó con la cuenta de agente de campo de producción. Las figuras 4.68 a 4.76 se capturaron ese día entre las 22:11 y las 22:17. El voucher es una imagen de prueba marcada «sin validez» y el borrador de la separación se descartó sin sincronizarlo. La aplicación Flutter se instaló el mismo día en ese dispositivo, y las figuras 4.77 a 4.94 se capturaron entre las 22:41 y las 22:57 con la cuenta de comprador de prueba y la cuenta de finanzas de producción. El comprobante de EXPO-A05 también es una imagen de prueba marcada «sin validez»; la separación, el comprobante, el contrato y la conformidad quedaron registrados en producción como datos de prueba, y no se pagó ninguna cuota. Los datos mostrados son datos de prueba.
+**Condiciones de ejecución.** Los Web Services corresponden al commit de la rama main desplegada en Render (https://inmonode-backend.onrender.com/api/v1). La aplicación Flutter corresponde a InmoNode-Flutter 0.3.1 (versionCode 4), compilada en modo release desde el commit [05cc0d8](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/05cc0d8), integrado en `main` con los pull requests #11 y #12. La aplicación Android corresponde a InmoNode-Mobile 1.2.0 (versionCode 3), compilada en modo release desde la rama `main` en el commit [ef41327](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/commit/ef41327). Se instaló el 30 de noviembre de 2026 en un HONOR RKY-LX3 con Android 14 y se usó con la cuenta de agente de campo de producción. Las figuras 4.73 a 4.81 se capturaron ese día entre las 22:11 y las 22:17. El voucher es una imagen de prueba marcada «sin validez» y el borrador de la separación se descartó sin sincronizarlo. La aplicación Flutter se instaló el mismo día en ese dispositivo, y las figuras 4.82 a 4.99 se capturaron entre las 22:41 y las 22:57 con la cuenta de comprador de prueba y la cuenta de finanzas de producción. El comprobante de EXPO-A05 también es una imagen de prueba marcada «sin validez»; la separación, el comprobante, el contrato y la conformidad quedaron registrados en producción como datos de prueba, y no se pagó ninguna cuota. Los datos mostrados son datos de prueba.
 
 
 ##### 4.2.3.7. Services Documentation Evidence for Sprint Review
 
-En el Sprint 3 se documentaron con OpenAPI 3.1 los endpoints de los Web Services relacionados con el alcance del Sprint: sincronización de campo, verificación de comprobantes, emisión y conformidad del contrato, reservas del comprador, estado de cuenta, pagos y certificado de no adeudo. La documentación se genera con springdoc-openapi a partir de las anotaciones de los controladores y está publicada en Swagger UI del servicio desplegado en Render: https://inmonode-backend.onrender.com/swagger-ui/index.html. Cada operación declara sus parámetros, el esquema del body, los códigos de respuesta y el acceso requerido. Las operaciones protegidas utilizan el esquema bearerAuth, por lo que se invocan con la cabecera Authorization: Bearer <token>, obtenida en POST /api/v1/auth/login, y con el rol correspondiente (BUYER, FIELD_AGENT, CATALOG_ADMIN o FINANCE_ADMIN).
+En el Sprint 3 se documentaron con OpenAPI 3.1 los endpoints de los Web Services relacionados con el alcance del Sprint: la sincronización de campo con las condiciones de negociación y el documento de identidad del comprador, el perfil del comprador y la separación web, la verificación de comprobantes, el ciclo del contrato (generación del PDF, emisión, co-propietario, conformidad y firma electrónica), el estado de cuenta, el pago en línea de cuotas, el certificado de no adeudo y las fotografías de los proyectos. La documentación se genera con springdoc-openapi a partir de las anotaciones de los controladores y está publicada en el Swagger UI del servicio desplegado en Render: https://inmonode-backend.onrender.com/swagger-ui/index.html. El documento OpenAPI, disponible en `/v3/api-docs`, reúne 52 rutas en 15 grupos. Cada operación declara sus parámetros y el esquema del body, y su descripción precisa el acceso requerido y las respuestas de éxito y de error. Las operaciones protegidas utilizan el esquema bearerAuth, por lo que se invocan con la cabecera `Authorization: Bearer <token>`, obtenida en `POST /api/v1/auth/login`, y con el rol correspondiente (BUYER, FIELD_AGENT, CATALOG_ADMIN o FINANCE_ADMIN).
 
-La URL base es https://inmonode-backend.onrender.com y todas las rutas son relativas a /api/v1. Por usar el plan gratuito de Render, la primera solicitud puede tardar mientras arranca el servicio.
+La URL base es https://inmonode-backend.onrender.com. Las rutas de negocio comienzan con `/api/v1` y la verificación de disponibilidad está en `/health`. Por usar el plan gratuito de Render, la primera solicitud puede tardar mientras arranca el servicio.
 
+La [Figura 4.100](#figura-4-100) y la [Figura 4.101](#figura-4-101) muestran en Swagger UI los grupos de operaciones del Sprint, con el resumen de cada operación y la historia de usuario que cita. El candado indica que la operación requiere el token bearerAuth.
+
+<a id="figura-4-100"></a>
+
+**Figura 4.100**
+
+*Operaciones de sincronización de campo y de verificación en el Swagger UI desplegado en Render*
+
+<p align="center">
+  <img src="../assets/sprint3/swagger-field-sync-verifications.png" alt="Swagger UI de InmoNode-Backend 0.0.1-SNAPSHOT con OAS 3.1 y los grupos Field sync y Verifications con sus siete operaciones protegidas" width="1000" style="max-width: 100%; height: auto;" />
+</p>
+
+<a id="figura-4-101"></a>
+
+**Figura 4.101**
+
+*Operaciones de separación web y de contratos en el Swagger UI desplegado en Render*
+
+<p align="center">
+  <img src="../assets/sprint3/swagger-separation-contracts.png" alt="Swagger UI con los grupos Separation requests y Contracts y sus doce operaciones protegidas" width="1000" style="max-width: 100%; height: auto;" />
+</p>
+
+En la [Figura 4.100](#figura-4-100), el resumen del rechazo de evidencias cita US-25, la historia del historial de recibos, mientras que la [Tabla 4.40](#tabla-4-40) lo asocia con US-54, la historia de la verificación financiera en el Product Backlog. La tabla presenta los endpoints documentados para el alcance del Sprint, con el acceso, los parámetros y las respuestas que declara cada operación.
+
+<a id="tabla-4-40"></a>
+
+**Tabla 4.40**
+
+*Endpoints de los Web Services documentados para el Sprint 3*
 
 | Verbo | Endpoint | Acción implementada | Parámetros | Response y explicación | Documentación |
 |---|---|---|---|---|---|
-| POST | /api/v1/field-sync/reservations | Recibir prospectos y reservas sincronizados desde la app de campo (US-04, US-11, US-12) | Token FIELD_AGENT. Body JSON con prospects y reservations. | 201 con el resultado individual de cada prospecto y reserva: SYNCED, CONFLICT o DUPLICATE. 400 si el payload es inválido, sin guardar datos (ejemplo A). | https://inmonode-backend.onrender.com/swagger-ui/index.html |
-| GET | /api/v1/field-sync/catalog | Descargar el catálogo completo o incremental para uso offline (US-02, US-05) | Token FIELD_AGENT. Query opcional: projectId, syncToken. | 200 con proyectos, lotes con polígono y un nuevo syncToken. Con syncToken devuelve solo los lotes modificados. 401 sin token. | https://inmonode-backend.onrender.com/swagger-ui/index.html |
-| GET | /api/v1/field-sync/evidence-decisions | Consultar las decisiones del back-office sobre las evidencias del agente (US-54) | Token FIELD_AGENT. Query: updatedSince. | 200 con el estado de la reserva, el resubmissionDeadline y la decisión y el motivo de cada evidencia. | https://inmonode-backend.onrender.com/swagger-ui/index.html |
-| GET | /api/v1/verifications/pending | Listar la cola de verificación financiera (US-54) | Token del back-office. | 200 con las evidencias de pago y las solicitudes de vinculación pendientes. 401 sin token, 403 con otro rol. | https://inmonode-backend.onrender.com/swagger-ui/index.html |
-| POST | /api/v1/verifications/{evidenceId}/approve | Aprobar una evidencia de pago (US-54) | evidenceId en la ruta. Token del back-office. | 200 con la evidencia aprobada. Si cubre el monto inicial, la reserva pasa a VERIFIED y el lote a RESERVED (ejemplo B). | https://inmonode-backend.onrender.com/swagger-ui/index.html |
-| POST | /api/v1/verifications/{evidenceId}/reject | Rechazar una evidencia de pago (US-54) | evidenceId en la ruta. Body con el motivo. | 200 con la evidencia rechazada y el plazo de subsanación de 24 horas (resubmissionDeadline). | https://inmonode-backend.onrender.com/swagger-ui/index.html |
-| POST | /api/v1/reservations/{reservationId}/contracts | Emitir el contrato preliminar (US-21) | reservationId en la ruta. Token del back-office. | 201 con el contrato emitido con las condiciones de financiamiento acordadas. Requiere verificación financiera previa. | https://inmonode-backend.onrender.com/swagger-ui/index.html |
-| POST | /api/v1/contracts/{contractId}/acknowledgment | Registrar la conformidad preliminar del comprador (US-22) | contractId en la ruta. Token BUYER. | 200 con el registro de la conformidad. | https://inmonode-backend.onrender.com/swagger-ui/index.html |
-| POST | /api/v1/reservations/{reservationId}/co-owner | Designar co-titular antes de emitir el contrato (US-28) | reservationId en la ruta. Body con los datos del co-titular. | 200 con la reserva actualizada. Si ya existe contrato, se rechaza porque requiere una adenda legal. | https://inmonode-backend.onrender.com/swagger-ui/index.html |
-| GET | /api/v1/buyers/me/reservations | Consultar las reservas del comprador autenticado (US-25) | Token BUYER. | 200 con las reservas y el estado de sus evidencias de pago (ejemplo C). | https://inmonode-backend.onrender.com/swagger-ui/index.html |
-| GET | /api/v1/reservations/{reservationId}/payment-evidences | Consultar las evidencias de pago con decisión y motivo (US-25) | reservationId en la ruta. Token BUYER. | 200 con el estado, el motivo de rechazo y la fecha de revisión de cada evidencia. | https://inmonode-backend.onrender.com/swagger-ui/index.html |
-| GET | /api/v1/account-statements/{accountStatementId} | Consultar el estado de cuenta (US-23) | accountStatementId en la ruta. Token BUYER. | 200 con saldo, cuotas y cronograma. | https://inmonode-backend.onrender.com/swagger-ui/index.html |
-| POST | /api/v1/account-statements/{accountStatementId}/installments/{number}/payment-intents | Iniciar el pago de una cuota sin acreditarla (US-23) | Ruta: accountStatementId y number. Cabecera Idempotency-Key. Token BUYER. | 201 con el token de pago de la pasarela. No modifica el saldo. Repetir la clave devuelve la intención vigente. | https://inmonode-backend.onrender.com/swagger-ui/index.html |
-| GET | /api/v1/account-statements/{accountStatementId}/no-debt-certificate | Generar el certificado de no adeudo (US-26) | accountStatementId en la ruta. Token BUYER. | 200 con el PDF si la cuenta está pagada por completo. En caso contrario se rechaza e informa el saldo pendiente. | https://inmonode-backend.onrender.com/swagger-ui/index.html |
-| POST | /api/v1/payment-gateway/webhooks | Recibir las notificaciones de cobro de la pasarela de pago | Body de la pasarela y firma del proveedor cuando la incluye. | 200. Solo procesa notificaciones auténticas: confirma el cobro en la pasarela antes de acreditarlo. | https://inmonode-backend.onrender.com/swagger-ui/index.html |
+| POST | /api/v1/field-sync | Sincronizar los prospectos y las separaciones registrados sin conexión, con las condiciones de negociación (US-11, US-12, US-32, US-58) | Token FIELD_AGENT. Body JSON con `prospects` y `reservations`; cada reserva admite `discountAmount`, `bonus` y `negotiationNotes`. | 201 con un resultado por reserva: SYNCED (lote bloqueado por 24 horas), CONFLICT (otra operación tomó el lote antes) o DUPLICATE (reenvío ya procesado). Un payload inválido, incluido un descuento que alcanza el precio del lote, produce 400 y no guarda nada (ejemplo A). | [Swagger UI](https://inmonode-backend.onrender.com/swagger-ui/index.html#/Field%20sync/sync) |
+| GET | /api/v1/field-sync/portfolio | Descargar el portafolio para el trabajo sin conexión (US-02, US-39) | Token FIELD_AGENT. Cabecera opcional `If-None-Match` con el ETag recibido. | 200 con los proyectos publicados, sus reglas de financiamiento y sus lotes en GeoJSON. Si el portafolio no cambió, 304 sin cuerpo. | [Swagger UI](https://inmonode-backend.onrender.com/swagger-ui/index.html#/Field%20sync/getPortfolio) |
+| POST | /api/v1/field-sync/reservations/{transactionId}/identity-document | Registrar la foto del documento de identidad del comprador en una separación de campo (US-59) | Token FIELD_AGENT. `transactionId` en la ruta. Body con `documentId`, `contentType` y `sizeBytes`, los mismos usados al pedir la URL de carga en `.../identity-document/upload-url`. | 201 con RECEIVED, o DUPLICATE si la foto ya estaba registrada. 400 IDENTITY_DOCUMENT_FILE_NOT_UPLOADED si el archivo no está en el repositorio. | [Swagger UI](https://inmonode-backend.onrender.com/swagger-ui/index.html#/Field%20sync/register_1) |
+| PUT | /api/v1/buyer-profile | Registrar o corregir los datos del comprador antes de su primera separación web (US-19) | Token BUYER. Body con `documentType` (DNI o RUC), `documentNumber`, `fullName`, `phone` e `identityDocument`, obligatorio la primera vez. | 200 con los datos guardados. 400 VALIDATION_ERROR sin la foto del documento en el primer registro. | [Swagger UI](https://inmonode-backend.onrender.com/swagger-ui/index.html#/Separation%20requests/save) |
+| POST | /api/v1/lots/{lotId}/separation-requests | Solicitar la separación web de un lote (US-19) | Token BUYER. `lotId` en la ruta. Body con `quotationId`, una cotización vigente del mismo lote. | 201 con estado BLOCKED: el lote queda retenido por una hora. 409 LOT_CONFLICT si otra operación tomó el lote; 422 BUYER_PROFILE_REQUIRED sin los datos del comprador. | [Swagger UI](https://inmonode-backend.onrender.com/swagger-ui/index.html#/Separation%20requests/requestSeparation) |
+| GET | /api/v1/verifications/pending | Listar la cola de verificación financiera con paginación (US-54, US-46) | Token FINANCE_ADMIN. Query `page` (desde 1) y `limit` (20 por defecto, máximo 100). | 200 con las evidencias pendientes, la más antigua primero, y el total en `totalCount` y en la cabecera `Total-Count`. 400 con valores no positivos; 401 sin token ([Figura 4.103](#figura-4-103)). | [Swagger UI](https://inmonode-backend.onrender.com/swagger-ui/index.html#/Verifications/getPending) |
+| POST | /api/v1/verifications/{evidenceId}/approve | Aprobar una evidencia de pago (US-54) | Token FINANCE_ADMIN. `evidenceId` en la ruta. Body opcional con `note`. | 200: la reserva pasa a VERIFIED y el lote a RESERVED (ejemplo B). 422 si la evidencia llegó tarde, no cubre la inicial o está en otra moneda; 409 si ya fue decidida. | [Swagger UI](https://inmonode-backend.onrender.com/swagger-ui/index.html#/Verifications/approve) |
+| POST | /api/v1/verifications/{evidenceId}/reject | Rechazar una evidencia de pago con su motivo (US-54) | Token FINANCE_ADMIN. `evidenceId` en la ruta. Body con `reason`. | 200: el solicitante ve el motivo. Si era la única evidencia en revisión, la reserva vuelve a BLOCKED y el lote se retiene por una nueva ventana (24 horas en campo, 1 hora en web) para el comprobante sustituto. | [Swagger UI](https://inmonode-backend.onrender.com/swagger-ui/index.html#/Verifications/reject) |
+| GET | /api/v1/reservations/{transactionId}/payment-evidences | Consultar el historial de evidencias de pago de una reserva (US-25, US-46) | Token del comprador web o del agente de campo que hizo la reserva. `transactionId` en la ruta; query `page` y `limit`. | 200 con las evidencias: las aprobadas, con un enlace al voucher válido por 10 minutos; las rechazadas, con el motivo (ejemplo C). 404 RESERVATION_NOT_FOUND si la reserva es de otra persona. | [Swagger UI](https://inmonode-backend.onrender.com/swagger-ui/index.html#/Reservations/getPaymentEvidences) |
+| GET | /api/v1/contracts/to-issue | Listar los contratos por emitir (US-21) | Token FINANCE_ADMIN. Query `page` y `limit`. | 200 con las reservas web verificadas que aún no tienen contrato, cada una con su comprador, proyecto, lote y co-propietario. | [Swagger UI](https://inmonode-backend.onrender.com/swagger-ui/index.html#/Contracts/getToIssue) |
+| POST | /api/v1/reservations/{transactionId}/contract/document-requests | Generar en segundo plano el PDF del contrato (US-45) | Token FINANCE_ADMIN. `transactionId` en la ruta. | 202 con la solicitud PROCESSING y su `statusUrl`; `GET /api/v1/document-requests/{requestId}` responde READY con el enlace de descarga o FAILED con el motivo. 409 CONTRACT_CONFLICT si el contrato ya fue emitido. | [Swagger UI](https://inmonode-backend.onrender.com/swagger-ui/index.html#/Contracts/requestDocument) |
+| POST | /api/v1/reservations/{transactionId}/contract | Emitir el contrato con el PDF generado o subido (US-21) | Token FINANCE_ADMIN. `transactionId` en la ruta. Body con `documentId` y `sizeBytes`. | 201: el comprador puede leer y descargar el contrato. 400 CONTRACT_FILE_NOT_UPLOADED si el PDF no está en el repositorio o su tamaño difiere. | [Swagger UI](https://inmonode-backend.onrender.com/swagger-ui/index.html#/Contracts/issue) |
+| POST | /api/v1/reservations/{transactionId}/co-owner | Designar o actualizar el co-propietario antes de la emisión (US-28) | Token BUYER, en su propia reserva web. Body con `fullName`, `documentType` (DNI, RUC, CE o PASSPORT) y `documentNumber`. | 200 al registrar al co-propietario. Después de la emisión responde 409, porque el cambio requiere una adenda legal. | [Swagger UI](https://inmonode-backend.onrender.com/swagger-ui/index.html#/Contracts/add) |
+| POST | /api/v1/contracts/{contractId}/acknowledgment | Registrar la conformidad preliminar del comprador (US-22) | Token BUYER. `contractId` en la ruta. | 200: registra la fecha de la conformidad; repetirla conserva la primera fecha. 404 CONTRACT_NOT_FOUND si el contrato es de otra persona. | [Swagger UI](https://inmonode-backend.onrender.com/swagger-ui/index.html#/Contracts/acknowledge) |
+| POST | /api/v1/contracts/{contractId}/signature-request | Reenviar un contrato a firma electrónica (US-56) | Token FINANCE_ADMIN. `contractId` en la ruta. | 202 con la solicitud PENDING. El primer envío a DocuSeal es automático tras la emisión, con 8 intentos de espera creciente; esta operación se usa cuando se agotan o el comprador rechaza la firma. 409 SIGNATURE_CONFLICT si ya está firmado. | [Swagger UI](https://inmonode-backend.onrender.com/swagger-ui/index.html#/Contracts/requestSignature) |
+| POST | /api/v1/webhooks/docuseal | Recibir las notificaciones de firma de DocuSeal (US-56) | Sin token. Cabecera `X-Docuseal-Signature` con un HMAC-SHA256 del cuerpo; se rechaza pasados 5 minutos. | 200 para toda notificación auténtica: tras confirmar la firma con DocuSeal, guarda la hoja firmada y el lote pasa a SOLD. 400 INVALID_WEBHOOK_SIGNATURE si no está firmada por DocuSeal. | [Swagger UI](https://inmonode-backend.onrender.com/swagger-ui/index.html#/Webhooks/receiveDocuSeal) |
+| GET | /api/v1/reservations/{transactionId}/account-statement | Consultar el estado de cuenta de una reserva (US-23, US-24) | Token BUYER. `transactionId` en la ruta. | 200 con la inicial, las cuotas mensuales (amortización francesa), lo pagado, el saldo, el avance y `dueSoon` para una cuota que vence en 5 días o ya venció. 404 antes de la emisión del contrato. | [Swagger UI](https://inmonode-backend.onrender.com/swagger-ui/index.html#/Reservations/getAccountStatement) |
+| GET | /api/v1/account-statements | Consolidar los lotes del comprador (US-27) | Token BUYER. | 200 con el total invertido, la deuda y el avance por moneda, y cada lote con su saldo, sus cuotas vencidas y su próxima cuota. | [Swagger UI](https://inmonode-backend.onrender.com/swagger-ui/index.html#/Account%20statements/getMine) |
+| POST | /api/v1/account-statements/{accountStatementId}/installments/{installmentNumber}/payment-intents | Iniciar el pago en línea de una cuota con Stripe (US-55) | Token BUYER. Ruta con `accountStatementId` e `installmentNumber`; cabecera `Idempotency-Key`. | 201 con el `clientSecret` y la `publishableKey` del formulario de Stripe; 200 si el cobro ya estaba abierto o se repite la clave. No marca la cuota como pagada: el resultado se consulta con `GET .../payment-intents/{paymentIntentId}`. 409 si la cuota ya está pagada. | [Swagger UI](https://inmonode-backend.onrender.com/swagger-ui/index.html#/Installment%20payments/start) |
+| POST | /api/v1/webhooks/stripe | Recibir las notificaciones de cobro de Stripe (US-55) | Sin token. Cabecera `Stripe-Signature`; se rechaza pasados 5 minutos. | 200 para toda notificación auténtica: `payment_intent.succeeded` acredita la cuota una sola vez, tras confirmar el cobro con Stripe. 400 INVALID_WEBHOOK_SIGNATURE si no está firmada por Stripe. | [Swagger UI](https://inmonode-backend.onrender.com/swagger-ui/index.html#/Webhooks/receiveStripe) |
+| GET | /api/v1/account-statements/{accountStatementId}/no-debt-certificate | Descargar el certificado de no adeudo (US-26) | Token BUYER. `accountStatementId` en la ruta. | 200 con el PDF cuando la cuenta no debe nada, incluidas las moras. Mientras haya deuda, 422 BUSINESS_RULE_VIOLATION con el saldo exacto. | [Swagger UI](https://inmonode-backend.onrender.com/swagger-ui/index.html#/Account%20statements/downloadNoDebtCertificate) |
+| POST | /api/v1/projects/{projectId}/images | Registrar una fotografía en la galería del proyecto (US-57) | Token CATALOG_ADMIN. Body con `imageId`, `contentType` y `sizeBytes`, los mismos usados al pedir la URL de carga en `.../images/upload-url`. | 201 con RECEIVED, o DUPLICATE si la imagen ya estaba registrada; desde entonces aparece en `GET /api/v1/projects/{projectId}`. 400 PROJECT_IMAGE_FILE_NOT_UPLOADED si el archivo no está en el repositorio. | [Swagger UI](https://inmonode-backend.onrender.com/swagger-ui/index.html#/Projects/register) |
 
-**Sintaxis de llamada y ejemplos de response.** Los ejemplos A a C usan datos de muestra y corresponden a la estructura documentada en Swagger UI.
+**Sintaxis de llamada y ejemplos de response.** Los ejemplos A a C usan datos de muestra y siguen el contrato documentado en Swagger UI.
 
-A. Sincronización de una reserva de campo (US-11). Request de referencia:
+A. Sincronización de una separación de campo con condiciones de negociación (US-11, US-58):
 
 ```bash
-curl -X POST "[https://inmonode-backend.onrender.com/api/v1/field-sync/reservations](https://inmonode-backend.onrender.com/api/v1/field-sync/reservations)" \
+curl -X POST "https://inmonode-backend.onrender.com/api/v1/field-sync" \
   -H "Authorization: Bearer <token>" -H "Content-Type: application/json" \
-  -d '{"prospects":[{"id":"11111111-1111-4111-8111-111111111111","document":"12345678","fullName":"Ana Quispe","phone":"+51 987654321"}],
-       "reservations":[{"id":"22222222-2222-4222-8222-222222222222","lotId":2,"prospectId":"11111111-1111-4111-8111-111111111111","initialAmount":1500.00,"reservedAt":"2026-11-24T08:05:00Z"}]}'
+  -d '{"prospects":[{"id":"11111111-1111-4111-8111-111111111111","document":"12345678","fullName":"Ana Quispe","phone":"+51987654321","registeredAt":"2026-11-24T08:00:00Z"}],
+       "reservations":[{"id":"22222222-2222-4222-8222-222222222222","lotId":2,"prospectId":"11111111-1111-4111-8111-111111111111","initialAmount":1500.00,"reservedAt":"2026-11-24T08:05:00Z","discountAmount":2000.00,"bonus":"Cerco perimétrico","negotiationNotes":"Descuento autorizado por la gerencia comercial"}]}'
 ```
 
-Un resultado SYNCED incluye el estado de la reserva y el vencimiento del bloqueo del lote. CONFLICT indica que el lote ya no estaba disponible y aporta el motivo. DUPLICATE indica un reenvío idempotente del mismo UUID. Un payload estructuralmente inválido produce 400 y no guarda ningún registro.
+La respuesta 201 trae un resultado por reserva. SYNCED indica que la reserva quedó registrada con sus condiciones de negociación y que el lote se bloqueó por 24 horas; CONFLICT, que otra operación tomó el lote antes, para que la aplicación revierta el lote y avise al agente; y DUPLICATE, que el mismo id ya se había procesado. Las reservas aceptadas se conservan aunque otras del mismo envío tengan conflicto. Un payload estructuralmente inválido, o un descuento que alcanza el precio del lote, produce 400 y no guarda ningún registro.
 
 B. Aprobación de una evidencia de pago (US-54):
 
 ```bash
-curl -X POST "[https://inmonode-backend.onrender.com/api/v1/verifications/](https://inmonode-backend.onrender.com/api/v1/verifications/)<evidenceId>/approve" \
-  -H "Authorization: Bearer <token>"
+curl -X POST "https://inmonode-backend.onrender.com/api/v1/verifications/<evidenceId>/approve" \
+  -H "Authorization: Bearer <token>" -H "Content-Type: application/json" \
+  -d '{"note":"Monto y código de operación conformes"}'
 ```
 
-La respuesta 200 devuelve la evidencia con estado aprobado. Si la suma de evidencias aprobadas cubre el monto inicial esperado, la reserva pasa a VERIFIED y el lote a RESERVED, lo que habilita la emisión del contrato. Una aprobación sobre una reserva ya verificada conserva su estado.
+La respuesta 200 confirma la aprobación: la reserva pasa a VERIFIED y el lote a RESERVED, y una reserva web entra en la cola de `GET /api/v1/contracts/to-issue`. Si la evidencia llegó fuera de plazo, no cubre la inicial o está en otra moneda, la respuesta es 422 BUSINESS_RULE_VIOLATION y la evidencia debe rechazarse; si ya fue decidida, la respuesta es 409 PAYMENT_EVIDENCE_CONFLICT.
 
-C. Consulta de las reservas del comprador (US-25):
+C. Consulta del historial de evidencias de pago de una reserva (US-25):
 
 ```bash
-curl -X GET "[https://inmonode-backend.onrender.com/api/v1/buyers/me/reservations](https://inmonode-backend.onrender.com/api/v1/buyers/me/reservations)" \
+curl -X GET "https://inmonode-backend.onrender.com/api/v1/reservations/<transactionId>/payment-evidences?page=1&limit=20" \
   -H "Authorization: Bearer <token>"
 ```
 
-La respuesta 200 lista las reservas de la cuenta autenticada con el estado de cada una (por ejemplo BLOCKED, PENDING_VERIFICATION, REJECTED o VERIFIED) y, para cada evidencia de pago, su decisión y el motivo de rechazo, incluso antes de que exista contrato. Sin token devuelve 401.
+La respuesta 200 lista las evidencias de la reserva, la más antigua primero, con el total en `totalCount` y en la cabecera `Total-Count`. Las aprobadas incluyen un enlace al voucher válido por 10 minutos y las rechazadas, el motivo; tras un rechazo, `waitingUntil` indica el plazo para enviar un comprobante sustituto con el mismo `reservationId`.
 
+**Respuestas del servicio desplegado.** La [Figura 4.102](#figura-4-102) y la [Figura 4.103](#figura-4-103) muestran respuestas reales obtenidas el 1 de diciembre de 2026 con la opción *Try it out* de Swagger UI. `GET /health`, una operación pública, responde 200 con la API y la base de datos disponibles. `GET /api/v1/verifications/pending`, invocada sin token, responde 401 UNAUTHORIZED, lo que comprueba que las operaciones protegidas exigen autenticación. Las operaciones con datos de compradores o del back-office no se ejecutaron con credenciales sobre el entorno de producción, por lo que sus respuestas se describen con el contrato documentado y los ejemplos A a C.
+
+<a id="figura-4-102"></a>
+
+**Figura 4.102**
+
+*Respuesta 200 de GET /health en el Swagger UI desplegado en Render*
+
+<p align="center">
+  <img src="../assets/sprint3/swagger-health-200.png" alt="Try it out de GET /health con el comando curl, la URL de la solicitud y la respuesta 200 con status UP y la base de datos y la API disponibles" width="1000" style="max-width: 100%; height: auto;" />
+</p>
+
+<a id="figura-4-103"></a>
+
+**Figura 4.103**
+
+*Respuesta 401 de GET /api/v1/verifications/pending sin token en el Swagger UI desplegado en Render*
+
+<p align="center">
+  <img src="../assets/sprint3/swagger-verifications-401.png" alt="Try it out de GET /api/v1/verifications/pending con page 1 y limit 20, sin token, y la respuesta 401 UNAUTHORIZED" width="1000" style="max-width: 100%; height: auto;" />
+</p>
 
 
 ##### 4.2.3.8. Software Deployment Evidence for Sprint Review
@@ -2644,11 +2811,11 @@ En el Sprint 3 se distribuyeron con Firebase App Distribution las dos aplicacion
 
 **Contenido de las releases.** Según sus notas, la versión 0.3.0 de InmoNode Portal incorpora, para el comprador, la separación de lotes con sus datos y la foto de su documento, la carga de comprobantes, la lectura y aceptación del contrato, el estado de cuenta, las alertas de cuotas, los recibos validados, el certificado de no adeudo, Mis lotes y el co-propietario; para el back-office, la verificación de comprobantes y los contratos por emitir. La versión 0.3.1 espera por sí sola la confirmación de la pasarela al pagar una cuota y deja de ofrecer un segundo pago; en la web, permite descargar contratos, comprobantes y fotos de documentos. La versión 1.2.1 de InmoNode Campo cambia el ícono de lanzador por uno oscuro, para distinguir la aplicación de campo del portal del comprador, y se instala sobre la 1.2.0 conservando la sesión y los datos sin conexión.
 
-La [Figura 4.95](#figura-4-95) muestra en la consola de Firebase la release 1.2.1 (4) de InmoNode Campo con su grupo de verificadores NovaCorp, y la [Figura 4.96](#figura-4-96) muestra las tres releases de InmoNode Portal. Ambas capturas se tomaron el 1 de diciembre de 2026; el correo de contacto del proyecto aparece difuminado.
+La [Figura 4.104](#figura-4-104) muestra en la consola de Firebase la release 1.2.1 (4) de InmoNode Campo con su grupo de verificadores NovaCorp, y la [Figura 4.105](#figura-4-105) muestra las tres releases de InmoNode Portal. Ambas capturas se tomaron el 1 de diciembre de 2026; el correo de contacto del proyecto aparece difuminado.
 
-<a id="figura-4-95"></a>
+<a id="figura-4-104"></a>
 
-**Figura 4.95**
+**Figura 4.104**
 
 *Release 1.2.1 de la aplicación de campo en Firebase App Distribution*
 
@@ -2656,9 +2823,9 @@ La [Figura 4.95](#figura-4-95) muestra en la consola de Firebase la release 1.2.
   <img src="../assets/sprint3/firebase-campo-release.jpeg" alt="Consola de Firebase App Distribution con la release 1.2.1 (4) de InmoNode Campo del 30 de noviembre de 2026, invitada, aceptada y descargada por el único verificador del grupo NovaCorp" width="1000" style="max-width: 100%; height: auto;" />
 </p>
 
-<a id="figura-4-96"></a>
+<a id="figura-4-105"></a>
 
-**Figura 4.96**
+**Figura 4.105**
 
 *Releases de la aplicación Flutter en Firebase App Distribution*
 
@@ -2671,7 +2838,72 @@ La [Figura 4.95](#figura-4-95) muestra en la consola de Firebase la release 1.2.
 
 ##### 4.2.3.9. Team Collaboration Insights during Sprint
 
-**Evidencia incorporada en esta revisión.** Becker Caisahuana (`becker693`) es el autor Git del commit [266aaff](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/266aaff6d7378b99d81e75d5b8c23e9c28a3d856) en `feature/sprint-3` de Flutter, con el incremento descrito en la sección 4.2.3.4. Esto acredita una contribución de código en el Sprint 3; no modifica la atribución histórica del Sprint 2 ni demuestra por sí solo revisión por otro integrante o aceptación de todas sus tareas.
+El equipo organizó las responsabilidades del Sprint en la LACX ([Tabla 4.34](#tabla-4-34)) y las tareas en el Sprint Backlog ([Tabla 4.35](#tabla-4-35)). Para contrastar ese plan con la integración efectiva, el 1 de diciembre de 2026 se revisaron las ramas de entrega, las listas de pull requests y los gráficos de contribuidores de GitHub. La [Tabla 4.42](#tabla-4-42) resume los cambios integrados y los autores de commits sin contar los merges, entre el 18 y el 30 de noviembre de 2026 (GMT-5).
+
+<a id="tabla-4-42"></a>
+
+**Tabla 4.42**
+
+*Integración y autoría Git observadas durante el Sprint 3*
+
+| Repositorio y revisión | Integración observada | Commits sin merges en el período | Evidencia |
+|:---|:---|:---|:---|
+| [InmoNode-Mobile](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile), `main` en `e40ac57` | Se fusionaron los [pull requests #6 a #30](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Mobile/pulls?q=is%3Apr+is%3Aclosed): 23 en `develop`, con la integración del flujo de campo con los Web Services, las condiciones de negociación, el documento de identidad y las pruebas, y 2 de `develop` a `main`, con las versiones 1.2.0 y 1.2.1. | AngelRocca: 86. | [Figura 4.68](#figura-4-68) y [Tabla 4.38](#tabla-4-38). |
+| [InmoNode-Flutter](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter), `main` en `a1821ef` | Se fusionaron los [pull requests #7 a #12](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/pulls?q=is%3Apr+is%3Aclosed): 3 en `develop`, con el autoservicio del comprador, la versión 0.3.0 y las correcciones de la revisión, y 3 de `develop` a `main`. | AngelRocca: 46; becker693: 1. | [Figura 4.66](#figura-4-66) y [Tabla 4.36](#tabla-4-36). |
+| [InmoNode-Backend](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend), `main` en `493dbbc` | Se fusionaron los [pull requests #21 a #49](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/pulls?q=is%3Apr+is%3Aclosed): 16 en `develop`, con las funcionalidades y las correcciones, y 13 de `develop` a `main`. | AngelRocca: 34, uno de ellos con el nombre de autor «Angel» (el squash del pull request #42). | [Figura 4.67](#figura-4-67) y [Tabla 4.37](#tabla-4-37). |
+| [InmoNode-Project-Report](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Project-Report), `feature/sprint-3` hasta el commit `1bbe86b` | Se redactaron la planificación y las evidencias del Sprint 3, las correcciones de la AV2 y los registros de los videos. | AngelRocca: 16; becker693: 13; MiaCL-5: 3; breithner1911: 2; Arturo NS: 1. | Historial Git de la rama `feature/sprint-3`. |
+
+Los conteos corresponden al campo *author* de Git en esas revisiones y fechas: no miden horas, participación en revisión ni aportes realizados fuera de los repositorios. No incluyen los commits del informe del 1 de diciembre de 2026, que cierran la redacción de la entrega.
+
+La [Figura 4.106](#figura-4-106), la [Figura 4.107](#figura-4-107) y la [Figura 4.108](#figura-4-108) muestran los gráficos de contribuidores de GitHub de los tres repositorios de código, con su período por defecto de los últimos tres meses. GitHub cuenta solo los commits de la rama por defecto, `main`, y los atribuye a la cuenta vinculada al correo del autor. Por eso los gráficos abarcan también los Sprints 1 y 2 y no coinciden con los conteos de la [Tabla 4.42](#tabla-4-42), que se limitan al Sprint 3. En InmoNode-Mobile, los commits de becker693 se concentran en octubre, cuando se escribió el código del flujo de campo, y los de MRMpro13, la cuenta de Angel Rocca, en las semanas del Sprint 3. En InmoNode-Flutter e InmoNode-Backend, la mayor parte de los commits corresponde a MRMpro13.
+
+<a id="figura-4-106"></a>
+
+**Figura 4.106**
+
+*Contribuidores de InmoNode-Mobile en los últimos tres meses*
+
+<p align="center">
+  <img src="../assets/sprint3/collaboration-mobile-contributors.png" alt="Gráfico de contribuidores de GitHub de InmoNode-Mobile con los commits de becker693 concentrados en octubre y los de MRMpro13 en noviembre" width="1000" style="max-width: 100%; height: auto;" />
+</p>
+
+<a id="figura-4-107"></a>
+
+**Figura 4.107**
+
+*Contribuidores de InmoNode-Flutter en los últimos tres meses*
+
+<p align="center">
+  <img src="../assets/sprint3/collaboration-flutter-contributors.png" alt="Gráfico de contribuidores de GitHub de InmoNode-Flutter con los commits de MRMpro13 y de becker693" width="1000" style="max-width: 100%; height: auto;" />
+</p>
+
+<a id="figura-4-108"></a>
+
+**Figura 4.108**
+
+*Contribuidores de InmoNode-Backend en los últimos tres meses*
+
+<p align="center">
+  <img src="../assets/sprint3/collaboration-backend-contributors.png" alt="Gráfico de contribuidores de GitHub de InmoNode-Backend con los commits de MRMpro13 y uno de becker693" width="1000" style="max-width: 100%; height: auto;" />
+</p>
+
+**Aportes por integrante.** La LACX del Sprint 3 asignó cada aspecto de producto a un líder distinto del autor de la mayor parte de su código. Además, en la retrospectiva del Sprint 2 se acordó que cada integrante integrara su trabajo desde su propia rama mediante pull request y que otro integrante lo revisara ([Tabla 4.33](#tabla-4-33)). Los 60 pull requests del Sprint, 25 de InmoNode-Mobile, 6 de InmoNode-Flutter y 29 de InmoNode-Backend, fueron abiertos e integrados por la cuenta MRMpro13, y ninguno registra revisiones. Los únicos comentarios, en los pull requests #20 y #21 de InmoNode-Mobile, son de la misma cuenta y documentan la verificación en el dispositivo. La [Tabla 4.43](#tabla-4-43) contrasta las tareas asignadas con la evidencia verificable de cada integrante.
+
+<a id="tabla-4-43"></a>
+
+**Tabla 4.43**
+
+*Tareas asignadas y evidencias verificables por integrante en el Sprint 3*
+
+| Integrante | Rol en la LACX y tareas asignadas | Evidencias verificables | Relación con las tareas asignadas |
+|:---|:---|:---|:---|
+| Caisahuana Osores, Becker Junior | Líder del autoservicio del comprador en Flutter; T54, T62, T65 a T71, T75 y T76. | Autor del commit [266aaff](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/266aaff6d7378b99d81e75d5b8c23e9c28a3d856) de InmoNode-Flutter, del 2026-11-27, integrado con el pull request #7: 33 archivos y 1921 líneas agregadas con la separación web, la carga del comprobante, la vista consolidada de lotes, el pago de cuotas, la bandeja de verificación, la carga de fotografías del proyecto y el plano de lotes. Autor de 13 commits del informe del 29 de noviembre, con correcciones de las hipótesis, la validación y las evidencias del Sprint 3. | El commit corresponde a su aspecto y a tareas suyas como T65, T67, T68 y T75; también incluye pantallas de T77 y T80, asignadas a Breithner Perez y Andy Nuñez. Los commits posteriores de la rama, hasta `a1821ef`, tienen como autor a Angel Rocca, igual que T54 y T62 de InmoNode-Mobile. |
+| Capillo Lema, Mía Valentina | Líder de testing; T87 a T92. | Autora de 3 commits del informe, del 29 y el 30 de noviembre, con los registros de los videos App Validation y About-the-Product y la corrección de sus enlaces. | Las pruebas automatizadas de T88 (InmoNode-Mobile), T89 y T90 (InmoNode-Flutter) y T91 (InmoNode-Backend) tienen como autor a Angel Rocca. No registra commits ni revisiones en los repositorios de código. |
+| Nuñez Soto, Andy Arturo | Líder de deployment; T63, T72 a T74, T80, T83, T86 y T93 a T96. | Autor del commit `609b77c` del informe, del 30 de noviembre, con evidencias de ejecución y de documentación de servicios del Sprint 3. | No registra commits ni revisiones en los repositorios de código. Los despliegues en Render y Vercel y las releases de Firebase App Distribution no identifican en los repositorios a quien los ejecutó. |
+| Perez Encarnacion, Breithner Rodolfo | Líder del control financiero y las integraciones; T52, T55, T64, T77 a T79, T81, T82, T84 y T85. | Autor de 2 commits del informe, del 30 de noviembre: `15cc14c`, con la evidencia de desarrollo de Flutter y del backend, y `8c8c2ec`, con la evidencia de pruebas. | Los 34 commits del backend en el Sprint, incluidos los de las ramas de sus tareas (`feature/T52-negotiation-terms`, `feature/T55-identity-document`, `feature/T64-project-images`, `feature/T79-installment-payments`, `feature/T82-contract-signature` y `feature/T84-async-documents`), tienen como autor a Angel Rocca. No registra commits ni revisiones en los repositorios de código. |
+| Rocca Mariaca, Angel Mathias | Líder de la aplicación de campo; T47 a T51, T53 y T56 a T61. | Autor de los 86 commits de InmoNode-Mobile, de 46 de los 47 de InmoNode-Flutter, de los 34 de InmoNode-Backend y de 16 commits del informe en el período. Su cuenta MRMpro13 abrió e integró los 60 pull requests. | Además de sus tareas, es autor del código de tareas asignadas a los otros cuatro integrantes en los tres repositorios. |
+
+La tabla muestra que el acuerdo de la retrospectiva del Sprint 2 no se cumplió. La LACX cambió los líderes de cada aspecto, pero la autoría del código siguió concentrada: un integrante es autor de 166 de los 167 commits de código del Sprint y de la integración de todos los pull requests, sin revisión de otro integrante. Becker Caisahuana es el único otro autor de código, con un commit que reúne pantallas de su aspecto. Los demás integrantes tienen aportes verificables en el informe y en los videos, no en el código ni en la revisión. Los aportes realizados fuera de los repositorios, como el trabajo en pareja, la revisión verbal o la ejecución de los despliegues, no quedan acreditados por esta revisión. Exigir en GitHub la aprobación de otro integrante antes de integrar cada pull request dejaría un registro verificable de la colaboración y reduciría la dependencia de una sola persona.
 
 
 ### 4.3. Validation Interviews
@@ -2699,11 +2931,11 @@ En esta sección se describen las entrevistas de validación desarrolladas con u
 - **Segmento 1:** consulta de la disponibilidad de lotes en el mapa catastral (US-05), registro de un prospecto en campo (US-04) y registro de una separación con la captura del voucher (US-06 y US-07) en la aplicación Android de InmoNode-Mobile.
 - **Segmento 2:** exploración de los proyectos publicados y de sus lotes (US-15) y simulación de financiamiento con su cronograma de cuotas (US-17) en la aplicación Flutter.
 
-**Condiciones de ejecución.** La [Tabla 4.36](#tabla-4-36) identifica la versión de cada aplicación, el dispositivo y el origen de los datos mostrados en las sesiones. También distingue los datos locales o demostrativos de las operaciones que se persistieron en el backend desplegado. Las entrevistas con los agentes se realizaron con InmoNode-Mobile porque, en ese plazo, el equipo construía la versión Flutter del Sprint 2, cuyo alcance cubre el autoservicio del comprador y el back-office del catálogo, pero no el flujo de campo. Esa aplicación Android corresponde al código incorporado durante el Sprint 1 fuera de su alcance. El Sprint 3 la integra con los Web Services y la valida en el dispositivo (tareas T47 a T61).
+**Condiciones de ejecución.** La [Tabla 4.44](#tabla-4-44) identifica la versión de cada aplicación, el dispositivo y el origen de los datos mostrados en las sesiones. También distingue los datos locales o demostrativos de las operaciones que se persistieron en el backend desplegado. Las entrevistas con los agentes se realizaron con InmoNode-Mobile porque, en ese plazo, el equipo construía la versión Flutter del Sprint 2, cuyo alcance cubre el autoservicio del comprador y el back-office del catálogo, pero no el flujo de campo. Esa aplicación Android corresponde al código incorporado durante el Sprint 1 fuera de su alcance. El Sprint 3 la integra con los Web Services y la valida en el dispositivo (tareas T47 a T61).
 
-<a id="tabla-4-36"></a>
+<a id="tabla-4-44"></a>
 
-**Tabla 4.36**
+**Tabla 4.44**
 
 *Condiciones de ejecución de las Validation Interviews*
 
@@ -2721,7 +2953,7 @@ En esta sección se describen las entrevistas de validación desarrolladas con u
 
 #### 4.3.2. Registro de Entrevistas
 
-Para cada entrevista se registran los datos del participante, el enlace a su video individual y la duración de ese video, el tramo que ocupa dentro del video recopilatorio, un cuadro del video y el resumen de sus apreciaciones. El enlace al recopilatorio se encuentra al final de esta sección. Cinco entrevistas aparecen completas en el recopilatorio, por lo que su tramo dura lo mismo que su video individual. De la entrevista 3, en cambio, el recopilatorio incluye un extracto de 02:43, mientras que su video individual dura 04:55. Las figuras 4.97 a 4.102 muestran el cuadro inicial de cada video.
+Para cada entrevista se registran los datos del participante, el enlace a su video individual y la duración de ese video, el tramo que ocupa dentro del video recopilatorio, un cuadro del video y el resumen de sus apreciaciones. El enlace al recopilatorio se encuentra al final de esta sección. Cinco entrevistas aparecen completas en el recopilatorio, por lo que su tramo dura lo mismo que su video individual. De la entrevista 3, en cambio, el recopilatorio incluye un extracto de 02:43, mientras que su video individual dura 04:55. Las figuras 4.109 a 4.114 muestran el cuadro inicial de cada video.
 
 ##### Segmento 1: Agentes Comerciales de Campo
 
@@ -2733,9 +2965,9 @@ Para cada entrevista se registran los datos del participante, el enlace a su vid
   * **Duración del video individual:** 05:08
   * **Tramo en el video recopilatorio:** 00:00:00 a 00:05:08
 
-  <a id="figura-4-97"></a>
+  <a id="figura-4-109"></a>
 
-  **Figura 4.97**
+  **Figura 4.109**
 
   *Cuadro inicial del video de la entrevista 1*
 
@@ -2751,9 +2983,9 @@ Para cada entrevista se registran los datos del participante, el enlace a su vid
   * **Duración del video individual:** 05:41
   * **Tramo en el video recopilatorio:** 00:05:09 a 00:10:50
 
-  <a id="figura-4-98"></a>
+  <a id="figura-4-110"></a>
 
-  **Figura 4.98**
+  **Figura 4.110**
 
   *Cuadro inicial del video de la entrevista 2*
 
@@ -2769,9 +3001,9 @@ Para cada entrevista se registran los datos del participante, el enlace a su vid
   * **Duración del video individual:** 04:55
   * **Tramo en el video recopilatorio:** 00:10:50 a 00:13:33 (extracto de 02:43)
 
-  <a id="figura-4-99"></a>
+  <a id="figura-4-111"></a>
 
-  **Figura 4.99**
+  **Figura 4.111**
 
   *Cuadro inicial del video de la entrevista 3*
 
@@ -2792,9 +3024,9 @@ Las tres participantes de este segmento tienen 19 años, por debajo del rango de
   * **Duración del video individual:** 02:35
   * **Tramo en el video recopilatorio:** 00:13:33 a 00:16:08
 
-  <a id="figura-4-100"></a>
+  <a id="figura-4-112"></a>
 
-  **Figura 4.100**
+  **Figura 4.112**
 
   *Cuadro inicial del video de la entrevista 4*
 
@@ -2811,9 +3043,9 @@ Las tres participantes de este segmento tienen 19 años, por debajo del rango de
   * **Duración del video individual:** 02:06
   * **Tramo en el video recopilatorio:** 00:16:08 a 00:18:14
 
-  <a id="figura-4-101"></a>
+  <a id="figura-4-113"></a>
 
-  **Figura 4.101**
+  **Figura 4.113**
 
   *Cuadro inicial del video de la entrevista 5*
 
@@ -2830,9 +3062,9 @@ Las tres participantes de este segmento tienen 19 años, por debajo del rango de
   * **Duración del video individual:** 02:16
   * **Tramo en el video recopilatorio:** 00:18:15 a 00:20:31
 
-  <a id="figura-4-102"></a>
+  <a id="figura-4-114"></a>
 
-  **Figura 4.102**
+  **Figura 4.114**
 
   *Cuadro inicial del video de la entrevista 6*
 
@@ -2843,7 +3075,7 @@ Las tres participantes de este segmento tienen 19 años, por debajo del rango de
 ##### Resumen General del Análisis de Validaciones
 La síntesis cualitativa de las 6 entrevistas de validación muestra que los participantes comprendieron y aceptaron los flujos mostrados y los consideraron fáciles de usar. Estos resultados tienen tres límites:
 - las sesiones no midieron el tiempo de registro en campo, la conversión ni la pérdida de comprobantes ([Tabla 1.7](Chapter-01.md#tabla-1-7));
-- en el Segmento 1 no se evaluaron la extracción OCR ni la sincronización, y la aplicación funcionó solo con datos locales ([Tabla 4.36](#tabla-4-36));
+- en el Segmento 1 no se evaluaron la extracción OCR ni la sincronización, y la aplicación funcionó solo con datos locales ([Tabla 4.44](#tabla-4-44));
 - las participantes del Segmento 2 no cumplen el rango de edad del perfil.
 
 1. **Segmento 1 (Agentes):** Los tres agentes calificaron como claro el mapa interactivo con códigos de colores para diferenciar lotes disponibles, separados y vendidos. Uno de ellos señaló que esa distinción evita consultar planos impresos y hacer llamadas de confirmación a la central. Los agentes de las entrevistas 2 y 3 valoraron la agilidad y la lógica de los formularios de prospección y de registro de separaciones, y el de la entrevista 1 destacó la captura del voucher en el momento de la separación. Como oportunidades de mejora, sugirieron incorporar campos para el perfil del cliente, el documento de identidad y los acuerdos de negociación especial, soportar planos con geometrías irregulares y enviar al cliente un resumen por WhatsApp. Estas apreciaciones respaldan la comprensión y la aceptación de la interfaz. No demuestran que la aplicación reduzca el tiempo de registro ni las pérdidas de vouchers en campo.
@@ -2862,7 +3094,7 @@ La síntesis cualitativa de las 6 entrevistas de validación muestra que los par
 * **AUDITOR:** Equipo de Desarrollo - InmoNode
 * **CLIENTE(S):** Segmento 1: Azbel Capillo Varillas, Ann Miriam Lema Santillan y Jorge Chacón. Segmento 2: Danella Palacios Jauregui, Shayli Michelle Flores Urbano y Ariana Naomi Capillo Madera.
 
-* **SITE / APP A EVALUAR:** InmoNode: aplicación Android de campo, InmoNode-Mobile en el commit `efc7678`, versión 1.0 (Segmento 1), y aplicación Flutter de compradores, InmoNode-Flutter del Sprint 2, versión 0.2.0+2 (Segmento 2). La [Tabla 4.36](#tabla-4-36) detalla sus condiciones de ejecución.
+* **SITE / APP A EVALUAR:** InmoNode: aplicación Android de campo, InmoNode-Mobile en el commit `efc7678`, versión 1.0 (Segmento 1), y aplicación Flutter de compradores, InmoNode-Flutter del Sprint 2, versión 0.2.0+2 (Segmento 2). La [Tabla 4.44](#tabla-4-44) detalla sus condiciones de ejecución.
 
 **TAREAS A EVALUAR:**
 El alcance de esta evaluación incluye la revisión de la usabilidad de las siguientes tareas:
@@ -2888,11 +3120,11 @@ El alcance de esta evaluación incluye la revisión de la usabilidad de las sigu
 
 ##### TABLA RESUMEN
 
-La [Tabla 4.37](#tabla-4-37) resume los problemas encontrados, su severidad, la heurística o principio que vulneran y la sesión de validación en la que se observaron.
+La [Tabla 4.45](#tabla-4-45) resume los problemas encontrados, su severidad, la heurística o principio que vulneran y la sesión de validación en la que se observaron.
 
-<a id="tabla-4-37"></a>
+<a id="tabla-4-45"></a>
 
-**Tabla 4.37**
+**Tabla 4.45**
 
 *Problemas de la evaluación según heurísticas*
 
@@ -2918,9 +3150,9 @@ La [Tabla 4.37](#tabla-4-37) resume los problemas encontrados, su severidad, la 
 * **Sesión de referencia:** Entrevista 4 (Segmento 2).
 * **Problema:** Durante la validación con los usuarios del Segmento 2 (Compradores e Inversionistas), se observó que la cabecera del detalle de proyectos muestra un icono genérico en lugar de fotografías reales o renders atractivos del entorno, reduciendo el impacto visual y la confianza inicial sobre la urbanización.
 
-<a id="figura-4-103"></a>
+<a id="figura-4-115"></a>
 
-**Figura 4.103**
+**Figura 4.115**
 
 *Cabecera del detalle de proyecto con un icono genérico (Problema #1)*
 
@@ -2936,9 +3168,9 @@ La [Tabla 4.37](#tabla-4-37) resume los problemas encontrados, su severidad, la 
 * **Sesión de referencia:** Entrevistas 4 y 6 (Segmento 2).
 * **Problema:** Los usuarios del Segmento 2 indicaron que tras obtener el cálculo exitoso en el simulador de cuotas, la interfaz no ofrece un botón directo de llamada a la acción para iniciar el proceso de separación del lote ni permite descargar el cronograma detallado en formato PDF para conservarlo como respaldo.
 
-<a id="figura-4-104"></a>
+<a id="figura-4-116"></a>
 
-**Figura 4.104**
+**Figura 4.116**
 
 *Cierre del cronograma de la simulación sin acción de reserva ni de descarga (Problema #2)*
 
