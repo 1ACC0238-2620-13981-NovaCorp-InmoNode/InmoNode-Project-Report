@@ -33,8 +33,6 @@
 
 ## Video App Validation
 
-<a id="video-about-the-product"></a>
-
 El video App Validation consolida las sesiones de validación realizadas con representantes de los segmentos objetivo, quienes interactuaron con las aplicaciones móviles de InmoNode y manifestaron sus observaciones respecto a los flujos evaluados. A través de los registros audiovisuales, se presentan las interacciones de los agentes comerciales de campo y los compradores e inversionistas con las funcionalidades principales de la solución, permitiendo evidenciar sus apreciaciones, fortalezas identificadas y oportunidades de mejora.
 
 **Figura 4.105**
@@ -52,9 +50,10 @@ El video incluye fragmentos de las sesiones de validación realizadas con repres
 
 A partir de la revisión de las entrevistas de validación y la experiencia de uso observada en las sesiones, se consolidó la evaluación heurística de InmoNode considerando las dimensiones de usabilidad, arquitectura de información y diseño inclusivo. Los hallazgos identificados, junto con sus niveles de severidad, heurísticas afectadas y sesiones de referencia, se detallan en la sección 4.3.3. Evaluaciones según heurísticas, incluyendo las oportunidades de mejora propuestas para futuras iteraciones del producto.
 
+<a id="video-about-the-product"></a>
+
 ## Video About-the-Product
 
-<a id="video-about-the-team"></a>
 El video About-the-Product presenta InmoNode como una solución digital orientada a facilitar la gestión comercial inmobiliaria y la experiencia de compradores e inversionistas. A través de una presentación audiovisual breve, se expone el modelo de negocio, las principales funcionalidades de los productos digitales y los beneficios que estos ofrecen a los segmentos objetivo. Asimismo, se incorporan testimonios de participantes de las entrevistas de validación, que permiten reforzar la propuesta de valor desde la perspectiva de los usuarios.
 
 **Figura 4.106**
@@ -69,7 +68,22 @@ El video About-the-Product presenta InmoNode como una solución digital orientad
 
 El video se encuentra incrustado en la sección correspondiente de la Landing Page, permitiendo que los visitantes conozcan las principales características y beneficios de InmoNode.
 
+<a id="video-about-the-team"></a>
+
 ## Video About-the-Team
+
+El video About-the-Team resume el proceso de trabajo de NovaCorp a lo largo del proyecto y presenta a los integrantes del equipo. Hasta el minuto 01:45 recorre las etapas del trabajo: el descubrimiento, con las entrevistas, Lean UX, EventStorming, DDD y el modelo C4; el diseño, con las guías de estilo, la Landing Page y el prototipo en Figma; y la implementación de los Sprints 1 y 2, con los servicios web, la aplicación Flutter y las Validation Interviews, acompañada de pantallas de la aplicación. Desde ese minuto hasta el final, cinco integrantes del equipo intervienen ante cámara.
+
+**Figura 4.107**
+
+*Portada del video About-the-Team de InmoNode*
+
+<p align="center">
+  <img src="../assets/videos/about-the-team.png" alt="Portada del video About-the-Team: NovaCorp presenta InmoNode, plataforma offline-first para la venta y gestión de lotes" width="600" style="max-width: 100%; height: auto;" />
+</p>
+
+- **Enlace OneDrive:** [upc-pre-202602-1acc0238-13981-NovaCorp- about-the-team-TB2.mp4](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231e515_upc_edu_pe/IQDU-NJOjfwFQIEF_Q6kYy5tAZAlgsu5gRXzUEolfklrr4k?e=kYeViC)
+- **Duración:** 09:04
 
 <div style="break-before: page; page-break-before: always;"></div>
 
