@@ -1,5 +1,3 @@
-<div style="break-before: page; page-break-before: always;"></div>
-
 <a id="capitulo-i-presentacion"></a>
 
 # Capítulo I: Presentación
@@ -126,8 +124,8 @@ Para delimitar y comprender a profundidad el alcance de esta problemática, se e
 * **Where (Dónde):** En terrenos de desarrollo inmobiliario, zonas periféricas con baja cobertura de red, y oficinas administrativas de agencias de bienes raíces en el Perú y la región latinoamericana.
 * **When (Cuándo):** Durante todo el ciclo de venta del lote, presentándose los mayores obstáculos en el momento de la prospección, el registro del pago de separación en campo, y la posterior conciliación financiera en la oficina.
 * **Why (Por qué):** Debido a que el uso de papel es propenso a deterioro y pérdida, la falta de señal móvil impide el uso de sistemas en la nube en tiempo real, y los flujos manuales de digitalización de vouchers son lentos y propensos a la doble digitación.
-* **How (Cómo):** El problema se manifiesta a través de cuellos de botella administrativos, demoras en la emisión de contratos y desconfianza por parte del comprador. Actualmente, los agentes lo mitigan tomando notas en papel que luego transcriben, lo que genera retrasos. Para resolver esto de forma efectiva, la integración de aplicaciones móviles con bases de datos locales y lectura automatizada (OCR) resulta fundamental, ya que la automatización de la gestión documental en campo reduce significativamente la fricción operativa y los errores de registro (Gartner, 2022, *The Future of Paperless Operations*).
-* **How much (Cuánto):** La dependencia de archivos físicos y los procesos de doble digitación tienen un impacto financiero y operativo cuantificable. Se estima que las ineficiencias por el uso de documentos en papel y la doble entrada de datos pueden representar hasta una pérdida del 20% en la productividad administrativa de los equipos de ventas (McKinsey & Company, 2021, *Automation in Real Estate*). Asimismo, la lentitud en la respuesta y la falta de plataformas de autoservicio transparentes reducen las tasas de cierre de ventas, perdiendo un importante margen de prospectos digitales.
+* **How (Cómo):** El problema se manifiesta a través de cuellos de botella administrativos, demoras en la emisión de contratos y desconfianza por parte del comprador. Actualmente, los agentes lo mitigan tomando notas en papel o enviando fotografías por WhatsApp cuando recuperan la señal, y la oficina transcribe después esa información. En las entrevistas de la [sección 2.2.2](Chapter-02.md#222-registro-de-entrevistas), el supervisor comercial de campo indicó que los vouchers en papel térmico suelen extraviarse o borrarse y que la emisión formal de una reserva se retrasa de 2 a 4 días cuando hay que recontactar al cliente por datos faltantes (Entrevista 1). La asistente administrativa añadió que los datos del cliente y las fotografías de los vouchers llegan por WhatsApp recién en el trayecto de regreso a Lima (Entrevista 2). A partir de estos hallazgos, el equipo plantea como hipótesis que una aplicación móvil con base de datos local y lectura automatizada de vouchers (OCR) reduce la fricción operativa y los errores de registro. La [Tabla 1.7](#tabla-1-7) define cómo se comprobará.
+* **How much (Cuánto):** El equipo no cuenta con una medición publicada del costo de estas ineficiencias en el sector inmobiliario peruano, por lo que dimensiona el impacto con dos referencias verificables. La primera proviene de las entrevistas propias: la emisión formal de una reserva se retrasa de 2 a 4 días cuando faltan datos del comprador (Entrevista 1 de la [sección 2.2.2](Chapter-02.md#222-registro-de-entrevistas)). La segunda es externa y abarca varios sectores: el McKinsey Global Institute estima que un trabajador cuyas tareas consisten en interactuar con otras personas dedica el 28 % de su jornada a leer, escribir o responder correos y el 19 % a localizar la información que necesita para completar sus tareas (Chui et al., 2012, p. 46, Exhibit 20, p. 47). Esa estimación no es propia del sector inmobiliario. Se usa como referencia del tiempo que consume buscar información dispersa, como los vouchers y los datos de prospectos repartidos entre papel y chats. La línea base del proceso actual se medirá en la agencia piloto con los procedimientos de la [Tabla 1.7](#tabla-1-7).
 
 ---
 
@@ -145,7 +143,7 @@ Se elabora un único Problem Statement para todo el proyecto, considerando los d
 
 **Nuestro enfoque inicial será** los agentes comerciales de campo y los compradores e inversionistas que participan en el ciclo de comercialización de lotes. Las áreas de control financiero de las empresas inmobiliarias darán soporte interno a estos segmentos mediante la verificación de pagos y la administración documental.
 
-**Sabremos que tuvimos éxito cuando veamos** una reducción significativa en el tiempo de registro de separaciones y ventas en campo, un incremento en la tasa de conversión de prospectos a compradores activos, y una disminución a cero en los reportes de pérdida de documentos y comprobantes físicos durante las auditorías de control financiero.
+**Sabremos que tuvimos éxito cuando veamos**, en la agencia piloto y durante los tres primeros meses de uso, que el 95 % de las separaciones registradas en campo llega a la oficina en menos de 24 horas, frente a los 2 a 4 días del proceso actual; que la tasa de conversión de prospectos a separaciones aumenta en al menos 5 puntos porcentuales respecto del trimestre previo a la adopción; y que las auditorías mensuales de control financiero no registran ningún comprobante de pago extraviado. La [Tabla 1.7](#tabla-1-7) define el indicador, la línea base, la meta, el periodo y el procedimiento de medición de cada criterio.
 
 #### 1.2.2.2. Lean UX Assumptions
 
@@ -165,13 +163,13 @@ Se elabora un único Problem Statement para todo el proyecto, considerando los d
 
 **Business Outcome Assumptions:**
 
-- Reduciremos en al menos 80% el uso de papel físico en el ciclo de comercialización y gestión de lotes durante el primer año de operación.
+- Reduciremos en al menos 80 % los documentos físicos por separación en el ciclo de comercialización y gestión de lotes durante el primer año de operación, respecto del promedio del mes previo a la adopción.
 
-- Incrementaremos la tasa de conversión de prospectos a compradores activos al reducir el tiempo de respuesta en cotizaciones y separaciones.
+- Incrementaremos en al menos 5 puntos porcentuales la tasa de conversión de prospectos a separaciones durante los tres primeros meses de uso, respecto de la tasa del trimestre previo a la adopción, al reducir el tiempo de respuesta en cotizaciones y separaciones.
 
-- Reduciremos el costo de adquisición de agencias inmobiliarias al demostrar un ahorro operativo medible frente a sus procesos manuales actuales.
+- Reduciremos en al menos 20 % el costo de adquisición de cada agencia inmobiliaria cliente durante el primer año comercial, respecto del costo promedio de las tres primeras agencias contratadas, al demostrar un ahorro operativo medible frente a sus procesos manuales actuales.
 
-- Disminuiremos a cero los reportes de pérdida de documentos físicos y comprobantes de pago en las auditorías de control financiero.
+- Disminuiremos a cero los comprobantes de pago extraviados en las auditorías mensuales de control financiero durante los seis primeros meses de uso, respecto de los extravíos registrados en los tres meses previos a la adopción.
 
 **User Assumptions:**
 
@@ -207,21 +205,43 @@ Se elabora un único Problem Statement para todo el proyecto, considerando los d
 
 #### 1.2.2.3. Lean UX Hypothesis Statements
 
-Se elabora un Hypothesis Statement por cada Feature Assumption identificada.
+Se elabora un Hypothesis Statement por cada Feature Assumption identificada. Cada uno se comprobará en una agencia inmobiliaria piloto con los criterios de la [Tabla 1.7](#tabla-1-7). Antes de adoptar InmoNode, la agencia registrará durante un periodo de referencia los indicadores de su proceso actual, que sirven como línea base.
 
-**Creemos que lograremos** reducir en al menos 80% el uso de papel físico en el ciclo de comercialización y gestión de lotes durante el primer año **si** los Agentes Comerciales de Campo y los Compradores e Inversionistas **consiguen** eliminar su dependencia de documentos físicos en el proceso de venta **con** un ecosistema multiplataforma (Web y App nativa) que automatice la lectura de comprobantes vía OCR y centralice los contratos.
+**H1. Creemos que lograremos** reducir en al menos 80 % los documentos físicos por separación durante el primer año de operación **si** los Agentes Comerciales de Campo y los Compradores e Inversionistas **consiguen** eliminar su dependencia de documentos físicos en el proceso de venta **con** un ecosistema multiplataforma (Web y App nativa) que automatice la lectura de comprobantes vía OCR y centralice los contratos.
 
-**Creemos que lograremos** incrementar la tasa de conversión de prospectos a compradores activos **si** los Agentes Comerciales de Campo **consiguen** registrar prospectos y separar lotes sin depender de la conectividad, reduciendo el tiempo de registro en campo **con** un modo offline estricto en la app móvil, con base de datos local.
+**H2. Creemos que lograremos** incrementar en al menos 5 puntos porcentuales la tasa de conversión de prospectos a separaciones durante los tres primeros meses de uso **si** los Agentes Comerciales de Campo **consiguen** registrar prospectos y separar lotes sin depender de la conectividad, reduciendo en al menos 30 % el tiempo de registro de una separación en campo, **con** un modo offline estricto en la app móvil, con base de datos local.
 
-**Creemos que lograremos** disminuir a cero los reportes de pérdida de comprobantes de pago en las auditorías de control financiero **si** los Agentes Comerciales de Campo **consiguen** eliminar los errores de digitación y contar con evidencia digital inmediata del pago **con** el escaneo y extracción automática de datos de vouchers mediante OCR.
+**H3. Creemos que lograremos** que las auditorías mensuales de control financiero no registren ningún comprobante de pago extraviado durante los seis primeros meses de uso **si** los Agentes Comerciales de Campo **consiguen** eliminar los errores de digitación y contar con evidencia digital inmediata del pago, con al menos el 90 % de los campos del voucher extraídos sin corrección manual, **con** el escaneo y extracción automática de datos de vouchers mediante OCR.
 
-**Creemos que lograremos** reducir el costo de adquisición de agencias inmobiliarias al demostrar un ahorro operativo medible frente a sus procesos manuales **si** los Agentes Comerciales de Campo **consiguen** que sus registros capturados en campo lleguen sin pérdidas a la oficina central apenas recuperen conexión **con** una sincronización automática que se ejecuta al recuperar la conexión a internet.
+**H4. Creemos que lograremos** reducir en al menos 20 % el costo de adquisición de cada agencia inmobiliaria cliente durante el primer año comercial, al demostrar un ahorro operativo medible frente a sus procesos manuales, **si** los Agentes Comerciales de Campo **consiguen** que el 95 % de sus registros capturados en campo lleguen sin pérdidas a la oficina central en menos de 24 horas **con** una sincronización automática que se ejecuta al recuperar la conexión a internet.
 
-**Creemos que lograremos** incrementar la tasa de conversión de prospectos a compradores activos **si** los Compradores e Inversionistas **consiguen** cotizar lotes y revisar el estado de sus contratos de forma autónoma y transparente **con** un repositorio digital centralizado de acceso web.
+**H5. Creemos que lograremos** incrementar en al menos 5 puntos porcentuales la proporción de cotizaciones que terminan en una solicitud de separación durante los tres primeros meses de uso **si** los Compradores e Inversionistas **consiguen** cotizar lotes y revisar el estado de sus contratos de forma autónoma y transparente **con** un repositorio digital centralizado de acceso web.
+
+La [Tabla 1.7](#tabla-1-7) precisa, para cada hipótesis, el indicador, la línea base contra la que se compara, la meta con su periodo y el procedimiento de medición. Las Validation Interviews del [Capítulo IV](Chapter-04.md#43-validation-interviews) evalúan la comprensión, la aceptación y la facilidad de uso de las funcionalidades. No miden estos indicadores, porque exigen la operación de InmoNode en la agencia piloto.
+
+<a id="tabla-1-7"></a>
+
+**Tabla 1.7**
+
+*Criterios de éxito de los Hypothesis Statements*
+
+**Estado de medición.** Las líneas base y las metas de esta tabla constituyen el protocolo de evaluación, no resultados observados. Antes de iniciar el piloto deben registrarse los valores de referencia, las fechas, el tamaño de la muestra y el responsable de cada medición. La comparación de conversión debe usar el mismo criterio de cohorte y ventana de seguimiento en ambos periodos, y el costo de adquisición debe incluir las mismas categorías de gasto. No se atribuirá causalidad a InmoNode únicamente por una diferencia entre periodos sin examinar cambios comerciales, de precios o de captación de clientes.
+
+<div style="font-size: 12px; line-height: 1.45;">
+
+| Hipótesis | Indicador | Línea base | Meta y periodo | Procedimiento de medición |
+|:---|:---|:---|:---|:---|
+| H1. Reducción del papel | Documentos físicos por separación: formularios, recibos provisionales y copias de vouchers archivados en el expediente. | Promedio por separación del mes previo a la adopción en la agencia piloto. | Reducción de al menos 80 % durante los 12 primeros meses de uso. | Cada mes, el área de control financiero cuenta los documentos físicos de los expedientes de las separaciones del mes y los divide entre las separaciones registradas en InmoNode. |
+| H2. Registro offline | Tasa de conversión: separaciones registradas entre prospectos registrados en el periodo. Indicador complementario: tiempo de registro de una separación en campo. | Tasa del trimestre previo a la adopción, calculada con los registros de la agencia. Tiempo medido al cronometrar 10 separaciones con el proceso actual. | Aumento de al menos 5 puntos porcentuales en la tasa y reducción de al menos 30 % en el tiempo de registro durante los 3 primeros meses de uso. | La tasa se calcula con los prospectos y las separaciones que recibe el backend, según su fecha de registro. El tiempo se mide al cronometrar 10 separaciones registradas con la aplicación en sesiones de observación en campo. |
+| H3. Extracción OCR | Comprobantes de pago extraviados por auditoría mensual. Indicador complementario: porcentaje de campos del voucher (monto, fecha y código de operación) extraídos sin corrección. | Comprobantes reportados como extraviados en las auditorías de los 3 meses previos a la adopción. | Ningún comprobante extraviado en cada auditoría mensual y al menos 90 % de campos extraídos sin corrección durante los 6 primeros meses de uso. | Cada mes se concilian las separaciones registradas con sus evidencias de pago. Los valores extraídos por el OCR se comparan con los confirmados en la verificación financiera de comprobantes (US-54). |
+| H4. Sincronización automática | Tiempo entre la captura de la separación en campo y su recepción en el backend. Indicador complementario: costo de adquisición por agencia cliente. | Referencia cualitativa de 2 a 4 días según la Entrevista 1 de la [sección 2.2.2](Chapter-02.md#222-registro-de-entrevistas), pendiente de medición y confirmación en la agencia piloto. Costo promedio de las tres primeras agencias contratadas. | 95 % de las separaciones recibidas en menos de 24 horas durante los 3 primeros meses de uso. Reducción de al menos 20 % del costo de adquisición de las siguientes agencias durante el primer año comercial. | Se compara la fecha de captura que envía la aplicación con la fecha de recepción que registra el backend. El costo de adquisición divide el gasto comercial y de demostraciones del periodo entre las agencias contratadas. |
+| H5. Autoservicio web | Proporción de cotizaciones generadas en la web que terminan en una solicitud de separación (US-19) en un plazo de 30 días. | Proporción de cotizaciones del canal presencial que terminaron en separación durante el trimestre previo a la adopción. | Aumento de al menos 5 puntos porcentuales durante los 3 primeros meses de uso. | Se cruzan las cotizaciones y las solicitudes de separación que registra el backend para cada comprador. |
+
+</div>
 
 #### 1.2.2.4. Lean UX Canvas
 
-La [Figura 1.1](#figura-1-1) reúne la problemática, los supuestos, las hipótesis y la propuesta de solución desarrollados en el proceso Lean UX. Se utiliza para revisar la coherencia entre las necesidades de los segmentos y las funcionalidades planteadas.
+La [Figura 1.1](#figura-1-1) reúne la problemática, los supuestos, las hipótesis y la propuesta de solución desarrollados en el proceso Lean UX. Se utiliza para revisar la coherencia entre las necesidades de los segmentos y las funcionalidades planteadas. El canvas identifica las cinco hipótesis (H1–H5) y resume las metas y los procedimientos para comprobarlas. La [Tabla 1.7](#tabla-1-7) detalla los indicadores, las líneas base y el protocolo de medición del piloto.
 
 <a id="figura-1-1"></a>
 
@@ -229,7 +249,7 @@ La [Figura 1.1](#figura-1-1) reúne la problemática, los supuestos, las hipóte
 
 *Lean UX Canvas de InmoNode*
 
-![Lean UX Canvas](../assets/lean_ux_canvas.jpeg)
+![Lean UX Canvas de InmoNode con las cinco hipótesis, sus metas y cómo se medirán en la agencia piloto](../assets/lean_ux_canvas.jpeg)
 
 ## 1.3. Segmentos objetivo
 
@@ -244,7 +264,7 @@ Se refiere a los asesores de ventas encargados de la prospección, separación y
 Incluye a profesionales de ventas y ejecutivos comerciales de entre 25 y 50 años que se desplazan constantemente a proyectos inmobiliarios ubicados en áreas periféricas.
 
 #### Datos del sector:
-En el proceso de expansión inmobiliaria hacia las afueras de las ciudades, la falta de infraestructura de telecomunicaciones es un obstáculo frecuente. La dependencia de registros físicos y la posterior digitación manual en la oficina ralentiza el ciclo de venta y aumenta la probabilidad de extravío de vouchers hasta en un 20% durante el traslado.
+Los proyectos inmobiliarios se expanden hacia las afueras de las ciudades, donde la conectividad es menor. En el segundo trimestre de 2026, solo el 27,1 % de los hogares del área rural del Perú tenía acceso a Internet, frente al 66,2 % del resto urbano y el 84,7 % de Lima Metropolitana (Instituto Nacional de Estadística e Informática [INEI], 2026, p. 6). Estas cifras miden el acceso en los hogares y no la cobertura móvil en cada terreno. Aun así, coinciden con lo que reportaron los agentes entrevistados en la [sección 2.2.2](Chapter-02.md#222-registro-de-entrevistas): caídas de señal en los proyectos del Norte Chico, coordinación de la disponibilidad por WhatsApp y envío de los vouchers recién al recuperar la conexión. El supervisor comercial entrevistado señaló además que los vouchers en papel térmico suelen extraviarse o borrarse (Entrevista 1). No se dispone de una medición de la frecuencia de esos extravíos, por lo que su línea base se medirá en la agencia piloto según la [Tabla 1.7](#tabla-1-7).
 
 #### Necesidad:
 Este segmento necesita una aplicación nativa que funcione de manera offline y que integre tecnología OCR para capturar vouchers y documentos en tiempo real, eliminando el manejo de papel y sincronizando los datos automáticamente al recuperar la conexión.
@@ -258,7 +278,7 @@ Se refiere a personas naturales o jurídicas interesadas en adquirir lotes, ya s
 Incluye a jóvenes profesionales, familias y empresarios de entre 28 y 60 años con capacidad de ahorro, inversión o acceso a crédito.
 
 #### Datos del sector:
-Según reportes del sector inmobiliario (como los de la Asociación de Empresas Inmobiliarias del Perú - ASEI), la confianza del consumidor es el factor más crítico en la compra de lotes en planos o terrenos, debido al temor constante a las estafas o informalidad documental. La falta de acceso transparente al estado legal y financiero de su lote frena la decisión de compra.
+La información que recibe el comprador es un punto crítico del sector. Según el portal «Mira a quién le compras», en lo que iba de 2026 el Indecopi había impuesto 269 sanciones al sector construcción e inmobiliario, el segundo más sancionado del país, como también ocurrió en 2025, con 724 sanciones ("Indecopi impone más de 260 sanciones", 2026, párr. 1). Esas sanciones se vinculan principalmente con la falta de idoneidad, como el incumplimiento de las condiciones ofrecidas, y con la entrega de información insuficiente ("Indecopi impone más de 260 sanciones", 2026, párr. 2). En las entrevistas de la [sección 2.2.2](Chapter-02.md#222-registro-de-entrevistas), los compradores indicaron que verifican la legitimidad de la empresa antes de comprar y que desconfían del envío de comprobantes por WhatsApp, porque las imágenes se pierden en los chats. Por ello, el acceso transparente al estado legal y financiero del lote es una condición para su decisión de compra.
 
 #### Necesidad:
 Este segmento necesita una plataforma web intuitiva y de autoservicio que les permita cotizar lotes, visualizar sus contratos digitalizados y monitorear sus pagos de manera transparente para asegurar la confianza en su inversión.
