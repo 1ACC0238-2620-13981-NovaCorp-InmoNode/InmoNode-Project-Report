@@ -2046,18 +2046,92 @@ Las tareas se asignan según la LACX ([Tabla 4.34](#tabla-4-34)): el líder de c
 
 ##### 4.2.3.4. Development Evidence for Sprint Review
 
-**Incremento de Flutter disponible en una rama de trabajo.** El commit [266aaff](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/266aaff6d7378b99d81e75d5b8c23e9c28a3d856), del 27 de noviembre de 2026, incorpora el autoservicio del comprador y la verificación financiera en `feature/sprint-3`. La referencia identifica código publicado en esa rama; no acredita su integración en `develop`, el despliegue ni la aceptación de las historias.
+Durante el Sprint 3 se implementaron nuevas funcionalidades en la aplicación Flutter y en los Web Services de InmoNode. En la aplicación se desarrollaron los flujos de autoservicio del comprador, la separación de lotes, la consulta y actualización de datos personales, la visualización de contratos, los comprobantes y el seguimiento financiero. También se incorporaron mejoras de interfaz, soporte para iOS, validaciones de documentos y pruebas de aceptación. En el backend se implementaron mejoras en el control financiero, la gestión de fotografías de proyectos, la paginación de registros, los pagos mediante Stripe y la firma electrónica de contratos. Esta sección relaciona los commits y pull requests de ambos repositorios con las funcionalidades desarrolladas durante el Sprint.
 
-| Historias o tareas | Implementación identificable en el commit |
-|:---|:---|
-| US-16, US-42 | `LotMap` representa polígonos GeoJSON, la ficha filtra área mínima, precio máximo y estado, y `ProjectEvents` recibe cambios de disponibilidad. |
-| US-18, US-19 | `QuotationActions` ofrece descarga autenticada del cronograma y solicitud de separación con `quotationId`; las referencias recientes se guardan por cuenta. |
-| US-20 a US-28 | Páginas de comprobantes, contrato y conformidad, estado de cuenta, cuotas, recibos, certificado condicionado a `fullyPaid`, activos agrupados por moneda y co-propietario con DNI. |
-| US-54, US-46 | Bandeja de verificaciones y recibos con paginación, aprobación y rechazo con motivo. |
-| US-55 | Formulario Stripe para Web y Payment Sheet para Android, clave de idempotencia y consulta del estado al backend. |
-| US-57 | Carga de JPG/PNG hasta 5 MB desde el catálogo y visualización de la galería. |
+**Aplicación móvil y web (Flutter)**
 
-El [README de esa revisión](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/blob/266aaff6d7378b99d81e75d5b8c23e9c28a3d856/README.md) describe el alcance y sus dependencias. La aplicación de campo, OCR y cifrado Room pertenecen a InmoNode-Mobile y no quedan acreditados por este commit de Flutter.
+La revisión de la aplicación corresponde a la rama `main` del repositorio [InmoNode-Flutter](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter), cuyo último commit visible en las evidencias es [a1821ef](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/a1821ef), correspondiente a la integración del pull request #12, realizada el 28 de noviembre de 2026.
+
+Durante el Sprint se integraron los pull requests [#7](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/pull/7), [#8](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/pull/8), [#9](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/pull/9), [#10](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/pull/10), [#11](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/pull/11) y [#12](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/pull/12). Estas integraciones incorporaron las funcionalidades del autoservicio del comprador, las mejoras del flujo de separación, las correcciones identificadas durante la validación y las versiones de compilación correspondientes al Sprint 3.
+
+En el autoservicio del comprador se implementó la visualización de los datos registrados desde el back-office y la posibilidad de corregirlos desde el perfil. También se añadió la solicitud de los datos del comprador antes de realizar su primera separación. En el simulador de financiamiento se convirtió la acción «Separar lote» en la acción principal, incorporando mensajes para explicar los rechazos de separación y el periodo de bloqueo de una hora. Asimismo, se mejoró la actualización de la sección Mis lotes después de realizar operaciones sobre un lote.
+
+En el apartado financiero se incorporaron la visualización del avance de los pagos, el saldo pendiente, las cuotas canceladas y las cifras correspondientes a cada lote. También se desarrollaron filtros por rango de área para los lotes y una galería de fotografías en la cabecera de los proyectos.
+
+En la gestión documental se implementó la lectura completa del contrato antes de registrar la conformidad, la visualización de los contratos y la apertura de los archivos de comprobantes desde la bandeja de verificación. Se añadieron validaciones para los archivos adjuntos, permitiendo imágenes JPG, PNG y documentos PDF de hasta 5 MB. También se incorporaron mejoras para explicar los errores durante las cargas y facilitar la apertura de documentos locales en el entorno de desarrollo.
+
+La interfaz recibió ajustes para dispositivos móviles, incorporación de la tipografía Josefin Sans, integración del logotipo de InmoNode y traducción al español de los textos propios de Material. Finalmente, se incorporó la plataforma iOS, junto con la configuración de compilación sin firma para CI, los selectores de fotografías y comprobantes, y el retorno a la aplicación después de realizar una operación bancaria.
+
+Para los builds del Sprint 3 se registraron las versiones `0.3.0+3` y `0.3.1+4`, correspondientes a los commits [2c068ec](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/2c068ec) y [05ccd08](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/05ccd08).
+
+La [Tabla 4.38](#tabla-4-38) presenta las principales integraciones registradas en el repositorio Flutter.
+
+<a id="tabla-4-38"></a>
+
+**Tabla 4.38**
+
+*Commits de integración de la aplicación Flutter en el Sprint 3*
+
+| Repository | Branch | Commit Id | Commit Message | Committed on (Date) |
+|:---|:---|:---|:---|:---|
+| InmoNode-Flutter | feature/sprint-3 → main | [61e2206](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/61e2206) | Merge pull request #7 | 2026-11-28 |
+| InmoNode-Flutter | develop → main | [d314221](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/d314221) | Merge pull request #8 | 2026-11-28 |
+| InmoNode-Flutter | chore/release-0.3.0 → main | [69e423d](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/69e423d) | Merge pull request #9 | 2026-11-28 |
+| InmoNode-Flutter | develop → main | [a2b1aca](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/a2b1aca) | Merge pull request #10 | 2026-11-28 |
+| InmoNode-Flutter | fix/sprint-3-feedback → main | [31d545e](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/31d545e) | Merge pull request #11 | 2026-11-28 |
+| InmoNode-Flutter | develop → main | [a1821ef](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Flutter/commit/a1821ef) | Merge pull request #12 | 2026-11-28 |
+
+**Backend**
+
+La revisión del backend corresponde a la rama `main` del repositorio [InmoNode-Backend](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend), cuyo último commit visible en las evidencias es [493dbbc](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/493dbbc), correspondiente a la integración del pull request #49, realizada el 28 de noviembre de 2026.
+
+Durante el Sprint se integraron los pull requests #32 al #49, con las funcionalidades relacionadas con las fotografías de los proyectos, la paginación de los registros financieros, los pagos de cuotas, la firma electrónica y la verificación de comprobantes.
+
+En la gestión de proyectos se implementó la carga, almacenamiento y registro de fotografías, permitiendo posteriormente consultar las imágenes para mostrarlas en la galería de cada proyecto. También se incorporó la paginación de los comprobantes de pago y de la bandeja de verificación financiera, además de una implementación compartida para responder las consultas paginadas.
+
+En el componente financiero se implementó la vinculación del archivo del comprobante con la bandeja de verificación y la visualización de los contratos que el personal administrativo debe emitir. Se incorporaron mejoras para que el personal financiero pueda iniciar sesión con una cuenta de producción y acceder a las operaciones correspondientes a su función.
+
+También se desarrolló la integración del cobro de cuotas mediante Stripe, incluyendo el procesamiento del webhook para acreditar el pago una vez recibida la confirmación de la pasarela. Para los contratos se implementó el envío al proveedor de firma electrónica, la incorporación de la cláusula de firma electrónica y la actualización del estado del lote cuando se confirma la firma.
+
+Adicionalmente, se implementaron ajustes para ejecutar la revisión diaria de cuotas cuando el backend vuelve a estar disponible después de su horario programado. Se incorporaron cambios para identificar al comprador mediante los datos registrados y solicitar su información antes de realizar su primera separación.
+
+Los pull requests integrados incluyen el [#33](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/pull/33), para la cuenta de acceso del personal financiero; el [#35](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/pull/35), para la paginación de registros financieros; el [#36](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/pull/36), para las fotografías de los proyectos; el [#38](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/pull/38), para los pagos de cuotas; el [#39](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/pull/39), para la firma electrónica; el [#40](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/pull/40), para las pruebas de integración financieras; el [#44](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/pull/44), para la cláusula de firma electrónica; el [#46](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/pull/46), para las mejoras del back-office financiero; y el [#48](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/pull/48), para los datos del comprador.
+
+La [Tabla 4.39](#tabla-4-39) presenta las integraciones registradas en el repositorio backend.
+
+<a id="tabla-4-39"></a>
+
+**Tabla 4.39**
+
+*Commits de integración del backend en el Sprint 3*
+
+| Repository | Branch | Commit Id | Commit Message | Committed on (Date) |
+|:---|:---|:---|:---|:---|
+| InmoNode-Backend | develop → main | [a68ee69](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/a68ee69) | Merge pull request #32 | 2026-11-21 |
+| InmoNode-Backend | fix/prod-finance-staff-account → main | [3a28c73](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/3a28c73) | Merge pull request #33 | 2026-11-21 |
+| InmoNode-Backend | develop → main | [9dab364](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/9dab364) | Merge pull request #34 | 2026-11-21 |
+| InmoNode-Backend | feature/T86-paginate-financial-records → main | [627334f](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/627334f) | Merge pull request #35 | 2026-11-22 |
+| InmoNode-Backend | feature/T64-project-images → main | [65286b3](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/65286b3) | Merge pull request #36 | 2026-11-22 |
+| InmoNode-Backend | develop → main | [f75973f](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/f75973f) | Merge pull request #37 | 2026-11-22 |
+| InmoNode-Backend | feature/T79-installment-payments → main | [da3b7e4](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/da3b7e4) | Merge pull request #38 | 2026-11-25 |
+| InmoNode-Backend | feature/T82-contract-signature → main | [0e8272f](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/0e8272f) | Merge pull request #39 | 2026-11-25 |
+| InmoNode-Backend | feature/T91-integration-tests → main | [a34ca7b](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/a34ca7b) | Merge pull request #40 | 2026-11-25 |
+| InmoNode-Backend | develop → main | [69b83f5](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/69b83f5) | Merge pull request #41 | 2026-11-25 |
+| InmoNode-Backend | develop → main | [70262c5](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/70262c5) | Merge pull request #43 | 2026-11-25 |
+| InmoNode-Backend | feature/e-signature-clause → main | [dec608e](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/dec608e) | Merge pull request #44 | 2026-11-25 |
+| InmoNode-Backend | develop → main | [8554c1d](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/8554c1d) | Merge pull request #45 | 2026-11-25 |
+| InmoNode-Backend | fix/finance-back-office-gaps → main | [dbef357](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/dbef357) | Merge pull request #46 | 2026-11-27 |
+| InmoNode-Backend | develop → main | [cbd4e98](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/cbd4e98) | Merge pull request #47 | 2026-11-27 |
+| InmoNode-Backend | feature/US-19-buyer-profile → main | [b953865](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/b953865) | Merge pull request #48 | 2026-11-28 |
+| InmoNode-Backend | develop → main | [493dbbc](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/493dbbc) | Merge pull request #49 | 2026-11-28 |
+
+Los commits individuales que complementan estas integraciones incluyen [90485c5](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/90485c5), para subir y registrar las fotografías de los proyectos; [89c3379](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/89c3379), para mostrar la galería en la página del proyecto; [92c954c](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/92c954c), para paginar los comprobantes de pago; [6520bcc](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/6520bcc), para paginar la bandeja de verificación; [eb721ee](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/eb721ee), para cobrar cuotas mediante Stripe; [d4cb581](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/d4cb581), para enviar contratos a firma y vender el lote una vez firmado; y [f7d8902](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/f7d8902), para agregar la cláusula de firma electrónica.
+
+El historial también registra el pull request #42 como una corrección relacionada con la revisión diaria de cuotas, mediante el commit [3d452bf](https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Backend/commit/3d452bf).
+
+La revisión de las verificaciones de GitHub muestra que algunos pull requests del backend presentaron verificaciones fallidas: #35, #38 y #39 registran 0/1. En cambio, el pull request #40 muestra 2/2 verificaciones completadas. Por ello, la integración de los cambios queda registrada, pero no se puede afirmar que todas las verificaciones automatizadas del backend terminaron satisfactoriamente.
+
+La evidencia presentada en esta sección corresponde a los repositorios InmoNode-Flutter e InmoNode-Backend. El repositorio InmoNode-Mobile también forma parte del alcance del Sprint 3, pero sus commits y validaciones deben documentarse con su propio historial.
 
 
 ##### 4.2.3.5. Testing Suite Evidence for Sprint Review
