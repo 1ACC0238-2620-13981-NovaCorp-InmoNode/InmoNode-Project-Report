@@ -488,7 +488,7 @@ En el Sprint 1 se implementaron las operaciones del catálogo inmobiliario en lo
 
 </div>
 
-Las figuras 4.3 a 4.10 muestran las vistas de la aplicación Android ejecutada en un dispositivo físico, en el orden del flujo de acceso, registro de prospectos y consulta de su estado. El formulario, la validación, el guardado sin conexión y la lista posterior corresponden a US-04; el mapa, la sincronización y el perfil son capacidades de soporte para los siguientes Sprints.
+Las figuras 4.3 a 4.10 muestran las vistas de la aplicación Android ejecutada en un dispositivo físico, en el orden del flujo de acceso, registro de prospectos y consulta de su estado. El formulario, la validación, el guardado sin conexión y la lista posterior corresponden a US-04; el mapa, la preparación de la jornada y el perfil son capacidades de soporte para los siguientes Sprints.
 
 Acceso del agente a la aplicación con sus credenciales.
 
@@ -562,16 +562,16 @@ Lista de prospectos después de guardar el registro sin conexión (US-04, escena
   <img src="../assets/android-prospect-offline.jpeg" alt="Prospecto guardado sin conexión en la lista" width="300" style="max-width: 100%; height: auto;" />
 </p>
 
-Estado de los registros pendientes y de las operaciones de sincronización.
+Preparación de la jornada: descarga del catálogo para trabajar sin conexión. En esa versión el agente aún no tenía proyectos asignados (0 proyectos y 0 lotes).
 
 <a id="figura-4-9"></a>
 
 **Figura 4.9**
 
-*Estado de sincronización*
+*Preparación de la jornada*
 
 <p align="center">
-  <img src="../assets/android-sync-queue.jpeg" alt="Vista del estado de sincronización" width="300" style="max-width: 100%; height: auto;" />
+  <img src="../assets/android-sync-queue.jpeg" alt="Pantalla Preparando jornada con el catálogo de lotes vacío" width="300" style="max-width: 100%; height: auto;" />
 </p>
 
 Información de la sesión del agente y opción de cierre de sesión.
