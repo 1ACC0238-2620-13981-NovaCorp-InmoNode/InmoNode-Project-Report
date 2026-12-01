@@ -241,7 +241,7 @@ La [Tabla 1.7](#tabla-1-7) precisa, para cada hipótesis, el indicador, la líne
 
 #### 1.2.2.4. Lean UX Canvas
 
-La [Figura 1.1](#figura-1-1) reúne la problemática, los supuestos, las hipótesis y la propuesta de solución desarrollados en el proceso Lean UX. Se utiliza para revisar la coherencia entre las necesidades de los segmentos y las funcionalidades planteadas. El canvas resume las hipótesis sin sus metas numéricas; los indicadores, las líneas base, las metas y los procedimientos de medición con que se comprobará cada una se encuentran en la [Tabla 1.7](#tabla-1-7).
+La [Figura 1.1](#figura-1-1) reúne la problemática, los supuestos, las hipótesis y la propuesta de solución desarrollados en el proceso Lean UX. Se utiliza para revisar la coherencia entre las necesidades de los segmentos y las funcionalidades planteadas. El canvas identifica las cinco hipótesis (H1–H5) y resume las metas y los procedimientos para comprobarlas. La [Tabla 1.7](#tabla-1-7) detalla los indicadores, las líneas base y el protocolo de medición del piloto.
 
 <a id="figura-1-1"></a>
 
@@ -249,7 +249,7 @@ La [Figura 1.1](#figura-1-1) reúne la problemática, los supuestos, las hipóte
 
 *Lean UX Canvas de InmoNode*
 
-![Lean UX Canvas](../assets/lean_ux_canvas.jpeg)
+![Lean UX Canvas de InmoNode con las cinco hipótesis, sus metas y cómo se medirán en la agencia piloto](../assets/lean_ux_canvas.jpeg)
 
 ## 1.3. Segmentos objetivo
 
